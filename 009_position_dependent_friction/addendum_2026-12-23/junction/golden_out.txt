@@ -1,0 +1,8 @@
+golden1 u None s 1.0 {'v': np.float64(4.113879293417876), 'D': np.float64(2.3546432421618437), 'Q': np.float64(0.915785058031907), 'N': 60, 'K': 12, 'err': np.float64(6.626466042547463e-11), 'ok': True} target 0.9157851 PASS
+golden1 u 2.0 s 1.4 {'v': np.float64(4.113879293418494), 'D': np.float64(2.354643242136985), 'Q': np.float64(0.9157850580221012), 'N': 135, 'K': 12, 'err': np.float64(9.310570092679882e-10), 'ok': True} target 0.9157851 PASS
+const u None s 1.0 {'v': np.float64(3.980754534004264), 'D': np.float64(2.6524023052352352), 'Q': np.float64(1.0660902731190183), 'N': 60, 'K': 12, 'err': np.float64(3.5015517152459097e-09), 'ok': True} target 1.0660903 PASS
+const u 2.0 s 1.4 {'v': np.float64(3.9807545339971586), 'D': np.float64(2.65240230548178), 'Q': np.float64(1.0660902732200157), 'N': 90, 'K': 12, 'err': np.float64(8.878773272158469e-09), 'ok': True} target 1.0660903 PASS
+golden3 u None s 1.0 {'v': np.float64(5.094158729846118), 'D': np.float64(4.724368973619437), 'Q': np.float64(0.9274090628428746), 'N': 90, 'K': 12, 'err': np.float64(1.939448601717686e-11), 'ok': True} target 0.9274091 PASS
+golden3 u 2.5 s 1.4 {'v': np.float64(5.094158729846645), 'D': np.float64(4.724368973601336), 'Q': np.float64(0.9274090628392254), 'N': 135, 'K': 12, 'err': np.float64(3.29428917478225e-09), 'ok': True} target 0.9274091 PASS
+Einstein limit f=1e-4 (must be 1): {'v': np.float64(8.177073522017748e-05), 'D': np.float64(0.817707503541385), 'Q': np.float64(1.000000185077962), 'N': 60, 'K': 12, 'err': np.float64(3.170796958329447e-13), 'ok': True}
+other sign eps=+.9: {'v': np.float64(3.8311067479703844), 'D': np.float64(3.151626256583168), 'Q': np.float64(1.3162259217142676), 'N': 135, 'K': 18, 'err': np.float64(5.683704351611141e-08), 'ok': True}

@@ -1,0 +1,52 @@
+NOTATION  eps=1/g^2, phi(y)=y-1+e^{-y}, W(y)=exp(-eps phi(y)), J_n=int_0^inf y^n W dy.
+RESULT    a = J2/g^7,   c = 2 J1/g^5,   d = J0/(2 g^3).
+Series    I(p)=int e^{-py+eps(1-e^{-y})}dy = sum_{j>=0} eps^j/[p(p+1)...(p+j)];  J0=I(eps), J1=-I'(eps), J2=I''(eps) (all terms > 0).
+
+1. DERIVATION (exact at second order)
+Hermite functions for exp(-v^2/2): v=s+s^T (s lowering), d_v=s, N=s^T s. Generator + kv:
+ L = (s+s^T)(d_x+k) + A sin x s - g(1+b cos x)N.   Sector m: L_z=z(s+s^T)-gN, z=im+k.
+m=0: k(s+s^T)-gN = k^2/g - g(s^T-k/g)(s-k/g): top eigenvalue k^2/g (so lam4=0), left=right eigenvector = coherent state
+|al>, al=k/g; the rest of the spectrum is k^2/g-gn. m!=0: spectrum (k^2-m^2+2imk)/g-gn. Hence theta0 is simple and isolated.
+P_{+-1} = +-(A/2i) s - (g b/2) N maps sector 0 to sectors +-1, so there is no first-order term and
+ theta2 = sum_{m=+-1} int_0^inf dt e^{-t k^2/g} <al|P_{-m} e^{tL_z} P_m|al>.
+e^{tL_z}=exp(z^2(t/g-w/g^2)) e^{zf s^T} e^{-gtN} e^{zf s}, w=1-e^{-gt}, f=w/g. All matrix elements are Gaussian. With m=1:
+ weight exp(-t/g+w/g^2) e^{2ikt/g} = W(gt) e^{2ikt/g},   u=(k+iw)/g,
+ theta2 = (k/g) 2Re int dt W e^{2ikt/g} [ A^2 u/4 - (iAgb/4)(u^2+e^{-gt}) + iAbk u/4 + (g b^2 k/4)(u^2+e^{-gt}) ].
+Take the k^4 coefficient, put y=gt, and use  W' = -eps w W,  W'' = (eps^2 w^2 - eps e^{-y})W.  Integration by parts gives
+ A^2: g^{-7}(2J2-J2);  Ab: (1/2g^5)(8J1-4J1);  b^2: (1/2g^3)(J0+4J0-4J0).   QED.
+(Same formula, k^2 coefficient: D = 1/g - J0/(2g^3) A^2 - Ab/(2g) + 0*b^2 + 4th order.)
+
+2. W1, COMPLETE PROOF
+(a) Analyticity. Write e^{tL_im} = exp(c+mu^2/(1+q)) U q^N U with U unitary, q=e^{-gt}, mu=mw/g, c=-m^2(t/g-w/g^2); so
+ ||e^{tL_im}|| = exp(-m^2[t/g-(2/g^2)tanh(gt/2)]), exponent ~ -m^2 g t^3/12 for small t, hence ||L_im^{-1}|| <= C_g |m|^{-2/3}, |m|>=1.
+ ||L_im f||^2 = m^2||vf||^2+g^2||Nf||^2 + cross, |cross| <= C g|m| ||f|| ||(N+1)^{1/2}f||; with g||N^{1/2}f||^2 = -Re<f,L_im f>
+ the cross term is <= C_g ||L_im f||^2 uniformly in m. So N, and hence s, v and the perturbations, are bounded relative to L_0
+ uniformly in m (sector 0 trivial). (A,b,k) -> L is therefore an analytic family of type (A) near 0, theta0=0 is a simple isolated
+ eigenvalue at the origin, and theta is jointly analytic in (A,b,k). lam4 = its k^4 coefficient is analytic in (A,b).
+(b) x -> x+pi sends (A,b) -> (-A,-b) and leaves theta unchanged: only even total orders occur. Order 0: theta=k^2/g, lam4=0.  QED
+ (the radius of validity depends on g; nothing here is uniform in g.)
+
+3. SIGNS, COMPLETE PROOF.  W>0, so J_n>0, so a>0, c>0, d>0 for every g>0 (W7 and d>0).
+
+4. c^2 > 4ad FOR EVERY g>0, COMPLETE PROOF.  c^2-4ad = (2/g^10)(2J1^2 - J0 J2).
+ Let h(y)=C e^{-ly} with int h=J0, int y h=J1, i.e. l=J0/J1, C=l J0; then int y^2 h = 2J1^2/J0.
+ log W - log h = -eps phi + linear is strictly concave (phi''=e^{-y}>0): W-h has at most two sign changes, pattern -,+,-. The zeroth and
+ first moments of W-h vanish, so there are exactly two changes, y1<y2, and (y-y1)(y-y2)(h-W)>0 elsewhere. Integrating and using the two
+ zero moments: int y^2 h > J2, i.e. 2J1^2 > J0 J2.  QED
+ Window: A/b = g^2[-J1 -+ sqrt(J1^2-J0J2/2)]/J2; both ends negative. By analyticity (2), at fixed g, lam4<0 for all small enough (A,b) on any
+ ray strictly inside it. min over ratio of the quadratic form / b^2 = d-c^2/(4a) = J0/(2g^3) - J1^2/(g^3 J2).
+
+5. W5, COMPLETE PROOF.  Expand exp(-eps e^{-y}): J_n/n! = e^eps sum_j (-eps)^j/j! (eps+j)^{-n-1} = e^eps[eps^{-n-1} - eps + O(eps^2)].
+ g a = g^{-6}J2 -> 2. J1^2-J0J2/2 = e^{2eps}[eps^{-2}+O(eps^{-1})], J2=2e^eps eps^{-3}(1+O(eps^4)):
+ (c^2-4ad)/a^2 = g^{-4}(1+O(g^{-2})); half width 1/(2g^2)(1+O(g^{-2})); centre -g^2J1/J2 = -1/2+1/(2g^4)+...  QED
+
+6. SMALL g (W4 false), COMPLETE PROOF.  y=g x: phi(gx)/g^2 -> x^2/2, and for g<=1 phi(gx)/g^2 >= phi(x) (since phi(gx)/(gx)^2 is
+ decreasing in g), an integrable dominating function. So J0 ~ g q, J1 ~ g^2, J2 ~ g^3 q, q=sqrt(pi/2):
+ a ~ q/g^4,  c ~ 2/g^3,  d ~ q/(2g^2),  c^2-4ad ~ (4-pi)/g^6,
+ window ends  A/b = -sqrt(2/pi)[1 +- sqrt(1-pi/4)] g = -1.1675057 g and -0.4282634 g -> 0.   QED
+ (the limit interval -1.1675 < A/(bg) < -0.42826 is fixed in the variable A/(b g), not in A/b.)
+ min lam4/b^2 ~ -(1/q-q/2)/g^2 = -0.17122/g^2.
+
+7. W6.  x'=nx, t'=nt, v'=v maps harmonic n at friction g to harmonic 1 at g/n; cumulant n^4*24 lam4 t = 24 lam4' n t, so lam4=lam4'/n^3. Exact,
+ at all orders. Second-order terms need m1+m2=0 with |m_i| the harmonic numbers present: no mixing. Third order needs m1+m2+m3=0; for
+ V~1, gam~2 only A^2 b survives (1+1-2). Proved. The coefficient is numerical: 1.9958627 (series, and Richardson on the full solver).

@@ -1,0 +1,170 @@
+{
+ "self_id": "MODEL: Anthropic Claude Opus 5.6 | extended thinking: on (low effort) | knowledge cutoff: October 2026 | tools: web + code",
+ "verdict": "yes",
+ "one_line": "Yes at the level of the classical constant-parameter model: a measured Pb junction (6.9 K, eps=-0.771) has damping and temperature inside the violating region, with S_V(0) 8.6% below 4kTV/I at I/Ic=0.5; but eps was measured only at zero dc bias and 9.3 GHz, and nobody is known to have measured the noise.",
+ "criterion": "high-bias expansion Q/2 = 1 + (2 A eps + eps^2 g^2/2)/F^2 (first term given in the brief, second identified from numerics): violation at some bias if eps<0 and beta_c=A/g^2 > |eps|/4; agreed with all 135 map cells; numerical, not proven that none occurs below the line",
+ "junctions": [
+  {
+   "source": "S. Rudner, T. Claeson, J. Phys. Colloques 39 C6-604 (1978)",
+   "url": "https://hal.science/jpa-00217710/document",
+   "read": "full text",
+   "params": {
+    "Ic_A": 1.5011381056717914e-05,
+    "R_ohm": 13.6,
+    "C_F": 6.23e-12,
+    "T_K": 6.9,
+    "A": 51.85898918837586,
+    "wp": 85565445466.21715,
+    "Q_J": 7.249789063461646,
+    "beta_c": 52.5594414646881,
+    "g": 0.9933142205740539,
+    "eps": -0.771,
+    "volt_unit_V": 3.910408816320158e-06,
+    "hwp_over_kT": 0.09472011203985554
+   },
+   "A": 51.85898918837586,
+   "g": 0.9933142205740539,
+   "eps": -0.771,
+   "min_Q_half": 0.9138960139133486,
+   "at_I_over_Ic": 0.5,
+   "V_uV": 104.72183627898622,
+   "deficit_percent": 8.610398608665138,
+   "resolved": true,
+   "note": "0.914 is the lowest value supported as the true steady state (centred-basis converged at A=52; wide-basis full solutions at A=1-13 approach it, ergodic_out.txt). At I/Ic=0.4: 0.887, true-steady-state status rests on an extrapolation in A. On the metastable running branch alone 0.868 at I/Ic=0.3 (65 uV); there the ergodic noise is dominated by locked/running switching and Q>>1. Below 0.3 UNRESOLVED. At I/Ic=1: 0.973.",
+   "variants_Q_half": {
+    "central": {
+     "0.4": 0.8870329265844124,
+     "0.5": 0.9138960139133486,
+     "0.6": 0.9343621732777249,
+     "1.0": 0.9729376763118297
+    },
+    "eps-0.2": {
+     "0.4": 0.8511004078551435,
+     "0.5": 0.8892599664201949,
+     "0.6": 0.9163697014544196,
+     "1.0": 0.9658410321808594
+    },
+    "eps+0.2": {
+     "0.4": 0.926318986911626,
+     "0.5": 0.940031225275785,
+     "0.6": 0.9531333923958522,
+     "1.0": 0.9801561532087602
+    },
+    "R_low": {
+     "0.4": null,
+     "0.5": null,
+     "0.6": 0.8747298008421739,
+     "1.0": 0.9278757138398639
+    },
+    "R_high": {
+     "0.4": 0.9298880159713826,
+     "0.5": 0.9512984806082193,
+     "0.6": 0.9646368302657969,
+     "1.0": 0.9864111614684745
+    },
+    "swap": {
+     "0.4": 0.8906070924870564,
+     "0.5": 0.917571995506931,
+     "0.6": 0.9375236823376908,
+     "1.0": 0.974449328336971
+    }
+   }
+  },
+  {
+   "source": "R. Rifkin, B. S. Deaver, Phys. Rev. B 13, 3894 (1976), Nb point contact",
+   "url": "https://physics.umd.edu/courses/Phys798C/AnlageSpring24/Rifkin_and_Deaver_p3894_1.pdf",
+   "read": "full text",
+   "params": {
+    "Ic_A": 4.1e-06,
+    "R_ohm": 0.2,
+    "C_F": 1e-12,
+    "T_K": 4.2,
+    "A": 23.269500187827386,
+    "wp": 111615380124.0581,
+    "Q_J": 0.022323076024811622,
+    "beta_c": 0.0004983197232095195,
+    "g": 216.09239813574484,
+    "eps": -1.0,
+    "volt_unit_V": 7.614936506629587e-06,
+    "hwp_over_kT": 0.2029867220529269
+   },
+   "A": 23.269500187827386,
+   "g": 216.09239813574484,
+   "eps": null,
+   "min_Q_half": null,
+   "at_I_over_Ic": null,
+   "resolved": false,
+   "note": "C and the size of eps not reported; with C<=1 pF assumed, beta_c about 5e-4 or less: strongly overdamped, outside the region; not computed"
+  }
+ ],
+ "map_file": "map.json",
+ "caveats_verified": [
+  "Damping: J1 is underdamped (beta_c=52.6, needs > |eps|/4 = 0.19); printed fit numbers, I_J derived (source: Rudner/Claeson)",
+  "eps measured only at ZERO dc bias, 9.32 GHz (source); the violating state runs at 31-100 GHz (computed)",
+  "eps is temperature dependent and positive just below Tc (Rudner/Claeson text; Soerensen 1977, Pedersen 1978, 1980 re-analysis abstracts)",
+  "1980 re-analysis (abstract only) corrected these very data for spurious reflections and noise reduction of I_J; sign pattern of eps kept, magnitudes changed, R_J and C behaviour changed",
+  "BCS theory predicts eps>0 below the gap and a sign change with voltage; sign of eps disputed (arXiv:1104.2800, 1702.05070 full text)",
+  "Quantum: hbar wp/kT=0.095; hf_J/kT=0.36 at I/Ic=0.5, 0.69 at 1.0 (computed from source values)",
+  "Low-frequency noise precision: Koch et al. LBL-12134 reports 5% overall accuracy and 1/f noise typically 20% of total at 100 kHz, but on shunted junctions at 1.4-4.2 K, not on a cos phi junction",
+  "arXiv:1702.05070 (2017): phase-dependent thermal noise had not been observed experimentally"
+ ],
+ "caveats_inferred": [
+  "Nonlinear quasiparticle I-V (R_N=20 vs R_J=13.6 ohm): dynamic resistance different from V/I shifts S_V relative to 4kTV/I by itself and could mimic or hide the deficit",
+  "Heating at sub-nW power (about 0.8 nW at I/Ic=0.5) in an 18x18 um film junction at 6.9 K expected small, not checked",
+  "Current bias needs external impedance >> 14 ohm from dc to about 50 GHz; line loading (Z0 about 153 ohm if the printed 0.0887 is R_J/Z0) changes little (see finish_out.txt)",
+  "No published low-frequency noise measurement on an unshunted junction with measured negative eps was found in 34 requests; absence of evidence only"
+ ],
+ "requests_made": 34,
+ "files": [
+  "conversion.txt",
+  "ergodic.json",
+  "ergodic.py",
+  "ergodic_out.txt",
+  "extra.py",
+  "extra_out.txt",
+  "fetch.py",
+  "finish.py",
+  "finish_out.txt",
+  "fix_sources.py",
+  "golden_out.txt",
+  "map.json",
+  "map.py",
+  "map_eps0.5.json",
+  "map_eps0.5_out.txt",
+  "map_eps0.9.json",
+  "map_eps0.9_out.txt",
+  "map_eps1.0.json",
+  "map_eps1.0_out.txt",
+  "oa_abstracts.py",
+  "oa_abstracts_out.txt",
+  "progress.txt",
+  "scan_central.json",
+  "scan_central_out.txt",
+  "scan_junction.py",
+  "scan_variants.json",
+  "scan_variants_out.txt",
+  "searches.txt",
+  "solver.py",
+  "sources_fixed.json",
+  "src\\a1104.txt",
+  "src\\a1702.txt",
+  "src\\core13719282.txt",
+  "src\\core13719701.txt",
+  "src\\core13719736.txt",
+  "src\\falco.txt",
+  "src\\franson.txt",
+  "src\\hal.txt",
+  "src\\hal2.txt",
+  "src\\hal272.txt",
+  "src\\hal544.txt",
+  "src\\jphys.txt",
+  "src\\koch.txt",
+  "src\\oa78.txt",
+  "src\\oaB.txt",
+  "src\\oaRC.txt",
+  "src\\orbit72.txt",
+  "src\\osti1.txt",
+  "src\\osti2.txt",
+  "src\\rd76.txt"
+ ]
+}

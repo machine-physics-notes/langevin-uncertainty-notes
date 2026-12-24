@@ -1,0 +1,134 @@
+{
+ "written_at": "2026-12-23T10:32:23.848888-08:00",
+ "solver_run_on_real_junction_before_this_file": false,
+ "J1": {
+  "name": "Rudner & Claeson 1978, Pb/oxide/Pb 18x18 um tunnel junction, plasma resonance by 9.32 GHz reflection",
+  "url": "https://hal.science/jpa-00217710/document",
+  "read": "full text (text layer; figures not viewed)",
+  "origin": {
+   "eps,R_J,C,T,R_N": "p. C6-605, caption of Fig. 2: xi=-0.771, R=13.6 ohm, C=6.23 pF, 6.9 K, R_N=20 ohm; equation p. C6-604: I=I_J sin+(1+xi cos)V/R_J+C dV/dt (same sign convention as ours)",
+   "I_J": "NOT printed; derived from the printed fit parameter 0.0944 = hbar w/(2e I_J R_J) with f=9.32 GHz (p. C6-605). The text layer garbles the two symbols; if the two printed numbers 0.0887/0.0944 are swapped I_J becomes 15.98 uA",
+   "errors": "p. C6-605: xi +-0.2, R_J/R_N +-0.3, C +-6% (for the Fig. 1 data)"
+  },
+  "check": "I_J R_N = 300 uV at 6.9 K; Ambegaokar-Baratoff near Tc then gives a gap voltage 2Delta/e of about 954 uV (own estimate)",
+  "central": {
+   "Ic_A": 1.5011381056717914e-05,
+   "R_ohm": 13.6,
+   "C_F": 6.23e-12,
+   "T_K": 6.9,
+   "A": 51.85898918837586,
+   "wp": 85565445466.21715,
+   "Q_J": 7.249789063461646,
+   "beta_c": 52.5594414646881,
+   "g": 0.9933142205740539,
+   "eps": -0.771,
+   "volt_unit_V": 3.910408816320158e-06,
+   "hwp_over_kT": 0.09472011203985554
+  },
+  "variants": {
+   "eps-0.2": {
+    "Ic_A": 1.5011381056717914e-05,
+    "R_ohm": 13.6,
+    "C_F": 6.23e-12,
+    "T_K": 6.9,
+    "A": 51.85898918837586,
+    "wp": 85565445466.21715,
+    "Q_J": 7.249789063461646,
+    "beta_c": 52.5594414646881,
+    "g": 0.9933142205740539,
+    "eps": -0.971,
+    "volt_unit_V": 3.910408816320158e-06,
+    "hwp_over_kT": 0.09472011203985554
+   },
+   "eps+0.2": {
+    "Ic_A": 1.5011381056717914e-05,
+    "R_ohm": 13.6,
+    "C_F": 6.23e-12,
+    "T_K": 6.9,
+    "A": 51.85898918837586,
+    "wp": 85565445466.21715,
+    "Q_J": 7.249789063461646,
+    "beta_c": 52.5594414646881,
+    "g": 0.9933142205740539,
+    "eps": -0.571,
+    "volt_unit_V": 3.910408816320158e-06,
+    "hwp_over_kT": 0.09472011203985554
+   },
+   "R_low": {
+    "Ic_A": 1.5011381056717914e-05,
+    "R_ohm": 7.6,
+    "C_F": 6.23e-12,
+    "T_K": 6.9,
+    "A": 51.85898918837586,
+    "wp": 85565445466.21715,
+    "Q_J": 4.051352711934449,
+    "beta_c": 16.413458796498613,
+    "g": 1.77750965786936,
+    "eps": -0.771,
+    "volt_unit_V": 3.910408816320158e-06,
+    "hwp_over_kT": 0.09472011203985554
+   },
+   "R_high": {
+    "Ic_A": 1.5011381056717914e-05,
+    "R_ohm": 19.6,
+    "C_F": 6.23e-12,
+    "T_K": 6.9,
+    "A": 51.85898918837586,
+    "wp": 85565445466.21715,
+    "Q_J": 10.448225414988844,
+    "beta_c": 109.1654143224188,
+    "g": 0.68923843876567,
+    "eps": -0.771,
+    "volt_unit_V": 3.910408816320158e-06,
+    "hwp_over_kT": 0.09472011203985554
+   },
+   "swap": {
+    "Ic_A": 1.5976035758220645e-05,
+    "R_ohm": 13.6,
+    "C_F": 6.23e-12,
+    "T_K": 6.9,
+    "A": 55.19152851615199,
+    "wp": 88271926079.03088,
+    "Q_J": 7.479103752824129,
+    "beta_c": 55.93699294550797,
+    "g": 0.993314220574054,
+    "eps": -0.771,
+    "volt_unit_V": 3.910408816320158e-06,
+    "hwp_over_kT": 0.0977161596322289
+   }
+  },
+  "bias_scan_I_over_Ic": [
+   0.05,
+   5.0
+  ],
+  "gap_limit_I_over_Ic_at_constant_R": 4.670483149675177
+ },
+ "warning": "1980 re-analysis by the same line of work (J. Appl. Phys. 51, 5058, abstract only) corrected these data for external reflections and noise reduction of I_J: eps still positive near Tc and negative lower down, less sharply peaked, R_J smoother, C constant. Corrected numbers for this junction not available to me.",
+ "J2_partial": {
+  "name": "Rifkin & Deaver 1976 Nb point contact",
+  "url": "https://physics.umd.edu/courses/Phys798C/AnlageSpring24/Rifkin_and_Deaver_p3894_1.pdf",
+  "read": "full text",
+  "values": "Ic=4.1 uA (p.3899), 4.2 K (Fig. 3), G up to about 5 per ohm for large-Ic contacts (p.3897, comparison sign lost in the text layer), capacitance \"negligible\" (p.3895), eps<0 but the authors say (1+eps cos) does NOT represent G well (p.3900)",
+  "conversion": {
+   "Ic_A": 4.1e-06,
+   "R_ohm": 0.2,
+   "C_F": 1e-12,
+   "T_K": 4.2,
+   "A": 23.269500187827386,
+   "wp": 111615380124.0581,
+   "Q_J": 0.022323076024811622,
+   "beta_c": 0.0004983197232095195,
+   "g": 216.09239813574484,
+   "eps": -1.0,
+   "volt_unit_V": 7.614936506629587e-06,
+   "hwp_over_kT": 0.2029867220529269
+  },
+  "note": "C=1 pF is MY generous upper bound, not a source value: g is then a LOWER bound; overdamped"
+ },
+ "not_convertible": {
+  "Soerensen/Mygind/Pedersen 1977,1978 Sn-O-Sn": "abstracts only: eps of order -1 for T/Tc<~0.96, positive above; Ic,R,C in the paywalled text",
+  "Pedersen/Finnegan/Langenberg 1972 Pb": "abstract only: expected size, opposite sign; no numbers",
+  "Vincent/Deaver 1974": "abstract only: alpha about -1",
+  "Falco/Parker/Trullinger 1973": "abstract only"
+ }
+}

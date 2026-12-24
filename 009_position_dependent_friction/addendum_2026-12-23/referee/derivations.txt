@@ -1,0 +1,57 @@
+MODEL: Anthropic Claude Opus 5.6 | extended thinking: on (low effort) | knowledge cutoff: October 2026 | tools: code (no web)
+
+K6 (own derivation). V=-A cos x, Gam=g(1+eps cos x), F=f/g, a=g eps, s=sin x, c=cos x.
+ v=F+w. Put y=w+a s. Then EXACTLY
+   dx=(F+y-a s)dt,  dy=[-g y+B s]dt+sqrt(2Gam)dW,  B=g a-A.
+ (the terms -g eps F c + a c v - g w(1+eps c) collapse to -g w.)
+ L=(F+y-as)d_x+(-g y+B s)d_y+Gam d_yy.  <v>=F+<w>, D=<Gam (d_v chi)^2>, L chi=-(w-<w>).
+ chi=y/g+psi => L psi=m+(A/g)s, m=<w>. Expand in 1/F:
+   psi1=-(A/g)c ;  solvability at next order: m=-eps A/(2F) ;
+   psi2=(A/g) y c-(aA/4g) sin2x+phi2(y), solvability at next order: phi2'=eps A/(2g), m2=0.
+ <c>: <L s>=0 -> F<c>=-<y c>+a<s c>;  <L(y s)>=0 -> <yc>=-B/(2F);  <sc>=O(F^-2).  So <c>=B/(2F^2).
+ <Gam>=g[1+eps(g^2 eps-A)/(2F^2)],  <Gam psi2_y>=eps A.
+ D=<Gam>/g^2+(2/g)<Gam psi2_y>/F^2=(1/g)[1+(eps^2 g^2/2+3 eps A/2)/F^2],  <v>=F[1-eps A/(2F^2)].
+ Q/2=gF D/<v>=1+(2 A eps+eps^2 g^2/2)/F^2.   CONFIRMED (numerics k56.out, 5 parameter sets, F=10..80).
+
+K7. Energy averaging at g->0: per orbit, drift 2pi f-g J+g J' (J'=int gam/p), diffusion coefficient gJ (per orbit), density T q(E),
+   flux = 2pi F g q - gJ(q+q')  =>  q'/q=2 pi F/J-1 (running up), -1 (trapped), -2 pi F/J-1 (running down).
+ Linearise at E*, J(E*)=2 pi F: rate kappa=gJ'/T, energy diffusion a=gJ/T, velocity V(E)=2pi/T.
+   D=(V')^2 a/kappa^2=4pi^2 T'^2 J/(g T^3 J'^2);  Q/2=(gJ/2pi) D T/(2pi)=(T'J/(T J'))^2=(dlnT/dlnJ)^2.  Law derived.
+ BUT Var E=J/J' does NOT go to zero as g->0 at fixed F: it is O(kinetic energy x temperature). Hence the law is only the leading term
+ in sd(E)/(E*-Vmax); the true g->0 limit is the full quadrature
+   D g=(1/Z) sum_branches int K^2/(J q) dE, K(E)=int_E^inf (2 pi sigma - T <v>) q dE',
+ which includes the trapped branch. V=8cos x, k=5: F=10 running limit .7802 (full solver g=.02) vs law .7882; F=14 .8732 vs .8762; F=20 .93337 vs .93424.
+ SECOND failure: "running dominates" by probability is not enough for D. V=2cos x, gam=exp(2cos x)/I0(2), F=5: trapped weight only .6%,
+ law .832, averaged limit 15.2, full solver Q/2=1.25, 4.31, 7.73 at g=.1,.03,.01. (dwell times ~1/g, so even rare trapping adds O(1/g) to D.)
+ Required: P_trap * tau_trap * <v>^2 << D_run (or restrict to the running branch) AND sd(E) << E*-Vmax.
+
+K8. Zone thin: inside dv/ds=-Gam+sqrt(2Gam/v)xi (s=path) => exit speed u-c+eta, Var eta=int 2Gam/v ds=2 ln(u/(u-c)).
+ Energy balance 2pi f=(u^2-(u-c)^2)/2 => 4 pi f=c(2u-c).  Linear map: du_{n+1}=((u-c)/u)(du_n+eta_n).
+ Sum over periods: Sum du=((u-c)/c) Sum eta (exit fluctuations: u/c times eta).  T(u)=duration of the period BEGUN by entering at speed u;
+ with te=dT/d(exit speed): Var rate of time per period=te^2 (u/c)^2 2ln(u/(u-c)) and te=T'(u).
+ D=(2pi)^2 VarT/(2T^3), Q/2=pi f VarT/T^2=(dlnT/dlnu)^2 * (2u-c)ln(u/(u-c))/(2c) = (dlnT/dlnu)^2 [1+(c/u)^2/12+...].
+ So the authors' formula is right up to 0.4% at c/u=.2, small noise (1/u^2), w->0. T must be defined from the ENTRY into the zone;
+ (with T of the flight PRECEDING entry one would get 1.56 instead of 1 at A=0).
+ Values: 1.0000, .5394, .2805, .2007 for A=0,5,20,40. Simulations at u=5 lie some 5-15% above (finite noise, see k8.out,k10.out);
+ at u=20,c=4 they agree within 3% (k10b.out).
+
+K9. Effective potential near the top: U(y)=A cos y-f y (y=x-pi). Force at the left zone edge = f-A sin(w/2).
+ (i) A sin(w/2)<f (A<A_c=f/sin(w/2)=7.172 for w=.2,f=.716): the potential maximum lies OUTSIDE the zone, upstream. A particle that stalls in the
+  zone sits on a downhill slope and drains forward; if thrown back over the maximum it has E>U_max, bounces off the previous (4.5 higher) side
+  and returns with the same energy. Trapped orbits never touch any zone and cannot be entered. So for A=0 and A=5 the running state IS the
+  infinite-time state (for all starts outside the frozen islands). The authors' statement is false there.
+ (ii) A>A_c (A=20,40): traps with energy 0<eps<.041 above the grazing energy (A=20) are reachable. Averaged diffusion coefficient
+  B(eps)=closed-orbit int Gam v dy ~ eps^{7/2} (zone friction ~s^2, v~s^{1/2}); numerically exponents 3.5006,3.506. Near eps=0 the generator is
+  (1/T) d_eps(eps^{7/2} d_eps): eps=0 is a natural boundary, invariant density uniform (finite trap weight), clearing time of level eps ~ eps^{-3/2},
+  equilibrium survival ~t^{-2/3}, dwell-time survival from a fixed start (and per entry) ~t^{-5/3}.  Mean dwell finite, second moment INFINITE
+  => Var x ~ t^{4/3}, D=int K^2/(B q) ~ int eps^2/eps^{7/2} d eps = infinity. Simulation k9b.out: local exponents -1.73,-1.68,-1.72 (decades 300-3000).
+ (iii) K1,K2: Gam>0 everywhere, unique steady state, gap nonzero. K1 has a shallow local well (depth .68, minimum at x=4.52, Gam=.0197): one slow real
+  eigenvalue -.0306 (time 33), already contained in D; bases centred at u=4.6, 2.3 and 0 agree (.590797,.590799,.590797 at large N).
+
+K10. Argument FOR (nearly a proof). Take the K8 family with w<2 asin(f/A), so no trap is reachable and the running state is the true
+ infinite-time state from any start outside the frozen islands. Let w->0 at fixed c,f: the chain of zone entry/exit speeds converges to one
+ independent of A (force x w <=2f x O(w)... ->0, zone transit time ->0). Flight time = A^{-1/2}[ln A+G(v_exit,v_entry)+o(1)], where G has only logarithmic
+ singularities at v=0, so finite variance rate s_G. Hence VarT/T^2 -> s_G/(ln A)^2 and Q/2=pi f s_G/(ln A)^2 -> 0 (not proved here: uniform control of o(1),
+ finiteness of s_G with left exits). Small-noise law: Q/2*(ln A)^2 = 2.87,3.32,3.57,3.72 at A=1e2,1e4,1e6,1e8.
+ Simulated: .2315 (A=40), .131 (A=200), .092 (A=1000) at c=1,f=.716; .204, .0665, .0267 at c=4,f=11.459, A=640,16000,1.6e6.
+ Decay is only logarithmic in A. With any uniform friction floor the frozen islands join in and the statement again needs "running branch".

@@ -1,0 +1,3 @@
+stage 1: closed forms derived by hand (Gaussian resolvent integral): a=J2/g^7, c=2J1/g^5, d=J0/(2g^3), J_n=int y^n exp(-(y-1+e^-y)/g^2) dy
+stage 2: closed forms = quadrature = matrix series (g .1-.5,1,4); W4 false; third-order coeff checked. (fixed own bug: missing factor p in -V' for harmonics p>1)
+stage 3: proofs.txt, verdicts.json written; done

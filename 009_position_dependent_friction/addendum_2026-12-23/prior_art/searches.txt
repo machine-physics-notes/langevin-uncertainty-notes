@@ -1,0 +1,51 @@
+MODEL: Anthropic Claude Opus 5.6 (claude-opus-5-6) | extended thinking: not visible to me from inside the session, effort setting reads 4 (low) | knowledge cutoff: October 2026 | tools: web + code
+1	200 application/pdf	https://arxiv.org/pdf/0707.2352	hp2008: 442958 bytes, pdf 26 pages
+2	429 application/json	https://api.openalex.org/works?per-page=12&search=%22From+ballistic+to+diffusive+behavior+in+periodic+potentials%22	c1_oa1: 356 bytes
+3	429 application/json	https://api.openalex.org/works?per-page=12&search=Burnett+coefficient+Langevin+periodic+potential+fourth+cumulant+displacement	c1_oa2: 356 bytes
+4	200 application/atom+xml; charset=utf-8	https://export.arxiv.org/api/query?search_query=abs:Burnett+AND+(abs:Langevin+OR+abs:periodic+OR+abs:homogenization)&max_results=25	ax_c1: 22605 bytes
+5	200 application/atom+xml; charset=utf-8	https://export.arxiv.org/api/query?search_query=abs:%22Lyons-Zheng%22&max_results=30	ax_c2: 7431 bytes
+6	200 application/atom+xml; charset=utf-8	https://export.arxiv.org/api/query?search_query=abs:underdamped+AND+abs:periodic+AND+(abs:cumulant+OR+abs:cumulants+OR+abs:kurtosis+OR+abs:%22non-Gaussian+parameter%22+OR+abs:%22large+deviation%22+OR+abs:%22large+deviations%22)&max_results=30	ax_c1b: 5662 bytes
+7	200 application/json; charset=utf-8	https://api.github.com/search/issues?q=repo:OpenRSI-Foundation/physics-commons+underdamped&per_page=30	gh1: 135051 bytes, 11 hits
+8	search	fourth cumulant Burnett coefficient underdamped Langevin Kramers periodic potential...	no direct hit; 1705.08083, Sivan-Farago PRE 98 052117
+9	search	Lyons-Zheng kinetic Langevin displacement Gaussian bound	general Lyons-Zheng only
+10	search	lowest band Hill operator E(k)/k^2 monotone	AMS Proc 114 (1992) minimal energy bands; no ratio result
+11	search	Josephson voltage noise cos phi quasiparticle pair interference	Levinson cond-mat/0212587, no cos phi
+12	search	TUR violation underdamped position-dependent friction	2202.10696, 1912.01469, 2608.20013, 2508.12936
+13	200 application/json; charset=utf-8	https://api.github.com/repos/OpenRSI-Foundation/physics-commons/issues/5864	gh5864: 9682 bytes
+14	200 application/json; charset=utf-8	https://api.github.com/search/issues?q=repo:OpenRSI-Foundation/physics-commons+Fischer-Chun-Seifert+OR+%22PC-90596%22&per_page=50	gh_tur: 68446 bytes, 7 hits
+15	200 application/pdf	https://arxiv.org/pdf/2202.10696	ax_dechant: 2105148 bytes, pdf 23 pages
+16	200 application/pdf	https://arxiv.org/pdf/2608.20013	ax_vv2608: 1176973 bytes, pdf 53 pages
+17	200 application/pdf	https://arxiv.org/pdf/2110.02213	ax_piet: 943496 bytes, pdf 11 pages
+18	200 application/pdf	https://arxiv.org/pdf/1702.05070	ax_sheldon: 1091677 bytes, pdf 6 pages
+19	search	cos phi term Josephson noise quasiparticle-pair interference Likharev Semenov linewidth	1702.05070, 1104.2800, Zorin 1981 (cited only)
+20	search	TUR Josephson voltage noise 4kTV/I cos phi	2406.14435, 2408.01281, Grossmann bachelor thesis
+21	search	inhomogeneous friction washboard current diffusion Mahato Reenbohn	cond-mat/0207350 overdamped; no underdamped
+22	200 text/plain; charset=utf-8	https://raw.githubusercontent.com/JD-AI-Research-Labs/physics-commons-pc90596/0b401995885da8e47368245a2404493cb68be4eb/proof.md	gh_proof: 11435 bytes
+23	200 text/plain; charset=utf-8	https://raw.githubusercontent.com/JD-AI-Research-Labs/physics-commons-pc90596/0b401995885da8e47368245a2404493cb68be4eb/stationary.md	gh_stationary: 10657 bytes
+24	200 application/pdf	https://arxiv.org/pdf/2406.14435	ax_scheer: 522228 bytes, pdf 19 pages
+25	200 application/pdf	https://iqi.rwth-aachen.de/wp-content/uploads/theses/grossmann_bachelor.pdf	th_grossmann: 652616 bytes, pdf 59 pages
+26	200 application/atom+xml; charset=utf-8	https://export.arxiv.org/api/query?search_query=(au:Mahato+OR+au:Reenbohn+OR+au:Saikia+OR+au:Kharkongor)+AND+abs:friction&max_results=40	ax_mahato: 29021 bytes
+27	200 application/pdf	https://arxiv.org/pdf/1403.1883	ax_1403: 856863 bytes, pdf 31 pages
+28	200 application/pdf	https://arxiv.org/pdf/1208.2150	ax_1208: 769016 bytes, pdf 29 pages
+29	200 text/plain; charset=utf-8	https://raw.githubusercontent.com/JD-AI-Research-Labs/physics-commons-pc90596/0b401995885da8e47368245a2404493cb68be4eb/proof.md	gh_proof_md: 11435 bytes
+30	200 application/pdf	https://arxiv.org/pdf/1912.01469	ax_fcs: 1534474 bytes, pdf 10 pages
+31	200 application/pdf	https://arxiv.org/pdf/0805.0112	ax_pv: 222366 bytes, pdf 21 pages
+32	200 application/json	https://api.crossref.org/works?rows=12&query.bibliographic=Zorin+voltage+fluctuations+Josephson+tunnel+junctions+1981&select=title,DOI,abstract,issued,container-title,author	cr_zorin: 7741 bytes
+33	200 application/json	https://api.crossref.org/works?rows=20&query.bibliographic=Josephson+junction+noise+cos+phi+term+quasiparticle+pair+interference+fluctuations&select=title,DOI,abstract,issued,container-title,author	cr_cosphi: 11462 bytes
+34	200 text/html; charset=utf-8	https://link.springer.com/chapter/10.1007/978-981-16-5141-0_8	sch_chapter: 346434 bytes
+35	429 application/json	https://api.semanticscholar.org/graph/v1/paper/arXiv:1702.05070/citations?fields=title,year,externalIds,abstract&limit=60	s2_sheldon: 174 bytes
+36	search	Proesmans Derrida WKB ring SCGF theta(k)/k^2	1809.10587 (to be read)
+37	search	Langevin displacement forward/backward Brownian half difference	Cattiaux-Chafai-Motsch 0811.0600; Cattiaux et al 1104.2198; no identity
+38	search	Bloch lambda(k)<=A k^2, Burnett sign 1D Conca Orive Vanninathan	1305.7209, 2010.04469; Conca-Orive-Vanninathan
+39	200 application/pdf	https://arxiv.org/pdf/1809.10587	ax_pd: 236277 bytes, pdf 18 pages
+40	200 application/pdf	https://arxiv.org/pdf/1104.2800	ax_lepp: 186778 bytes, pdf 5 pages
+41	200 application/pdf	https://arxiv.org/pdf/1305.7209	ax_1305: 195843 bytes, pdf 16 pages
+42	200 text/html; charset=utf-8	https://arxiv.org/abs/0707.2352	abs_hp: 39845 bytes
+43	200 application/atom+xml; charset=utf-8	https://export.arxiv.org/api/query?search_query=abs:underdamped+AND+(abs:%22uncertainty+relation%22+OR+abs:%22uncertainty+relations%22)&max_results=50	ax_tur: 49206 bytes
+44	200 application/json	https://api.crossref.org/works?rows=5&query.bibliographic=Conca+Orive+Vanninathan+On+Burnett+coefficients+in+periodic+media&select=title,DOI,abstract,issued,container-title	cr_conca: 2133 bytes
+45	search	Zorin 1981 finite-capacitance Josephson fluctuations; Likharev	OSTI 5698911 abstract only; PRL 45 2132 (Koch et al.)
+46	search	underdamped MSD exact identity noise time-reversed	no identity; 1901.05715, 2203.05512, 2609.32446
+47	200 application/pdf	https://arxiv.org/pdf/1901.05715	ax_vvh: 475711 bytes, pdf 14 pages
+48	200 application/json; charset=utf-8	https://api.github.com/repos/OpenRSI-Foundation/physics-commons/issues/5864/comments	gh5864c: 2494 bytes
+49	200 application/atom+xml; charset=utf-8	https://export.arxiv.org/api/query?search_query=au:Nyawo+AND+au:Touchette&max_results=10	ax_nt: 7726 bytes
+50	search	Hairer Pavliotis JSP 131 2008 "fourth cumulant" theorem	JSP 131:175-202, doi 10.1007/s10955-008-9493-3; author PDFs hairer.org/papers/WeakCoupling.pdf located, not opened (cap reached)

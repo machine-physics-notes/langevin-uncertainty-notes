@@ -1,0 +1,60 @@
+Numbered log of every web request (written before the request is made; cap 30)
+1. pdf https://arxiv.org/pdf/0807.2725
+     -> HTTP 200 application/pdf 224983 bytes; 21 pages, 35903 chars; '\n=== PAGE 1 ===\narXiv:0807.2725v2  [cond-mat.stat-mech]  18 Jul 2008\nRatchet eﬀect in inhomogeneous inertial systems: I. Adiabatic\ncase\nW. L. Reenbohn'
+2. oa https://api.openalex.org/works?per-page=25&select=id,doi,title,publication_year,open_access,abstract_inverted_index&search=thermodynamic%20uncertainty%20relation%20Josephson%20junction
+     -> HTTP 200 application/json 64469 bytes; 1741 hits
+3. oa https://api.openalex.org/works?per-page=25&select=id,doi,title,publication_year,open_access,abstract_inverted_index&search=thermodynamic%20uncertainty%20relation%20underdamped%20periodic%20potential%20violation
+     -> HTTP 200 application/json 61057 bytes; 265 hits
+4. pdf https://scipost.org/10.21468/SciPostPhys.17.5.140/pdf
+     -> HTTP 200 application/pdf 300959 bytes; 19 pages, 53585 chars; '\n=== PAGE 1 ===\nSciPost Phys. 17, 140 (2024)\nThe superconducting clock-circuit:\nImproving the coherence of Josephson radiation\nbeyond the thermodynami'
+5. pdf https://arxiv.org/pdf/2608.20013
+     -> HTTP 200 application/pdf 1176973 bytes; 53 pages, 136326 chars; '\n=== PAGE 1 ===\nExact Fluctuation-Response Relations for Underdamped Langevin Dynamics\nTan Van Vu,1, ∗Van Tuan Vo,2 Ruicheng Bao,3 and Keiji Saito4\n1C'
+6. oa https://api.openalex.org/works?per-page=25&select=id,doi,title,publication_year,open_access,abstract_inverted_index&search=superionic%20conductor%20diffusion%20coefficient%20Brownian%20motion%20periodic%20potential%20weak%20potential%20perturbation%20expansion%20arbitrary%20friction&filter=publication_year:1970-2002
+     -> HTTP 200 application/json 4023 bytes; 2 hits
+7. oa https://api.openalex.org/works?per-page=25&select=id,doi,title,publication_year,open_access,abstract_inverted_index&search=underdamped%20Brownian%20periodic%20potential%20inhomogeneous%20friction%20diffusion%20coefficient%20mean%20velocity%20Reenbohn%20Mahato
+     -> HTTP 200 application/json 5516 bytes; 3 hits
+8. pdf https://arxiv.org/pdf/2407.05507
+     -> HTTP 200 application/pdf 3143834 bytes; 20 pages, 89247 chars; '\n=== PAGE 1 ===\nWork extraction with feedback control using limited resources\nHarrison Hartle,1, ∗David Wolpert,1 Andrew J. Stier,1 Christopher P. Kem'
+9. oa https://api.openalex.org/works?per-page=25&select=id,doi,title,publication_year,open_access,abstract_inverted_index&search=Brownian%20motion%20periodic%20potential%20mobility%20diffusion%20coefficient%20Fokker-Planck%20superionic%20conductor&filter=publication_year:1970-1995
+     -> HTTP 200 application/json 1903 bytes; 1 hits
+10. oa https://api.openalex.org/works?per-page=25&select=id,doi,title,publication_year,open_access,abstract_inverted_index&search=voltage%20noise%20resistively%20shunted%20Josephson%20junction%20thermal%20fluctuations%20low-frequency%20spectral%20density%20dynamic%20resistance&filter=publication_year:1968-1995
+     -> HTTP 200 application/json 47626 bytes; 40 hits
+11. oa https://api.openalex.org/works?per-page=25&select=id,doi,title,publication_year,open_access,abstract_inverted_index&search=Quantum%20Brownian%20motion%20in%20a%20periodic%20potential%20mobility%20perturbation%20weak%20potential%20classical%20limit
+     -> HTTP 200 application/json 69157 bytes; 1170 hits
+12. raw http://export.arxiv.org/api/query?search_query=abs:underdamped+AND+abs:periodic+AND+abs:diffusion+AND+%28abs:perturbation+OR+abs:perturbative+OR+abs:kurtosis+OR+abs:Burnett+OR+abs:cumulant+OR+abs:non-Gaussian%29&max_results=60
+     -> HTTP 429 text/html 14 bytes
+13. raw http://export.arxiv.org/api/query?search_query=abs:underdamped+AND+%28abs:%22thermodynamic+uncertainty%22%29&max_results=60
+     -> HTTP 429 text/html 14 bytes
+14. WebSearch (logged just after the call and first misnumbered 12) "second-order perturbation theory weak periodic potential diffusion coefficient Brownian particle arbitrary friction ... Klein-Kramers small potential amplitude"
+15. pdf https://hal.science/jpa-00210531v1/file/ajp-jphys_1987_48_7_1093_0.pdf
+     -> HTTP 200 application/pdf 2863225 bytes; 19 pages, 61985 chars; '\n=== PAGE 1 ===\nHAL Id: jpa-00210531\nhttps://hal.science/jpa-00210531v1\nSubmitted on 4 Feb 2008\nHAL is a multi-disciplinary open access archive\nfor th'
+16. pdf https://escholarship.org/content/qt8sp364m8/qt8sp364m8.pdf
+     -> HTTP 202 text/html; charset=UTF-8 0 bytes; not readable as PDF (Cannot open empty file: filename='papers\\koch1980.pdf'.)
+17. oa https://api.openalex.org/works?per-page=25&select=id,doi,title,publication_year,open_access,abstract_inverted_index&search=underdamped%20Langevin%20thermodynamic%20uncertainty%20relation%20precision%20of%20currents%20free%20diffusion%20bound%20position-dependent%20friction&filter=publication_year:2016-2026
+     -> HTTP 200 application/json 76727 bytes; 89 hits
+18. pdf https://arxiv.org/pdf/1912.01469
+     -> HTTP 200 application/pdf 1534474 bytes; 10 pages, 44888 chars; '\n=== PAGE 1 ===\nFree diﬀusion bounds the precision of currents in underdamped dynamics\nLukas P. Fischer, Hyun-Myung Chun,∗and Udo Seifert\nII. Institut'
+19. pdf https://arxiv.org/pdf/0805.0112
+     -> HTTP 200 application/pdf 222366 bytes; 21 pages, 43590 chars; '\n=== PAGE 1 ===\narXiv:0805.0112v2  [cond-mat.stat-mech]  2 May 2008\nDIFFUSIVE TRANSPORT IN PERIODIC\nPOTENTIALS: UNDERDAMPED DYNAMICS\nG.A. Pavliotis\nDe'
+20. pdf https://www.osti.gov/servlets/purl/6235657
+     -> HTTP 200 application/pdf 2949532 bytes; 64 pages, 112202 chars; '\n=== PAGE 1 ===\n4\nLBL-26444\nAPR 2 JE, 1988\nUNIVERSITY OF CALIFORNIA\n""\nMaterials & Chemical \nSciences Division\nPresented at the NATO Advanced Study In'
+21. oa https://api.openalex.org/works?per-page=25&select=id,doi,title,publication_year,open_access,abstract_inverted_index&filter=cites:W2992868009&per-page=100
+     -> HTTP 200 application/json 97619 bytes; 35 hits
+22. oa https://api.openalex.org/works?per-page=25&select=id,doi,title,publication_year,open_access,abstract_inverted_index&search=non-Gaussian%20parameter%20kurtosis%20fourth%20cumulant%20displacement%20underdamped%20Brownian%20particle%20periodic%20potential%20long-time
+     -> HTTP 200 application/json 13875 bytes; 5 hits
+23. oa https://api.openalex.org/works?per-page=25&select=id,doi,title,publication_year,open_access,abstract_inverted_index&search=space-dependent%20friction%20underdamped%20Brownian%20particle%20tilted%20periodic%20potential%20diffusion%20coefficient%20fluctuations%20suppressed%20below
+     -> HTTP 200 application/json 87941 bytes; 60 hits
+24. pdf https://zenodo.org/records/24912141/files/A%20finite-time%20counterexample%20to%20the%20odd-power%20free-diffusion%20bound.pdf
+     -> HTTP 410 text/html; charset=utf-8 34784 bytes; 2 pages, 810 chars; '\n=== PAGE 1 ===\nSkip to main\n[image]\nCommunities\nMy dashboard\nLog in Sign up\nGone\nThe record you are trying to access was removed from Zenodo. The\nmet'
+25. pdf https://arxiv.org/pdf/1705.08083
+     -> HTTP 200 application/pdf 1582637 bytes; 21 pages, 89988 chars; '\n=== PAGE 1 ===\narXiv:1705.08083v2  [cond-mat.stat-mech]  17 Aug 2017\nUnifying description of the damping regimes of a stochastic particle in a period'
+26. pdf https://arxiv.org/pdf/2202.10696
+     -> HTTP 200 application/pdf 2105148 bytes; 23 pages, 90236 chars; '\n=== PAGE 1 ===\nBounds on the precision of currents in underdamped Langevin dynamics\nAndreas Dechant1\n1Department of Physics #1, Graduate School of Sc'
+27. oa https://api.openalex.org/works?per-page=25&select=id,doi,title,publication_year,open_access,abstract_inverted_index&search=cosine%20phi%20quasiparticle%20pair%20interference%20conductance%20Josephson%20junction%20thermal%20noise%20voltage%20fluctuations%20Brownian%20motion
+     -> HTTP 200 application/json 21973 bytes; 4 hits
+28. oa https://api.openalex.org/works?per-page=25&select=id,doi,title,publication_year,open_access,abstract_inverted_index&search=Burnett%20coefficient%20fourth-order%20cumulant%20tracer%20inertial%20particle%20periodic%20potential%20Langevin%20homogenization%20weak-coupling%20expansion
+     -> HTTP 200 application/json 1531 bytes; 0 hits
+29. oa https://api.openalex.org/works?per-page=25&select=id,doi,title,publication_year,open_access,abstract_inverted_index&filter=title.search:%22periodic%20potential%22,publication_year:1969-1995,title_and_abstract.search:(Brownian%20OR%20diffusion%20OR%20Fokker-Planck%20OR%20mobility)&per-page=100
+     -> HTTP 200 application/json 70778 bytes; 75 hits
+30. oa https://api.openalex.org/works?per-page=25&select=id,doi,title,publication_year,open_access,abstract_inverted_index&search=violation%20thermodynamic%20uncertainty%20relation%20one-dimensional%20underdamped%20position-dependent%20friction%20inhomogeneous%20damping%20tilted%20periodic%20potential%20long-time&filter=publication_year:2016-2026
+     -> HTTP 200 application/json 52002 bytes; 12 hits

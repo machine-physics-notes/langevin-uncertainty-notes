@@ -1,0 +1,170 @@
+{
+ "verdicts": [
+  {
+   "claim": "G1",
+   "verdict": "CONFIRMED (as an absence: nothing found; not proof)",
+   "confidence": "moderate-high",
+   "evidence": [
+    {
+     "source": "https://arxiv.org/abs/2202.10696",
+     "place": "Sec. VI, Eqs. 96-99, p. 11",
+     "what_it_says_in_my_words": "Treats position-dependent friction in general, gives a bound but no example and no violation; leaves the behaviour open."
+    },
+    {
+     "source": "https://arxiv.org/abs/0807.2725",
+     "place": "Eq. 2.1 region, Abstract",
+     "what_it_says_in_my_words": "Same model with a constant force and uniform temperature (gamma0(1-lambda sin(x+phi)), lambda=0.9, phi=0.35); computes the mean current only, no diffusion coefficient or uncertainty product."
+    },
+    {
+     "source": "https://arxiv.org/abs/cond-mat/0207350",
+     "place": "Eqs. 5-9, Sec. III B",
+     "what_it_says_in_my_words": "OVERDAMPED version: closed forms for current and D, Peclet number raised by friction inhomogeneity; no comparison with entropy production."
+    },
+    {
+     "source": "https://arxiv.org/abs/0807.4395",
+     "place": "Sec. II-III",
+     "what_it_says_in_my_words": "Underdamped, nonuniform friction, uniform T, square-wave drive; D measured by simulation; no uncertainty product."
+    },
+    {
+     "source": "https://arxiv.org/abs/2405.12305",
+     "place": "Conclusions",
+     "what_it_says_in_my_words": "Only names position-dependent damping as a possible future application."
+    },
+    {
+     "source": "https://arxiv.org/abs/2609.04957",
+     "place": "Eqs. 2-4",
+     "what_it_says_in_my_words": "State-dependent friction-like forcing (van der Pol) breaks the relation, but with CONSTANT noise and an active, non-thermal drive: a different mechanism."
+    }
+   ],
+   "what_was_not_checked": "Paywalled chapter 10.1007/978-981-16-5141-0_8 (Iawphniaw, Dey, Saikia 2021; title: current AND diffusion in an underdamped inhomogeneous periodic system), closest unread risk. Paywalled Mahato-group papers (J. Stat. Mech. P03011 2009; aab01a 2018; Physica D 134856 2025). Theses, non-English papers."
+  },
+  {
+   "claim": "G2",
+   "verdict": "REFUTED",
+   "confidence": "high",
+   "evidence": [
+    {
+     "source": "https://arxiv.org/abs/2202.10696",
+     "place": "Sec. VI, after Eq. 99, p. 11",
+     "what_it_says_in_my_words": "No proof that the ordinary relation survives. The two contributions no longer split into positive terms, so no ordering against the overdamped entropy production is established, and the matter is deferred.",
+     "quotation": "We leave the question of whether this can be realized by a concrete system"
+    }
+   ],
+   "what_was_not_checked": "Published journal version, if it differs from arXiv v1."
+  },
+  {
+   "claim": "G3",
+   "verdict": "CONFIRMED (indexed citers only)",
+   "confidence": "moderate",
+   "citing_papers_screened": [
+    "2608.20013 (local full text keyword-scanned)",
+    "2609.04957 (local full text: model section read, rest scanned)",
+    "2203.05512 (local full text keyword-scanned)",
+    "2305.18914 = PRResearch 5 043280 (abstract)",
+    "2305.11287 = PRE 109 L012101 (abstract)",
+    "PRE 107 044132 (abstract)",
+    "2411.02876 = PRE 111 054139 (abstract)",
+    "2310.17929 (abstract)",
+    "10.1007/978-3-032-02204-2_3 (title only, no abstract)",
+    "2611.26267 (abstract)"
+   ],
+   "evidence": [
+    {
+     "source": "https://api.openalex.org/works?filter=cites:W4221142596",
+     "place": "10 works",
+     "what_it_says_in_my_words": "None announces a system with position-dependent friction."
+    },
+    {
+     "source": "https://api.semanticscholar.org/graph/v1/paper/arXiv:2202.10696/citations",
+     "place": "6 works, all contained in the OpenAlex set",
+     "what_it_says_in_my_words": "Same."
+    }
+   ],
+   "important_caution": "Section VI asks whether its bound can be TIGHTER than the overdamped relation (right side of Eq. 99 below the overdamped entropy production), i.e. LESS precision allowed. That is the opposite direction to a violation. Finding A should not be described as answering that question.",
+   "what_was_not_checked": "Full texts of 7 of the 10; citers missing from both indexes."
+  },
+  {
+   "claim": "G4",
+   "verdict": "CONFIRMED",
+   "confidence": "high",
+   "evidence": [
+    {
+     "source": "https://arxiv.org/abs/1712.01216",
+     "place": "Eq. 1",
+     "what_it_says_in_my_words": "One constant friction coefficient, noise 2T gamma."
+    },
+    {
+     "source": "https://arxiv.org/abs/1912.01469",
+     "place": "Eq. 4; conjecture Eqs. 31-33",
+     "what_it_says_in_my_words": "Constant friction and temperature; conjecture tied to Eq. 4 without velocity-dependent forces."
+    },
+    {
+     "source": "https://github.com/OpenRSI-Foundation/physics-commons/issues/4225",
+     "place": "Statement / Model",
+     "what_it_says_in_my_words": "PC-90596 fixes a constant gamma > 0. So the finding lies outside the listed conjecture and does not refute it."
+    }
+   ],
+   "what_was_not_checked": "Later edits of the listing on the website."
+  },
+  {
+   "claim": "G5",
+   "verdict": "CONFIRMED (as an absence: nothing found; not proof)",
+   "confidence": "moderate",
+   "evidence": [
+    {
+     "source": "OpenAlex title/abstract search (searches.txt no. 28)",
+     "place": "1 hit",
+     "what_it_says_in_my_words": "Kurtosis / Burnett / non-Gaussian terms with variable friction or periodic potential: only an unrelated finance preprint."
+    },
+    {
+     "source": "https://arxiv.org/abs/1702.05070",
+     "place": "Eqs. 7, 12, 13; Sec. II end",
+     "what_it_says_in_my_words": "Josephson junction with dissipation G(1+eps cos phase) AND matching thermal noise: the same model as ours, already written down. Experiments cited there give eps near -1 at low temperature, i.e. friction larger where V=-cos(phase) is higher, the geometry of Findings A and B. Studies noise spectra only: no phase diffusion, no fourth cumulant."
+    },
+    {
+     "source": "https://arxiv.org/abs/1607.01122",
+     "place": "Abstract, model",
+     "what_it_says_in_my_words": "Underdamped, inhomogeneous friction, sinusoidal drive: resonance and ratchet current, no higher cumulants."
+    },
+    {
+     "source": "https://api.openalex.org/works?filter=cites:(five Mahato-group papers)",
+     "place": "42 citing works by title and abstract start",
+     "what_it_says_in_my_words": "None mentions kurtosis or a fourth cumulant."
+    }
+   ],
+   "what_was_not_checked": "No dedicated Buttiker-Landauer search was made. The 1970s-80s cos-phi noise literature (e.g. J. Phys. E 10, 1977, analogue junction) and surface-diffusion papers were seen by title only. 10.1007/978-981-16-5141-0_8 unread."
+  },
+  {
+   "claim": "G6",
+   "verdict": "CONFIRMED (as of 2026-12-23)",
+   "confidence": "high",
+   "evidence": [
+    {
+     "source": "https://api.github.com/search/issues (repo OpenRSI-Foundation/physics-commons)",
+     "place": "queries 2-7, 10, 37, 39 in searches.txt",
+     "what_it_says_in_my_words": "Four exact friction phrases: 0 hits each. 'multiplicative noise underdamped': 0. 'multiplicative': 60 hits, first 30 titles seen, none relevant. 'friction': 41 hits, all titles seen, only 4225/2507/2513 are in this area and they use constant friction."
+    }
+   ],
+   "what_was_not_checked": "The other 30 'multiplicative' titles; the query 'friction uncertainty' was rate-limited; linked external repositories; differently worded submissions."
+  }
+ ],
+ "novelty_bottom_line": "No prior report of Findings A, B or C was found. The MODEL is not new: it was studied in 2008 under constant force (mean current only) and is the standard Josephson junction with a cos-phi conductance. What appears new is the long-time uncertainty-product violation, the negative fourth cumulant and the low-friction covariance formula. This is absence of evidence from 40 requests, not proof of novelty.",
+ "closest_prior_work": [
+  "arXiv:0807.2725 Reenbohn & Mahato (same model, constant force, mean current)",
+  "arXiv:0807.4395 Saikia & Mahato (same friction, square-wave drive, D measured)",
+  "arXiv:cond-mat/0207350 Dan & Jayannavar (overdamped, current, D, Peclet number)",
+  "arXiv:2202.10696 Dechant Sec. VI (general bound, open question in the opposite direction)",
+  "arXiv:1702.05070 Sheldon, Peotta, Di Ventra (cos-phi junction with matching noise)",
+  "10.1007/978-981-16-5141-0_8 Iawphniaw, Dey, Saikia 2021 (UNREAD, should be read)"
+ ],
+ "which_claim_is_false_and_why": "G2. Section VI proves no such thing; it says the ordering against the overdamped relation is undetermined and leaves it to later work.",
+ "lindner_sokolov": "No open copy: OpenAlex lists it closed with no repository full text. Abstract only read: matrix-continued-fraction numerics at intermediate friction, Langevin simulation at weak noise, two-state theory. The abstract mentions neither a low-friction formula nor fD/<v>; the body is UNVERIFIABLE here.",
+ "sources_opened": [
+  "arXiv 2202.10696, 1712.01216, 1912.01469, 2405.12305, 2609.04957 (relevant sections)",
+  "arXiv 0807.2725, 0807.4395, 1607.01122, cond-mat/0207350, 1702.05070 (relevant sections)",
+  "board issue 4225, 5428",
+  "keyword scan only: 2608.20013, 2106.01599, 2204.08421, 2203.05512, 1905.08854, 2110.02213, 2508.12936, 2511.22079, 2403.00048"
+ ],
+ "requests_used": 40,
+ "note": "Request 21 fetched an unrelated paper (wrongly guessed arXiv number 0807.4394); ignore it."
+}

@@ -1,0 +1,8 @@
+Lifson-Jackson g*D (overdamped): 0.21492383425251785
+g 1.5 V k4.py g*D 0.11601921 lam4/D 2.644999 | driven g*D 0.11687219 c2 2.644476
+g 1.5 -V(-x) k4.py g*D 0.11336033 lam4/D 2.659009 | driven g*D 0.11417498 c2 2.658487
+g 20.0 V k4.py g*D 0.21283295 lam4/D 2.076826 | driven g*D 0.23344492 c2 1.988214
+g 20.0 -V(-x) k4.py g*D 0.21272874 lam4/D 2.077782 | driven g*D 0.23332728 c2 1.989155
+g 100.0 V k4.py g*D 0.21483852 lam4/D 2.072828 | driven g*D 0.36603406 c2 1.019526
+g 100.0 -V(-x) k4.py g*D 0.21483421 lam4/D 2.072868 | driven g*D 0.36602904 c2 1.019547
+cos x, g=1: k4.py D 0.48266552 | driven D 0.48269926 | D at f=.001: 0.48266586

@@ -1,0 +1,214 @@
+{
+ "self_id": "MODEL: Anthropic Claude Opus 5.6 (claude-opus-5-6) | extended thinking: not visible to me from inside the session, effort setting reads 4 (low) | knowledge cutoff: October 2026 | tools: web + code",
+ "claims": {
+  "C1": {
+   "verdict": "partly found",
+   "nearest": [
+    {
+     "ref": "physics-commons #5864 (misterjac / J. Damboeck), 'The first-order current bound at high friction for all times and weights', opened 2026-12-23T19:44Z",
+     "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/5864",
+     "read": "full text of issue and of proof.md; stationary.md skimmed only",
+     "contains": "For every nonconstant smooth V and |f|<=M there is a friction threshold beyond which the strict bound holds at every nonzero force, every time, every smooth weight. End of proof.md sec. 5: liminf Var Y/(2 eps^2 S) exceeds j/f by at least c1 f^2. MY inference (not stated there): the symmetry theta(k)=theta(-f-k) gives D(f)-<v>/f = lam4 f^2 + O(f^4), so this implies lam4>0 at high friction.",
+     "lacks": "Explicit threshold: it says 'The proof gives existence of the threshold'. Does not state lam4 or the fourth cumulant. Unreviewed (label needs-review). I did not verify the proof."
+    },
+    {
+     "ref": "physics-commons #4977, #5105, #5428",
+     "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/4977",
+     "read": "opening part of issue text only (first 900 characters)",
+     "contains": "weak drive: finite times; reduction to the long-time limit; long-time bound for weak potentials (#5105)",
+     "lacks": "arbitrary potential at high friction in the long-time limit"
+    },
+    {
+     "ref": "Hairer, Pavliotis, J. Stat. Phys. 131, 175 (2008), arXiv:0707.2352",
+     "url": "https://arxiv.org/abs/0707.2352",
+     "read": "arXiv v1: theorem list and relevant passages read, whole text keyword-searched; journal PDF not opened",
+     "contains": "The tangent identity used as a tool: L(d_q phi) = V'' d_p phi up to scaling (proof of Prop. 6.6); D <= Dbar/g for all g (Prop. 4.1); next large-g correction to D",
+     "lacks": "any fourth cumulant, any threshold on g"
+    },
+    {
+     "ref": "Pavliotis, Vogiannou arXiv:0805.0112; Joubaud, Pavliotis, Stoltz arXiv:1403.1883; Latorre, Pavliotis, Kramer arXiv:1208.2150",
+     "url": "https://arxiv.org/abs/0805.0112",
+     "read": "full texts downloaded, keyword-searched only",
+     "contains": "diffusion/drift in periodic potentials",
+     "lacks": "no occurrence of fourth cumulant, Burnett or kurtosis"
+    }
+   ],
+   "note": "The qualitative statement is on the board since today; what may remain new is the explicit g0(V). Risken's book not opened.",
+   "searches": 7
+  },
+  "C2": {
+   "verdict": "not found",
+   "nearest": [
+    {
+     "ref": "Hairer, Pavliotis arXiv:0707.2352, Prop. 4.1",
+     "url": "https://arxiv.org/abs/0707.2352",
+     "read": "relevant passage",
+     "contains": "long-time consequence D <= Dbar/g with Dbar <= 1/beta",
+     "lacks": "the pathwise representation, finite-time identity, exponential moment bound"
+    },
+    {
+     "ref": "Cattiaux, Chafai, Guillin arXiv:1104.2198 (CLT for additive functionals of ergodic Markov diffusions)",
+     "url": "https://arxiv.org/abs/1104.2198",
+     "read": "search summary only",
+     "contains": "forward/reversed-generator martingale approach to additive functionals",
+     "lacks": "the kinetic Langevin displacement identity as far as the summary shows"
+    },
+    {
+     "ref": "Lyons-Zheng literature, e.g. arXiv:1007.3900 (Takeda, Trutnau)",
+     "url": "https://arxiv.org/abs/1007.3900",
+     "read": "abstract",
+     "contains": "related forward/backward methods for non-symmetric diffusions",
+     "lacks": "Langevin displacement"
+    }
+   ],
+   "note": "Weak negative. The ingredients (forward/backward Wiener processes of a reversed diffusion, Cauchy-Schwarz) are standard, so an unindexed remark, textbook exercise or lemma is plausible; only 3 searches were aimed at it.",
+   "searches": 4
+  },
+  "C3": {
+   "verdict": "partly found",
+   "nearest": [
+    {
+     "ref": "Conca, Orive, Vanninathan, 'On Burnett coefficients in periodic media', J. Math. Phys. (2006)",
+     "url": "https://doi.org/10.1063/1.2179048",
+     "read": "abstract",
+     "contains": "The next-order (Burnett) tensor after the homogenized matrix is negative semidefinite for general periodic structures. Hence the kappa^4 term of the first Bloch eigenvalue is <= 0 and, by k = i kappa, the k^4 term of theta is >= 0: the local version of C3, in any dimension.",
+     "lacks": "monotonicity over the whole zone or all k, and the Fisher-information/Wronskian identity (not in the abstract)"
+    },
+    {
+     "ref": "Tsobgni Nyawo, Touchette arXiv:1606.02602, PRE 94, 032101 (2016)",
+     "url": "https://arxiv.org/abs/1606.02602",
+     "read": "abstract",
+     "contains": "SCGF and rate function of the ring current by Fourier-Bloch decomposition; upper bound on the rate function compared with the entropic bound",
+     "lacks": "monotone ratio not mentioned"
+    },
+    {
+     "ref": "Proesmans, Derrida arXiv:1809.10587",
+     "url": "https://arxiv.org/abs/1809.10587",
+     "read": "full text keyword-searched",
+     "contains": "SCGF on a ring by WKB, strict convexity",
+     "lacks": "monotone ratio"
+    },
+    {
+     "ref": "'Periodic potentials with minimal energy bands', Proc. AMS 114 (1992)",
+     "url": "https://www.ams.org/proc/1992-114-01/S0002-9939-1992-1089400-2/",
+     "read": "search summary only",
+     "contains": "minimises the width of the lowest Hill band",
+     "lacks": "ratio statement"
+    }
+   ],
+   "note": "The parabolic bound theta >= D k^2 is of the type in Gingrich et al. 2017 / Pietzonka et al. 2016, which I did not open here. Hill-operator literature got only two searches.",
+   "searches": 3
+  },
+  "C4": {
+   "verdict": "not found",
+   "nearest": [
+    {
+     "ref": "Dechant arXiv:2202.10696",
+     "url": "https://arxiv.org/abs/2202.10696",
+     "read": "sec. VI and the 1D periodic part read",
+     "contains": "Sec. VI derives the bound for coordinate-dependent friction and temperature, says it may be tighter than the overdamped relation, and leaves a concrete realisation to future research; elsewhere says no 1D counterexamples are known",
+     "lacks": "any concrete violation or value of Q. So the question is posed there, not answered"
+    },
+    {
+     "ref": "Pietzonka arXiv:2110.02213",
+     "url": "https://arxiv.org/abs/2110.02213",
+     "read": "abstract; full text keyword-searched",
+     "contains": "underdamped violation by a clock with an oscillator coupled to a second degree of freedom",
+     "lacks": "one-dimensional single particle, position-dependent friction"
+    },
+    {
+     "ref": "Van Vu, Vo, Bao, Saito arXiv:2608.20013",
+     "url": "https://arxiv.org/abs/2608.20013",
+     "read": "abstract and keyword-located passages",
+     "contains": "uncertainty factor decaying exponentially with dissipation, already in driven free diffusion, for velocity-resolved currents",
+     "lacks": "the plain distance travelled"
+    },
+    {
+     "ref": "Mahato and coworkers: arXiv:0807.4395 (current and diffusion, nonuniform friction, square-wave drive), arXiv:0807.2725, 0805.0077 (constant force, matrix continued fraction)",
+     "url": "https://arxiv.org/abs/0807.4395",
+     "read": "abstracts",
+     "contains": "underdamped motion with periodic friction; D computed and transport called largely coherent",
+     "lacks": "uncertainty product (abstracts)"
+    },
+    {
+     "ref": "Chapter doi 10.1007/978-981-16-5141-0_8",
+     "url": "https://link.springer.com/chapter/10.1007/978-981-16-5141-0_8",
+     "read": "abstract (paywalled)",
+     "contains": "driven underdamped inhomogeneous periodic system: dependence of particle current and diffusion on the parameters",
+     "lacks": "uncertainty relation, lower bound"
+    },
+    {
+     "ref": "Van Vu, Hasegawa arXiv:1901.05715",
+     "url": "https://arxiv.org/abs/1901.05715",
+     "read": "abstract; full text keyword-searched",
+     "contains": "lower bound with entropy production plus dynamical activity; reports violation of the original bound",
+     "lacks": "universal floor for Q alone; I saw nothing contradicting C4, but did not evaluate the bound on C4's example"
+    }
+   ],
+   "note": "Data in the Mahato-group papers could contain Q<1 points unnoticed by the authors.",
+   "searches": 4
+  },
+  "C5": {
+   "verdict": "not found",
+   "nearest": [
+    {
+     "ref": "A. B. Zorin, 'Fluctuations in finite-capacitance Josephson tunnel junctions', Sov. J. Low Temp. Phys. (1981)",
+     "url": "https://doi.org/10.1063/10.0030533",
+     "read": "abstract",
+     "contains": "general expression for the voltage noise spectrum; S_V(0) versus mean voltage for beta << 1; compared with the generalized resistive model and with the normal-state junction",
+     "lacks": "abstract mentions neither cos phi nor a value below 4kTV/I; computed case is small capacitance"
+    },
+    {
+     "ref": "A. B. Zorin, 'Voltage fluctuations in Josephson tunnel junctions', Physica B+C (1981)",
+     "url": "https://doi.org/10.1016/0378-4363(81)90946-3",
+     "read": "title only",
+     "contains": "subject matches",
+     "lacks": "unknown"
+    },
+    {
+     "ref": "Sheldon, Peotta, Di Ventra arXiv:1702.05070",
+     "url": "https://arxiv.org/abs/1702.05070",
+     "read": "relevant sections",
+     "contains": "same circuit with G_L(1+eps cos gamma), capacitance, and thermal current noise 2kT G_L(1+eps cos gamma); eps about -1 in experiments",
+     "lacks": "computes current noise, not voltage noise; no 4kTV/I statement found"
+    },
+    {
+     "ref": "Scheer, Voeller, Hassler, SciPost Phys. 17, 140 (2024), arXiv:2406.14435",
+     "url": "https://arxiv.org/abs/2406.14435",
+     "read": "relevant passages",
+     "contains": "Eq. (1): dephasing rate = (2e/hbar)^2 2kT Rd^2 I0/V0 for the bare junction; Eq. (2): the uncertainty relation; its violation by coupling to an RLC resonator",
+     "lacks": "no quasiparticle cos phi conductance; violation needs an added oscillator"
+    },
+    {
+     "ref": "Grossmann, bachelor thesis, RWTH Aachen",
+     "url": "https://iqi.rwth-aachen.de/wp-content/uploads/theses/grossmann_bachelor.pdf",
+     "read": "keyword-located passages",
+     "contains": "uncertainty relation proved for overdamped junctions with arbitrary periodic current-phase relation",
+     "lacks": "capacitance, cos phi conductance"
+    }
+   ],
+   "note": "Citing works of 1702.05070 NOT checked (Semantic Scholar 429, OpenAlex daily budget exhausted). Likharev's book not opened.",
+   "searches": 6
+  }
+ },
+ "unsubstantiated_attribution": "Hairer and Pavliotis (J. Stat. Phys. 2008) 'Theorem 2.3' proving positivity of the fourth cumulant for g >= 2 sqrt(max V''). REFUTED for arXiv v1 (the only arXiv version): it has no Theorem 2.3 (section 2 contains only Theorem 2.1, a Freidlin-Wentzell limit), the words cumulant/kurtosis/Burnett/fourth do not occur, and no such threshold occurs; its bounds and theorems concern D and weak limits. The journal PDF (hairer.org/papers/WeakCoupling.pdf) was located but not opened because the request cap was reached, so a difference in the journal version is not strictly excluded.",
+ "requests_made": 50,
+ "requests_failed": [
+  "2",
+  "3",
+  "35"
+ ],
+ "searches_field_note": "approximate count of requests aimed at each claim, some shared",
+ "unread_but_relevant": [
+  "Zorin 1981, both papers (full text) - most dangerous for C5",
+  "Likharev, Dynamics of Josephson Junctions and Circuits, fluctuations chapter",
+  "Conca-Orive-Vanninathan 2006 full text (C3)",
+  "Hairer-Pavliotis journal PDF",
+  "Risken, The Fokker-Planck Equation, periodic-potential chapter (C1)",
+  "Springer chapter 10.1007/978-981-16-5141-0_8 and arXiv:0807.4395 full text (C4)",
+  "works citing arXiv:1702.05070",
+  "Koch, Van Harlingen, Clarke, PRL 45, 2132 (1980)",
+  "Auracher/Van Duzer, Rogovin/Scalapino, Vystavkin et al. (not located)",
+  "Lee-Park-Park 2019/2021 and Kwon-Park-Lee full texts (abstracts at most)"
+ ]
+}

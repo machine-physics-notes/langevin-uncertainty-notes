@@ -1,0 +1,27 @@
+B evals 111524 rej 2360 neg False
+0.02 387 74 {'fixed_range_1.5_lam4_g2_over': (0.199, 1.5, 1119.51, False), 'min_lam4_g2_over_D_range2': (0.0221, 5.55, 1704.732, True)} lit 16
+0.05 1431 269 {'fixed_range_0.5_lam4_g2_over': (0.4406, 0.5, 44.063, True), 'fixed_range_1.5_lam4_g2_over': (0.1949, 1.5, 175.435, True), 'fixed_range_4_lam4_g2_over_D': (0.0435, 4.0, 278.189, False), 'min_lam4_g2_over_D_range2': (0.0145, 5.98, 207.176, True), 'min_lam4_over_D_Vp2': (10.7633, 5.77, 341.362, True)} lit 0.37
+0.1 1525 218 {'fixed_range_0.5_lam4_g2_over': (0.3758, 0.5, 9.394, True), 'fixed_range_1.5_lam4_g2_over': (0.1916, 1.5, 43.108, True), 'fixed_range_4_lam4_g2_over_D': (0.0498, 4.0, 79.622, True), 'min_lam4_g2_over_D_range2': (0.0181, 5.76, 59.991, True), 'min_lam4_over_D_Vp2': (2.5206, 5.69, 65.364, False)} lit 0.061
+0.2 2136 202 {'fixed_range_0.5_lam4_g2_over': (0.3466, 0.5, 2.167, True), 'fixed_range_1.5_lam4_g2_over': (0.184, 1.5, 10.348, True), 'fixed_range_4_lam4_g2_over_D': (0.0508, 4.0, 20.31, True), 'min_lam4_g2_over_D_range2': (0.0179, 5.88, 15.423, True), 'min_lam4_over_D_Vp2': (0.6295, 5.76, 16.738, True)} lit 0.0097
+0.4 3531 279 {'fixed_range_0.5_lam4_g2_over': (0.2549, 0.5, 0.398, True), 'fixed_range_1.5_lam4_g2_over': (0.1733, 1.5, 2.437, True), 'fixed_range_4_lam4_g2_over_D': (0.058, 4.0, 5.798, True), 'min_lam4_g2_over_D_range2': (0.0253, 5.96, 5.627, False), 'min_lam4_over_D_Vp2': (0.1868, 5.19, 5.491, True)} lit 0.0021
+0.7 4514 275 {'fixed_range_0.5_lam4_g2_over': (0.2119, 0.5, 0.108, True), 'fixed_range_1.5_lam4_g2_over': (0.1377, 1.5, 0.632, True), 'fixed_range_4_lam4_g2_over_D': (0.0779, 4.0, 2.544, True), 'min_lam4_g2_over_D_range2': (0.0306, 5.97, 2.231, True), 'min_lam4_over_D_Vp2': (0.1026, 5.87, 4.693, True)} lit 0.00067
+1.0 5891 326 {'fixed_range_0.5_lam4_g2_over': (0.1841, 0.5, 0.046, True), 'fixed_range_1.5_lam4_g2_over': (0.1274, 1.5, 0.287, True), 'fixed_range_4_lam4_g2_over_D': (0.1101, 4.0, 1.761, True), 'min_lam4_g2_over_D_range2': (0.0391, 5.93, 1.376, True), 'min_lam4_over_D_Vp2': (0.0484, 5.09, 1.802, True)} lit 0.00026
+1.5 7319 334 {'fixed_range_0.5_lam4_g2_over': (0.1532, 0.5, 0.017, True), 'fixed_range_1.5_lam4_g2_over': (0.1272, 1.5, 0.127, True), 'fixed_range_4_lam4_g2_over_D': (0.1479, 4.0, 1.051, True), 'min_lam4_g2_over_D_range2': (0.0682, 5.85, 1.037, True), 'min_lam4_over_D_Vp2': (0.0534, 5.96, 2.273, True)} lit 0.00011
+2.5 9396 116 {'fixed_range_0.5_lam4_g2_over': (0.1183, 0.5, 0.005, True), 'fixed_range_1.5_lam4_g2_over': (0.1287, 1.5, 0.046, True), 'fixed_range_4_lam4_g2_over_D': (0.1871, 4.0, 0.479, True), 'min_lam4_g2_over_D_range2': (0.1049, 1.29, 0.028, True), 'min_lam4_over_D_Vp2': (0.0089, 1.27, 0.03, True)} lit 5.4e-05
+4.0 12176 101 {'fixed_range_0.5_lam4_g2_over': (0.0995, 0.5, 0.002, True), 'fixed_range_1.5_lam4_g2_over': (0.1244, 1.5, 0.017, True), 'fixed_range_4_lam4_g2_over_D': (0.3059, 4.0, 0.306, True), 'min_lam4_g2_over_D_range2': (0.0866, 1.24, 0.008, True), 'min_lam4_over_D_Vp2': (0.0033, 1.48, 0.015, True)} lit 1.5e-05
+8.0 19595 84 {'fixed_range_0.5_lam4_g2_over': (0.1076, 0.5, 0.0, True), 'fixed_range_1.5_lam4_g2_over': (0.1202, 1.5, 0.004, True), 'fixed_range_4_lam4_g2_over_D': (0.5959, 4.0, 0.149, True), 'min_lam4_g2_over_D_range2': (0.0649, 0.25, 0.0, True), 'min_lam4_over_D_Vp2': (0.0015, 1.27, 0.011, True)} lit 3.8e-06
+15.0 21580 44 {'fixed_range_0.5_lam4_g2_over': (0.1214, 0.5, 0.0, True), 'fixed_range_1.5_lam4_g2_over': (0.2259, 1.5, 0.002, True), 'fixed_range_4_lam4_g2_over_D': (0.7495, 4.0, 0.053, True), 'min_lam4_g2_over_D_range2': (0.0669, 0.43, 0.0, True), 'min_lam4_over_D_Vp2': (0.0001, 0.25, 0.0, True)} lit 2.4e-06
+30.0 22043 38 {'fixed_range_0.5_lam4_g2_over': (0.3178, 0.5, 0.0, True), 'fixed_range_1.5_lam4_g2_over': (0.273, 1.5, 0.001, True), 'fixed_range_4_lam4_g2_over_D': (1.5919, 4.0, 0.028, True), 'min_lam4_g2_over_D_range2': (0.1083, 0.25, 0.0, True), 'min_lam4_over_D_Vp2': (0.0001, 0.79, 0.0, True)} lit 1.1e-06
+C 0.1 plain 538 best 0.0001603905576266486 range 0.02401909767971097 neg 0 True 0.1603472021335996 9.99729687996036
+C 0.2 plain 1694 best -0.0006279215649135734 range 0.03974459301713457 neg 45 True -0.07850107003593082 5.000692724846019
+C 0.5 plain 1780 best -0.00013375225040408332 range 0.02369569375939454 neg 212 True -0.0010701113252293685 2.00017443070382
+C 10.0 plain 5026 best 3.234919321520797e-05 range 0.020054407634748958 neg 0 True 3.234895273875224e-08 0.09999925662301952
+C 1.0 plain 2792 best -7.080407270608819e-05 range 0.023000823020579556 neg 68 True -7.080729308324322e-05 1.0000454829366723
+C 2.0 plain 6168 best -4.1359947388762467e-05 range 0.02586080768793175 neg 49 True -5.1703890401044135e-06 0.5000382608329151
+C 4.0 plain 9022 best -2.6410937490608462e-05 range 0.030581854361185212 neg 1004 True -4.1270404626625215e-07 0.25002008136243203
+C 0.05 range 283 best -0.0021187602250764487 range 0.12033727232261048 neg 1 False -27.603215835750888 19.9470900888334
+C 0.1 plain 332 best 0.0001546661732188584 range 0.025307154866559455 neg 0 True 0.1547606988260935 10.00611158893169
+C 0.1 range 64 best 0.04844280488393117 range 0.041304004091804 neg 0 True 8.339718044768004 9.98132375917071
+C 0.1 range 405 best 0.001550827192903374 range 0.10786144632017014 neg 0 True 2.5965531286894725 9.968223193793504
+C 0.2 range 467 best 0.02003580489489792 range 5.866566967317264 neg 0 True 0.37319021124089946 0.021601729784240718
+C 1.0 plain 252 best 0.0005702662076803616 range 0.023905962052757246 neg 0 True 0.0005702623921090439 0.9999933091400713

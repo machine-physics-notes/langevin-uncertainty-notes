@@ -1,0 +1,21 @@
+CONVERSION, derived from the RCSJ equation (own derivation)
+MODEL: Anthropic Claude Opus 5.6 | extended thinking: on (low effort) | knowledge cutoff: October 2026 | tools: web + code
+
+Start: I = Ic sin(p) + s G (1+eps cos p) p' + s C p'' + noise,  s = hbar/2e,  V_volt = s p'.
+Multiply by s (gives a torque/energy equation):
+   M p'' = s I - E_J sin p - G s^2 (1+eps cos p) p' + noise,   M = C s^2,  E_J = s Ic.
+   So U(p) = -E_J cos p; Johnson noise of G(p) at T is exactly the FDT noise of friction G s^2 (1+eps cos p).
+Units: energy kT, mass M, time t0 = sqrt(M/kT), velocity 1/t0.
+   A = E_J/kT = hbar Ic/(2e kT)
+   f = s I / kT = (I/Ic) A
+   g = (G/C) t0;   wp^2 = E_J/M = Ic/(s C) = 2e Ic/(hbar C)  => t0 = sqrt(A)/wp
+     => g = sqrt(A)/(wp R C) = sqrt(A)/Q_J,  Q_J = wp R C = sqrt(beta_c).      DRAFT CONFIRMED.
+   V(x) = -A cos x,  gam(x) = 1 + eps cos x.  At the potential maximum x=pi: gam = 1-eps, so eps<0 = more friction on top.
+   Shift x->x+pi: V = +A cos x, gam = 1 - eps cos x, so the golden example b=+0.9 is eps=-0.9, A=1.
+Voltage: V_volt = s <v>/t0 = <v> sqrt(kT/C)   (s/t0 = s sqrt(kT/(C s^2)) = sqrt(kT/C)).
+Noise: <dp^2> = 2 D t -> two-sided S = 2D, one-sided S_V(0) = 4 D s^2.
+   Q/2 = f D/<v> = (sI/kT) (S_V/4s^2) / (V_volt/s) = I S_V(0)/(4 kT V_volt).
+   So Q/2 >= 1 <=> S_V(0) >= 4kT V/I.   CONFIRMED.
+Useful: F = f/g = (I/Ic) sqrt(A) Q_J = I R/ sqrt(kT/C).  Small-g, large-F formula: Cov(gam,V) = -A eps/2,
+   Q/2 ~ 1 + 2 A eps/F^2 = 1 - 2|eps| /[(I/Ic)^2 Q_J^2]  : A drops out.  Needs F^2/2 >> A, i.e. (I/Ic)^2 Q_J^2 >> 2.
+   So for underdamped junctions with eps<0 a (possibly tiny) violation at high bias is expected at every A; size is the issue.

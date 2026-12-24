@@ -1,0 +1,40 @@
+1. 05:47 https://api.openalex.org/works?per-page=50&select=id,title,publication_year,doi,cited_by_count,abstract_inverted_index&filter=title.search:bounds%20precision%20currents%20underdamped%20Langevin
+2. 05:47 https://api.github.com/search/issues?per_page=30&q=repo%3AOpenRSI-Foundation/physics-commons%20%22position-dependent%20friction%22
+3. 05:47 https://api.github.com/search/issues?per_page=30&q=repo%3AOpenRSI-Foundation/physics-commons%20%22inhomogeneous%20friction%22
+4. 05:47 https://api.github.com/search/issues?per_page=30&q=repo%3AOpenRSI-Foundation/physics-commons%20%22coordinate-dependent%20friction%22
+5. 05:47 https://api.github.com/search/issues?per_page=30&q=repo%3AOpenRSI-Foundation/physics-commons%20%22state-dependent%20friction%22
+6. 05:47 https://api.github.com/search/issues?per_page=30&q=repo%3AOpenRSI-Foundation/physics-commons%20multiplicative%20noise%20underdamped
+7. 05:47 https://api.github.com/search/issues?per_page=30&q=repo%3AOpenRSI-Foundation/physics-commons%20thermodynamic%20uncertainty%20relation%20underdamped
+8. 05:47 https://api.openalex.org/works?per-page=50&select=id,title,publication_year,doi,cited_by_count,abstract_inverted_index&filter=doi:10.48550/arxiv.2202.10696|10.1088/1751-8121/ac8a63&x=1
+9. 05:47 https://api.semanticscholar.org/graph/v1/paper/arXiv:2202.10696/citations?fields=title,year,externalIds,abstract&limit=200
+10. 05:47 https://api.github.com/search/issues?per_page=30&q=repo%3AOpenRSI-Foundation/physics-commons%20multiplicative
+11. 05:47 https://api.github.com/search/issues?per_page=30&q=repo%3AOpenRSI-Foundation/physics-commons%20friction%20uncertainty
+12. 05:47 https://api.openalex.org/works?per-page=50&select=id,title,publication_year,doi,cited_by_count,abstract_inverted_index&filter=doi:10.48550/arxiv.2202.10696|10.1088/1751-8121/ac8a63
+13. 05:48 https://api.openalex.org/works?per-page=50&select=id,title,publication_year,doi,cited_by_count,abstract_inverted_index&filter=title.search:bounds%20precision%20currents%20underdamped
+14. 05:49 https://api.semanticscholar.org/graph/v1/paper/arXiv:2202.10696/citations?fields=title,year,externalIds,abstract&limit=200
+15. 05:49 WebSearch: "thermodynamic uncertainty relation" underdamped position-dependent friction inhomogeneous damping violation
+16. 05:49 WebSearch: inhomogeneous friction underdamped periodic potential diffusion negative kurtosis non-Gaussian
+17. 05:49 https://api.openalex.org/works?per-page=50&select=id,title,publication_year,doi,cited_by_count,abstract_inverted_index&filter=cites:W4221142596
+18. 05:49 https://api.openalex.org/works?per-page=50&select=id,title,publication_year,doi,cited_by_count,abstract_inverted_index&filter=title_and_abstract.search:underdamped%20(%22inhomogeneous%20friction%22%20OR%20%22space%20dependent%20friction%22%20OR%20%22position%20dependent%20friction%22%20OR%20%22position%20dependent%20damping%22%20OR%20%22inhomogeneous%20damping%22%20OR%20%22space%20dependent%20damping%22%20OR%20%22coordinate%20dependent%20friction%22%20OR%20%22spatially%20varying%20friction%22%20OR%20%22nonuniform%20friction%22%20OR%20%22state%20dependent%20friction%22)
+19. 05:50 https://api.openalex.org/works?per-page=50&select=id,title,publication_year,doi,cited_by_count,abstract_inverted_index&filter=title_and_abstract.search:%22thermodynamic%20uncertainty%22%20(%22dependent%20friction%22%20OR%20%22inhomogeneous%20friction%22%20OR%20%22dependent%20damping%22%20OR%20%22dependent%20diffusion%22%20OR%20%22multiplicative%20noise%22%20OR%20%22inhomogeneous%20damping%22%20OR%20%22nonlinear%20friction%22)
+20. 05:50 https://arxiv.org/pdf/1607.01122
+21. 05:50 https://arxiv.org/pdf/0807.4394
+22. 05:50 https://arxiv.org/pdf/0807.4395
+23. 05:50 https://arxiv.org/pdf/cond-mat/0207350
+24. 05:50 https://api.openalex.org/works?per-page=50&select=id,title,publication_year,doi,cited_by_count,abstract_inverted_index&filter=title_and_abstract.search:(%22position%20dependent%20friction%22%20OR%20%22space%20dependent%20friction%22%20OR%20%22inhomogeneous%20friction%22%20OR%20%22nonuniform%20friction%22%20OR%20%22coordinate%20dependent%20friction%22%20OR%20%22frictional%20inhomogeneity%22%20OR%20%22position%20dependent%20damping%22)%20(periodic%20OR%20washboard%20OR%20surface)%20(diffusion%20OR%20inertial%20OR%20ratchet)
+25. 05:51 https://api.openalex.org/works?per-page=50&select=id,title,publication_year,doi,cited_by_count,abstract_inverted_index&filter=title_and_abstract.search:(%22cos%20phi%22%20OR%20%22quasiparticle%20pair%20interference%22%20OR%20%22phase%20dependent%20dissipation%22%20OR%20%22phase%20dependent%20damping%22%20OR%20%22phase%20dependent%20conductance%22)%20Josephson%20(noise%20OR%20diffusion%20OR%20thermal%20OR%20fluctuations)&sort=relevance_score:desc
+26. 05:51 https://arxiv.org/pdf/0807.2725
+27. 05:51 https://api.openalex.org/works?per-page=50&select=id,title,publication_year,doi,cited_by_count,abstract_inverted_index&filter=title_and_abstract.search:Josephson%20(%22cos%20phi%22%20OR%20%22pair%20interference%22%20OR%20%22phase%20dependent%20dissipation%22%20OR%20%22phase%20dependent%20damping%22%20OR%20%22phase%20dependent%20conductance%22)%20(noise%20OR%20diffusion%20OR%20thermal)
+28. 05:51 https://api.openalex.org/works?per-page=50&select=id,title,publication_year,doi,cited_by_count,abstract_inverted_index&filter=title_and_abstract.search:(underdamped%20OR%20inertial%20OR%20Langevin)%20(kurtosis%20OR%20%22non-Gaussian%20parameter%22%20OR%20%22super-Burnett%22%20OR%20%22Burnett%20coefficient%22%20OR%20%22fourth%20cumulant%22)%20(%22dependent%20friction%22%20OR%20%22inhomogeneous%20friction%22%20OR%20%22dependent%20damping%22%20OR%20%22periodic%20potential%22%20OR%20%22multiplicative%20noise%22%20OR%20%22dependent%20diffusivity%22)
+29. 05:51 https://api.semanticscholar.org/graph/v1/paper/arXiv:2202.10696/citations?fields=title,year,externalIds&limit=200
+30. 05:51 WebSearch: Lindner Sokolov giant diffusion of underdamped particles in a biased periodic potential pdf
+31. 05:51 WebSearch: Phase-dependent noise in Josephson junctions Sheldon Peotta Di Ventra arXiv
+32. 05:51 WebSearch: Brownian particle washboard potential space-dependent friction underdamped diffusion coefficient bias coherence Peclet inhomogeneous inertial
+33. 05:52 https://arxiv.org/pdf/1702.05070
+34. 05:52 https://api.openalex.org/works?per-page=50&select=id,title,publication_year,doi,cited_by_count,abstract_inverted_index&filter=cites:W1985893493|W1839469084|W2056919203|W1586674425|W2460128334
+35. 05:52 https://api.openalex.org/works?per-page=50&select=id,title,publication_year,doi,cited_by_count,abstract_inverted_index&filter=fulltext.search:%22thermodynamic%20uncertainty%20relation%22%20underdamped%20(%22position-dependent%20friction%22%20OR%20%22inhomogeneous%20friction%22%20OR%20%22space-dependent%20friction%22%20OR%20%22coordinate-dependent%20friction%22%20OR%20%22position-dependent%20damping%22)
+36. 05:52 http://export.arxiv.org/api/query?max_results=40&search_query=abs:%22uncertainty+relation%22+AND+abs:underdamped
+37. 05:52 https://api.github.com/search/issues?per_page=30&q=repo%3AOpenRSI-Foundation/physics-commons%20friction
+38. 05:52 https://api.openalex.org/works/W4206824663?select=title,doi,open_access,abstract_inverted_index,authorships
+39. 05:52 https://api.github.com/search/issues?per_page=30&page=2&q=repo%3AOpenRSI-Foundation/physics-commons%20friction
+40. 05:53 https://api.openalex.org/works/doi:10.1103/physreve.93.042106?select=title,open_access,locations,abstract_inverted_index

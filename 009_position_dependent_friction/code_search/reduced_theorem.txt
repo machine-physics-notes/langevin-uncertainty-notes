@@ -1,0 +1,23 @@
+Low-friction reduced process with position-dependent friction g*gam(x), gam >= 0 (AI-generated, breaker agent, 2026-12-23; not refereed).
+
+Re-derivation agrees with THEORY.md with J -> J_gam(E) = int gam sqrt(2(E-V)) dx (trapped: loop integral), T unchanged:
+ A h = (1/T) e^E d/dE( J_gam e^-E dh/dE ), dp = L dE/J_gam, c = L e^-E, m = T J_gam e^-E / L, r = c/m = L^2/(T J_gam),
+ Lam2 = (2 L^2/Z) int_U^inf e^-E/J_gam dE,
+ Lam4 = (2/Z) int (4 p G + G^2/c) dp + (Lam2^2/Z) sum_b int M_b^2 e^E / J_b,gam dE,   G(p) = int_p^inf (c - Lam2 m) dq.
+Checked against a direct finite-volume chain on the energy graph (reduced.py: 4 cases, 5 digits). No disagreement with LEADS.md Lead 5
+EXCEPT its worry: a decreasing r(E) does NOT endanger the sign at zero force.
+
+CLAIM. G >= 0, hence Lam4 >= 0, for EVERY V and EVERY gam(x) >= 0 (r need not be monotone).
+PROOF. In the variable E, G(E) = int_E^inf (L^2/J_gam) e^-E' dE' - Lam2 * W(E), W(E) = weight of one running branch above E; Lam2 = 2 A(U)/Z,
+A(E) = int_E^inf (L^2/J_gam) e^-E'. So G(E) >= 0 iff  A(E)/A(U) >= 2 W(E)/Z, i.e. iff
+   P1(E) := 1 - A(E)/A(U)  <=  1 - 2W(E)/Z = < e^-V erf(sqrt(E-V)) >_x / < e^-V >_x =: P2(E).
+P1 is the distribution function on (U,inf) of the density e^-E'/J_gam(E'). Compare with the density e^-E'/sqrt(E'-U): the ratio is
+sqrt(E'-U)/J_gam(E') = 1 / int gam sqrt(2 (E'-V)/(E'-U)) dx, which is nondecreasing in E' because (E'-V)/(E'-U) is nonincreasing (V <= U). Monotone likelihood
+ratio => P1(E) <= erf(sqrt(E-U)). And erf(sqrt(E-U)) <= erf(sqrt(E-V(x))) for every x, so erf(sqrt(E-U)) <= P2(E).   QED
+Same argument for kinetic energy K(p) (vel = K' as function of kinetic energy): works when vel(E-U)/vel(E-V) is nondecreasing in E, i.e. d ln vel/de nonincreasing,
+i.e. 1/K'(p) convex. Otherwise open (d_kin.py).
+Numerics: 3000 random (V, gam), contrast to 1000, r nonmonotone in 47%: min over E of G e^E > 0 in all; smallest Lam4/Lam2^3 = 0.51 random, 0.265 after DE.
+
+DRIVEN (f = g F): identity q = 1 + [2F Cov_F(p,r) + E_F(psi)]/<r>_F still holds, but the covariance can be NEGATIVE. With <gam> = 1, r = 1 + a/p^2 + ... at
+large p with a = Cov_x(gam, V), so q = 1 - 4a/F^2 + ... : q < 1 at strong drive whenever friction is larger on the hills. c_red_driven.json: V = cos x, gam = 1+.9cos x:
+q(12) = 0.98737 (formula 0.98750), q(20) = 0.99548 (0.99550), minimum about 0.95 near F = 6. Constant friction: q >= 1 throughout.

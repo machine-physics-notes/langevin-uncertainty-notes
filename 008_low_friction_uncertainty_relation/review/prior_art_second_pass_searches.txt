@@ -1,0 +1,33 @@
+GitHub issues physics-commons | PC-90596 | 4 
+GitHub issues physics-commons | PC-6890 | 6 
+GitHub issues physics-commons | "low friction" | 3 
+GitHub issues physics-commons | "energy diffusion" | 18 
+GitHub issues physics-commons | "underdamped limit" | 0 
+GitHub issues physics-commons | underdamped action | 0 
+GitHub issues physics-commons | Kramers | 13 
+GitHub issues physics-commons | underdamped "periodic potential" | 2 
+OpenAlex cites:W2771358541 (FPS2018) | 60
+OpenAlex cites:W2992868009 (FCS2020) | 35
+OpenAlex cites:W2138692902 (HP2008) | 57
+OpenAlex cites:W2314303136 (LS2016) | 77
+arXiv | abs:"giant diffusion" AND abs:underdamped | 2
+arXiv | au:Lindner_B AND au:Sokolov_I AND abs:diffusion | 0
+arXiv | au:Marchenko_I AND abs:diffusion | 10
+arXiv | abs:"differential mobility" AND abs:underdamped | 2
+arXiv | abs:"thermodynamic uncertainty" AND (abs:washboard OR abs:Josephson) | 3
+arXiv | abs:"tilted periodic" AND abs:underdamped | 2
+arXiv | abs:"energy diffusion" AND abs:underdamped AND abs:periodic | 0
+arXiv | abs:"jump length" AND abs:"surface diffusion" AND abs:friction | 0
+OpenAlex search | underdamped periodic potential low friction kurtosis displacement | 29 
+OpenAlex search | energy diffusion regime periodic potential cumulants displacement Kramers | 202 
+OpenAlex search | thermodynamic uncertainty relation underdamped periodic potential low friction | 255 
+OpenAlex search | thermodynamic uncertainty relation Josephson junction underdamped | 108 
+OpenAlex search | surface diffusion jump length distribution energy loss low friction Kramers turnover | 98 
+OpenAlex search | giant diffusion underdamped tilted periodic potential weak friction analytical | 67 
+OpenAlex search | large deviations Langevin small friction periodic potential displacement | 3981 
+OpenAlex search | mobility and diffusion low friction tilted periodic potential Risken Vollmer | 16 
+OpenAlex DOI lookups | 5 | all answered, no rate limit
+WebSearch (10 links shown each, no total given) | Lindner Sokolov giant diffusion pdf; TUR underdamped tilted low friction proof; fourth cumulant low friction jump length; Cheng Yip tilted small friction; Lindner publications PDF 2016; Marchenko two-well velocity space
+WebFetch | elib.uni-stuttgart.de thesis page | refused by bot protection
+PDF downloads | 15 tried, 13 saved | failed: guessed Lindner URL (404), eejp 12206 (connection reset)
+TOTAL web requests | 58 | over the cap of 45

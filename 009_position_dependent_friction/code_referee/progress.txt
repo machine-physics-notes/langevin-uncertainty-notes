@@ -1,0 +1,4 @@
+spec solver done; S4 claimed D wrong: mine 2.52276, Q/2=1.00910. Next S5, Langevin, S6
+S5, reduction, S6 numbers done (q(12) mine .987333 vs .98737); now cross-check + Lam4 search
+found own bug: x-quadrature map in red.py unresolved for s<0.01 (and int dtype in the test); fixed, rerun; first outputs kept as *_v1.txt
+DONE verdicts.json written

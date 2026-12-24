@@ -1,0 +1,4 @@
+g 0.05 V [(1.0, 0.0)] grid 16 80 g*D 0.1918896 g^3*lam4 0.2239226 lam4/D*g^2 1.166935 unresolved 1.8e-03  0s
+g 0.05 V [(1.0, 0.0)] grid 24 160 g*D 0.1913706 g^3*lam4 0.2232205 lam4/D*g^2 1.166431 unresolved 1.2e-04  0s
+g 0.05 V [(1.0, 0.0)] grid 32 320 g*D 0.1913649 g^3*lam4 0.2232128 lam4/D*g^2 1.166425 unresolved 1.1e-06  1s
+g 0.05 V [(1.0, 0.0)] grid 48 640 g*D 0.1913649 g^3*lam4 0.2232128 lam4/D*g^2 1.166425 unresolved 2.1e-10  10s

@@ -1,0 +1,14 @@
+g 0.4 f 1.6 al 0.049658559 be -0.17294785 de 0.0111597 low-friction guess for be -0.125 trunc. change 2.9e-11 disc 0.0276943 negative for A/b in (np.float64(0.06576835939824925), np.float64(3.4169717125870025)) min (Q/2-1)/b^2 -0.139423
+g 0.4 f 0.4 al 2.2997043 be 0.94539088 de 0.14246933 low-friction guess for be -2 trunc. change 4.4e-12 disc -0.416785 roots None min (Q/2-1)/b^2 0.0453086
+g 0.4 f 0.8 al 1.2882738 be -0.0088726552 de 0.10561747 low-friction guess for be -0.5 trunc. change 1.6e-11 disc -0.544178 roots None min (Q/2-1)/b^2 0.105602
+g 0.4 f 2.4 al 0.0050087192 be -0.065697656 de 0.0030506697 low-friction guess for be -0.0555556 trunc. change 7.9e-10 disc 0.00425506 negative for A/b in (np.float64(0.04660054674707974), np.float64(13.070057267669025)) min (Q/2-1)/b^2 -0.212383
+g 0.4 f 4.0 SOLVER REJECTED (unshifted Hermite basis not adequate at this mean velocity); no number
+g 0.1 f 1.0 SOLVER REJECTED (unshifted Hermite basis not adequate at this mean velocity); no number
+g 0.2 f 0.6 al 0.55538384 be -0.34629419 de 0.01475698 low-friction guess for be -0.222222 trunc. change 1.4e-11 disc 0.0871365 negative for A/b in (np.float64(0.046008939827964314), np.float64(0.5775133259139115)) min (Q/2-1)/b^2 -0.0392236
+g 1.0 f 0.5 al 0.74015024 be 0.62856461 de 0.15548402 low-friction guess for be -8 trunc. change 1.1e-12 disc -0.0652327 roots None min (Q/2-1)/b^2 0.0220336
+g 1.0 f 1.0 al 0.99471936 be 0.69109085 de 0.29577391 low-friction guess for be -2 trunc. change 4.4e-12 disc -0.699242 roots None min (Q/2-1)/b^2 0.175738
+g 1.0 f 4.0 al 0.027546756 be -0.12359846 de 0.048750184 low-friction guess for be -0.125 trunc. change 1.8e-11 disc 0.00990494 negative for A/b in (np.float64(0.4369822677118091), np.float64(4.049878372883191)) min (Q/2-1)/b^2 -0.0898921
+g 1.0 f 10.0 al 0.0004573763 be -0.020723288 de 0.0054720503 low-friction guess for be -0.02 trunc. change 1.4e-06 disc 0.000419444 negative for A/b in (np.float64(0.26561025440276337), np.float64(45.04344410888357)) min (Q/2-1)/b^2 -0.229266
+g 4.0 f 4.0 al 0.11748062 be 0.11131256 de 0.47176211 low-friction guess for be -2 trunc. change 1.1e-12 disc -0.209301 roots None min (Q/2-1)/b^2 0.445395
+g 4.0 f 16.0 al 0.0063214187 be -0.024258383 de 0.27096934 low-friction guess for be -0.125 trunc. change 3.6e-11 disc -0.00626317 roots None min (Q/2-1)/b^2 0.247697
+g 4.0 f 40.0 al 0.00034461876 be -0.014932346 de 0.0729141 low-friction guess for be -0.02 trunc. change 1.5e-09 disc 0.000122465 negative for A/b in (np.float64(5.609052401402128), np.float64(37.72099265868899)) min (Q/2-1)/b^2 -0.0888407

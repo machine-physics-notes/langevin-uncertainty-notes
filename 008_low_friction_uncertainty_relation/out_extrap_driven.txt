@@ -1,0 +1,19 @@
+F 0.5 reduced model: <v>/F 0.134216  Q/2 1.28222 | solver g values [0.00625, 0.0125, 0.025, 0.05, 0.1] Q/2 [1.289694, 1.292591, 1.296516, 1.301817, 1.309239] worst unresolved 1e-06
+   smallest 3 points, degree 1 in sqrt(g): <v>/F -> 0.13221 (-1.49%)   Q/2 -> 1.28291 (+0.05%)
+   smallest 3 points, degree 2 in sqrt(g): <v>/F -> 0.13428 (+0.05%)   Q/2 -> 1.28228 (+0.01%)
+   smallest 4 points, degree 1 in sqrt(g): <v>/F -> 0.13105 (-2.36%)   Q/2 -> 1.28317 (+0.07%)
+   smallest 4 points, degree 2 in sqrt(g): <v>/F -> 0.13437 (+0.12%)   Q/2 -> 1.28240 (+0.01%)
+   smallest 5 points, degree 1 in sqrt(g): <v>/F -> 0.12901 (-3.88%)   Q/2 -> 1.28337 (+0.09%)
+   smallest 5 points, degree 2 in sqrt(g): <v>/F -> 0.13458 (+0.27%)   Q/2 -> 1.28274 (+0.04%)
+F 1.0 reduced model: <v>/F 0.152009  Q/2 2.26086 | solver g values [0.00625, 0.0125, 0.025, 0.05, 0.1] Q/2 [2.290378, 2.301008, 2.314339, 2.329635, 2.343752] worst unresolved 5e-07
+   smallest 3 points, degree 1 in sqrt(g): <v>/F -> 0.14930 (-1.78%)   Q/2 -> 2.26677 (+0.26%)
+   smallest 3 points, degree 2 in sqrt(g): <v>/F -> 0.15224 (+0.15%)   Q/2 -> 2.26061 (-0.01%)
+   smallest 4 points, degree 1 in sqrt(g): <v>/F -> 0.14756 (-2.93%)   Q/2 -> 2.27017 (+0.41%)
+   smallest 4 points, degree 2 in sqrt(g): <v>/F -> 0.15253 (+0.34%)   Q/2 -> 2.26042 (-0.02%)
+   smallest 5 points, degree 1 in sqrt(g): <v>/F -> 0.14429 (-5.08%)   Q/2 -> 2.27596 (+0.67%)
+   smallest 5 points, degree 2 in sqrt(g): <v>/F -> 0.15316 (+0.76%)   Q/2 -> 2.26006 (-0.04%)
+F 2.0 reduced model: <v>/F 0.254735  Q/2 8.35805 | solver g values [0.0125, 0.025, 0.05, 0.1] Q/2 [8.209704, 8.071169, 7.774223, 7.111539] worst unresolved 3e-09
+   smallest 3 points, degree 1 in sqrt(g): <v>/F -> 0.24170 (-5.12%)   Q/2 -> 8.66611 (+3.69%)
+   smallest 3 points, degree 2 in sqrt(g): <v>/F -> 0.25773 (+1.18%)   Q/2 -> 8.30025 (-0.69%)
+   smallest 4 points, degree 1 in sqrt(g): <v>/F -> 0.23182 (-9.00%)   Q/2 -> 8.89110 (+6.38%)
+   smallest 4 points, degree 2 in sqrt(g): <v>/F -> 0.25991 (+2.03%)   Q/2 -> 8.25115 (-1.28%)

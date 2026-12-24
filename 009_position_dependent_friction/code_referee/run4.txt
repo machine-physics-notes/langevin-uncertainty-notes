@@ -1,0 +1,2 @@
+S4 exact identity (V=0): <v>=f/g, D=<gam>/g: <gam>=1.0091027 <gam>/g=2.5227568 D=2.5227568
+S4 exact identity (V=0): <v>=f/g, D=<gam>/g: <gam>=1.0091027 <gam>/g=2.5227568 D=2.5227568

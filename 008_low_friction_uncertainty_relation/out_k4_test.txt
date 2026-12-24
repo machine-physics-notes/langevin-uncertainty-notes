@@ -1,0 +1,8 @@
+grid 8 24 free g=.5: D, lam4, unresolved = (np.float64(2.0), np.float64(1.7763568394002505e-15), np.float64(0.0))  (exact 2, 0)
+grid 12 40 free g=.5: D, lam4, unresolved = (np.float64(2.0), np.float64(1.7763568394002505e-15), np.float64(0.0))  (exact 2, 0)
+g 0.5 grid 14 40 this file: D 0.12301091 lam4/D 7.36478767 unresolved 4.1e-04 | driven route (earlier note): D 0.12386994 c2 7.36494197 ; 7.36483432
+g 0.5 grid 20 60 this file: D 0.12300225 lam4/D 7.36463948 unresolved 2.8e-05 | driven route (earlier note): D 0.12386087 c2 7.36478310 ; 7.36467540
+g 1.5 grid 14 40 this file: D 0.07734614 lam4/D 2.64499902 unresolved 1.6e-05 | driven route (earlier note): D 0.07850929 c2 2.64290879 ; 2.64447605
+g 1.5 grid 20 60 this file: D 0.07734614 lam4/D 2.64499902 unresolved 1.1e-07 | driven route (earlier note): D 0.07850931 c2 2.64290878 ; 2.64447604
+eps 0.1 g 1: lam4/D/eps^2 = 4.80375 (the earlier note closed form: 4.845)
+eps 0.05 g 1: lam4/D/eps^2 = 4.83473 (the earlier note closed form: 4.845)

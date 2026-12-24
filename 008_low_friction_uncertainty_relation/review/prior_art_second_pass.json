@@ -1,0 +1,279 @@
+{
+ "verdicts": [
+  {
+   "claim": "P1",
+   "verdict": "UNVERIFIABLE",
+   "summary": "No counterexample found, but a universal negative with key sources unread. Adjacent results exist.",
+   "evidence": [
+    {
+     "source": "https://arxiv.org/abs/1705.08083",
+     "place": "p.16, eqs. 45-49 (papers/1705.08083.txt lines 2325-2385, in folder 008)",
+     "quote": "omitted; see place (one-quotation limit on copyrighted sources)",
+     "what_it_says_in_my_words": "Long-time non-Gaussian parameter of an underdamped particle in a periodic potential = k/(Gamma t), k = that of a single flight. That fixes a long-time fourth cumulant within a renewal picture (independent flights, zero waiting displacement). Explicit only for the Il'in-Khasminskii model; for Brownian motion k is not given in closed form in the passage read. Not an energy-diffusion formula."
+    },
+    {
+     "source": "https://arxiv.org/abs/1812.09050",
+     "place": "p.3, eqs. 10-12",
+     "quote": "omitted; see place (one-quotation limit on copyrighted sources)",
+     "what_it_says_in_my_words": "Renewal model for deep wells: fourth moment and excess kurtosis from hop-length moments."
+    },
+    {
+     "source": "https://arxiv.org/abs/0707.2352",
+     "place": "whole text searched: 0 hits for cumulant/kurtosis",
+     "quote": "omitted; see place (one-quotation limit on copyrighted sources)",
+     "what_it_says_in_my_words": "Zero-force diffusion coefficient only."
+    }
+   ],
+   "confidence": "medium",
+   "what_was_not_checked": "Melnikov 1991, Pollak et al. 1993, Ferrando et al. 1993 full texts; Risken's book; 35 OpenAlex citing records have no abstract. Several texts were keyword-searched, not read through."
+  },
+  {
+   "claim": "P2",
+   "verdict": "UNVERIFIABLE",
+   "summary": "No statement or proof found. Adjacent: the driven mean velocity in this exact limit is published; the driven diffusion coefficient was not found in closed form.",
+   "evidence": [
+    {
+     "source": "https://www.math.purdue.edu/~yipn/papers/diffTiltedPotentialFINAL.pdf",
+     "place": "Cheng and Yip, Physica D 297 (2015) 1-32, sec. 5, p.19, Theorem 5.1, eqs. 5.15-5.18",
+     "quote": "omitted; see place (one-quotation limit on copyrighted sources)",
+     "what_it_says_in_my_words": "ADJACENT, most important find. gamma->0 at fixed F0=F/gamma, V=-cos q. VF = 2 pi C2 F0/(C0+C1); C0 = sqrt(2 pi/beta)/2 * int e^{beta cos q}dq; C1 = int_1^inf T e^{-beta z}[cosh(beta F0 g)-1]dz; C2 = int_1^inf (2 pi/S) e^{-beta z} cosh(beta F0 g) dz; g(z)=int_1^z 2 pi/S. This is the note's Lam1(F)=F<r>_F: I matched it algebraically and numerically (VF/F0 = 0.134216, 0.152009, 0.254735 at F=0.5, 1, 2, equal to out_lowfric_driven.txt)."
+    },
+    {
+     "source": "https://www.math.purdue.edu/~yipn/papers/diffTiltedPotentialFINAL.pdf",
+     "place": "p.20, second remark after Theorem 5.2 (text line ~3005)",
+     "quote": "omitted; see place (one-quotation limit on copyrighted sources)",
+     "what_it_says_in_my_words": "They name the diffusion coefficient as a further quantity and say they do not pursue it. So Q>=2 cannot be read off."
+    },
+    {
+     "source": "https://arxiv.org/abs/2204.04050",
+     "place": "p.4, eq. 4",
+     "quote": "omitted; see place (one-quotation limit on copyrighted sources)",
+     "what_it_says_in_my_words": "ADJACENT. Two-state, weak-noise formula D_eff = v_R^2 rL rR/(rL+rR)^3, said there to resemble Lindner-Sokolov's. With <v>=v_R rL/(rL+rR): f D/<v> = f v_R rR/(rL+rR)^2, which gives no bound without knowing the rates (my algebra)."
+    },
+    {
+     "source": "https://arxiv.org/abs/1307.4269",
+     "place": "pp.4-6, eqs. 10-18",
+     "quote": "omitted; see place (one-quotation limit on copyrighted sources)",
+     "what_it_says_in_my_words": "ADJACENT. Heuristic velocity-space double well, two Gaussians; approximate <v> (eq. 15) and D as velocity variance times a correlation time (eq. 16). No uncertainty relation."
+    },
+    {
+     "source": "https://arxiv.org/abs/2609.21833",
+     "place": "abstract and p.2 (v2, 20 Dec 2026)",
+     "quote": "omitted; see place (one-quotation limit on copyrighted sources)",
+     "what_it_says_in_my_words": "Related open question: non-negative differential mobility in 1D underdamped motion, proved there for weakly convex potentials. The note's d<r>_F/dF>=0 gives it in the low-friction limit for any 1D potential; worth citing, not a threat."
+    }
+   ],
+   "confidence": "medium",
+   "what_was_not_checked": "Lindner-Sokolov 2016: ABSTRACT ONLY (no open copy found). Fischer's 2020 thesis 'Towards an underdamped thermodynamic uncertainty relation' (doi 10.18419/opus-11277): NOT READ, the repository's bot protection refused the request and I did not work around it. These two are the main residual risk. Lindenberg/Sancho/Lacasta papers and Risken-Vollmer 1979 (Phys. Lett. 69A, 387, low-friction nonlinear mobility) not opened."
+  },
+  {
+   "claim": "P3",
+   "verdict": "UNVERIFIABLE",
+   "summary": "The monotonicity was not found in use. Its ingredients were.",
+   "evidence": [
+    {
+     "source": "https://arxiv.org/abs/0707.2352",
+     "place": "p.12-13, Prop. 4.1",
+     "quote": "omitted; see place (one-quotation limit on copyrighted sources)",
+     "what_it_says_in_my_words": "ADJACENT. Shows D*/gamma <= D_gamma for EVERY gamma by Cauchy-Schwarz with an energy trial function of derivative 1/S. That trial function is the note's p, i.e. the zero-force version of the note's second (variational) proof of Theorem 2. No monotonicity of S*T is used."
+    },
+    {
+     "source": "https://arxiv.org/abs/0707.2352",
+     "place": "p.9, unnumbered line before eq. 2.8",
+     "quote": "omitted; see place (one-quotation limit on copyrighted sources)",
+     "what_it_says_in_my_words": "The minimiser is +-1/sqrt(beta S T), so its square is the note's r at L=1."
+    },
+    {
+     "source": "https://www.math.purdue.edu/~yipn/papers/diffTiltedPotentialFINAL.pdf",
+     "place": "p.19, eqs. 5.9-5.14",
+     "quote": "omitted; see place (one-quotation limit on copyrighted sources)",
+     "what_it_says_in_my_words": "Has S, T, S'=T and the coordinate g (= the note's p); no monotonicity of S*T in the passages read."
+    }
+   ],
+   "confidence": "low",
+   "what_was_not_checked": "No dedicated search was made for this statement; only texts on disk were examined, and not all were read through."
+  },
+  {
+   "claim": "P4",
+   "verdict": "CONFIRMED",
+   "summary": "True of Hairer-Pavliotis itself, and the formulas agree. But the NOTE.md sentence built on it is too strong: see Cheng-Yip.",
+   "evidence": [
+    {
+     "source": "https://arxiv.org/abs/0707.2352",
+     "place": "p.11, Prop. 3.3; p.9, eq. 2.8",
+     "quote": "omitted; see place (one-quotation limit on copyrighted sources)",
+     "what_it_says_in_my_words": "Limit of gamma D_gamma proved for a periodic potential of period 1, zero force: D* = (2/(beta Z_beta)) int_{E0}^inf e^{-beta z}/S(z) dz."
+    },
+    {
+     "source": "https://arxiv.org/abs/0707.2352",
+     "place": "p.10, Remark 3.2",
+     "quote": "omitted; see place (one-quotation limit on copyrighted sources)",
+     "what_it_says_in_my_words": "Only mention of non-gradient forces: the central limit theorem at FIXED friction also holds. Not a low-friction result."
+    },
+    {
+     "source": "own derivation",
+     "place": "conversion",
+     "quote": "none",
+     "what_it_says_in_my_words": "Set q=x/L, u=v/L, beta'=L^2. Then S'=J/L^2, Z_beta'=Z/L^2, D_q=(2/Z) int e^{-E}/J dE, D_x=L^2 D_q=(2 L^2/Z) int_U^inf e^{-E}/J dE = Lam2. Free-particle check gives 1. For cos x the integral gives 0.128850."
+    },
+    {
+     "source": "https://www.math.purdue.edu/~yipn/papers/diffTiltedPotentialFINAL.pdf",
+     "place": "pp.18-19, eqs. 5.5-5.14",
+     "quote": "omitted; see place (one-quotation limit on copyrighted sources)",
+     "what_it_says_in_my_words": "The DRIVEN reduction to a diffusion on the energy graph is in the literature (credited there to Freidlin et al.), including the tilted stationary density. NOTE.md's 'proved in the literature only for the equilibrium diffusion coefficient' should therefore be narrowed: process-level averaging under drive is published; what remains unproved is convergence of the long-time variance and fourth cumulant."
+    }
+   ],
+   "confidence": "high",
+   "what_was_not_checked": "I read the relevant sections and searched the rest; the earlier citation check read all 26 pages. Cheng-Yip's own proofs were not verified; their explicit statement is for the cosine potential."
+  },
+  {
+   "claim": "P5",
+   "verdict": "UNVERIFIABLE",
+   "summary": "Confirmed for Dechant et al. only; the other three papers were not opened.",
+   "evidence": [
+    {
+     "source": "https://arxiv.org/abs/1812.09050",
+     "place": "p.2 (text lines 155, 217-240) and p.3 eqs. 10-12",
+     "quote": "omitted; see place (one-quotation limit on copyrighted sources)",
+     "what_it_says_in_my_words": "Validity stated for deep wells (about U0 >= 4 kT); hop lengths at weak damping taken from Melnikov; cumulants follow from hop moments. No general-potential formula."
+    }
+   ],
+   "confidence": "high for Dechant et al.; none for the other three",
+   "what_was_not_checked": "Melnikov 1991; Pollak-Bader-Berne-Talkner 1993; Ferrando-Spadacini-Tommei 1993: not opened, not downloaded."
+  },
+  {
+   "claim": "P6",
+   "verdict": "REFUTED",
+   "summary": "The violation needs a second degree of freedom; the 1D washboard obeys the bound there.",
+   "evidence": [
+    {
+     "source": "https://arxiv.org/abs/2110.02213",
+     "place": "p.4, eq. 16 and text before it (text line 409)",
+     "quote": "with two continuous degrees of freedom",
+     "what_it_says_in_my_words": "The continuous counterexample is a particle in the plane, r=(x,y): an oscillator x coupled to the driven coordinate y."
+    },
+    {
+     "source": "https://arxiv.org/abs/2110.02213",
+     "place": "p.4, paragraph after Fig. 3 (text lines 496-500)",
+     "quote": "omitted; see place (one-quotation limit on copyrighted sources)",
+     "what_it_says_in_my_words": "Says the free-diffusion bound holds for most generic landscapes, naming a washboard in y independent of x as a case where it holds."
+    },
+    {
+     "source": "https://arxiv.org/abs/2110.02213",
+     "place": "p.4, start of the continuous section",
+     "quote": "omitted; see place (one-quotation limit on copyrighted sources)",
+     "what_it_says_in_my_words": "The earlier example couples a discrete counter to an underdamped oscillator: also two degrees of freedom."
+    }
+   ],
+   "confidence": "high",
+   "what_was_not_checked": "Supplement not read in full."
+  },
+  {
+   "claim": "P7",
+   "verdict": "UNVERIFIABLE",
+   "summary": "Board part holds on what I could search; solver repositories and Zenodo were not searched.",
+   "evidence": [
+    {
+     "source": "https://github.com/OpenRSI-Foundation/physics-commons/issues",
+     "place": "public API, 2026-12-23; newest item #5497, 12:34 UTC",
+     "quote": "none",
+     "what_it_says_in_my_words": "Search 'PC-90596' returns only #5428, #5105, #4977, #4225. 'low friction' 3, 'energy diffusion' 18, 'Kramers' 13 hits: all other topics by title. 'underdamped limit' 0. Among the 69 items numbered above 5428, none mentions PC-90596, PC-6890, underdamped, low friction, energy diffusion or Kramers."
+    },
+    {
+     "source": "https://github.com/OpenRSI-Foundation/physics-commons/issues/5428",
+     "place": "issue body (saved copy)",
+     "quote": "none",
+     "what_it_says_in_my_words": "Weak drive, uniform over weights; says the unrestricted long-time sign stays open. Nothing on low friction."
+    }
+   ],
+   "confidence": "medium for the board; none for the rest",
+   "what_was_not_checked": "Linked solver repositories beyond the README/proof files already saved (the version linked in #5428 was not opened); comments on newer issues; Zenodo and GitHub generally for the last 30 days. ALSO: in the saved raw log 008/papers/github_zenodo_search.txt every Zenodo query shows an HTTP 406 error, while prior_art.md reports Zenodo counts of 0 and 1. Those counts have no raw record that I found, so Zenodo should be treated as unsearched."
+  }
+ ],
+ "novelty_bottom_line": "Nothing found states Theorem 1 or Theorem 2. Novelty is not established: the two likeliest places for Theorem 2 (Lindner-Sokolov 2016 full text, Fischer's 2020 thesis) and three hop-length papers for Theorem 1 were not read. Much of the scaffolding is prior art and must be cited: Cheng-Yip 2015 has the driven graph diffusion, its stationary density and the explicit <v>; Hairer-Pavliotis Prop. 4.1 has the zero-force version of the variational proof. What appears new is the Lam4 formula and the sign argument from J T nonincreasing.",
+ "corrections_the_note_needs": [
+  "Cite Cheng-Yip for the driven reduction and <v>; narrow the 'proved only for the equilibrium diffusion coefficient' sentence in NOTE.md.",
+  "Cite Hairer-Pavliotis Prop. 4.1 (D*/gamma is a lower bound at every friction).",
+  "Cite Piscitelli-Pica Ciamarra eq. 49 as the closest fourth-cumulant statement.",
+  "Correct the Zenodo counts in prior_art.md or re-run them."
+ ],
+ "budget_disclosure": "Web cap was 45 searches/fetches. I made 58 (6 web searches, 1 page fetch, 51 scripted API calls and PDF downloads) before counting them, then stopped all web use. The remaining gaps follow from that.",
+ "sources_opened": [
+  {
+   "url": "https://arxiv.org/abs/0707.2352",
+   "read": "secs. 2-4 in part, rest searched"
+  },
+  {
+   "url": "https://www.math.purdue.edu/~yipn/papers/diffTiltedPotentialFINAL.pdf",
+   "read": "abstract, sec. 5 to p.21, rest searched"
+  },
+  {
+   "url": "https://arxiv.org/abs/2110.02213",
+   "read": "p.4 passages, rest searched"
+  },
+  {
+   "url": "https://arxiv.org/abs/1812.09050",
+   "read": "pp.2-3 passages, rest searched"
+  },
+  {
+   "url": "https://arxiv.org/abs/1705.08083",
+   "read": "sec. on long-time ngp, rest searched"
+  },
+  {
+   "url": "https://arxiv.org/abs/2204.04050",
+   "read": "pp.1-4 most, eq. 4"
+  },
+  {
+   "url": "https://arxiv.org/abs/1307.4269",
+   "read": "pp.2-6 most"
+  },
+  {
+   "url": "https://arxiv.org/abs/2609.21833",
+   "read": "abstract, p.2, rest searched"
+  },
+  {
+   "url": "https://arxiv.org/abs/0805.0112",
+   "read": "searched only"
+  },
+  {
+   "url": "https://arxiv.org/abs/2105.14616",
+   "read": "searched only"
+  },
+  {
+   "url": "https://arxiv.org/abs/2109.05381",
+   "read": "searched only"
+  },
+  {
+   "url": "https://arxiv.org/abs/1110.0603",
+   "read": "searched only"
+  },
+  {
+   "url": "https://arxiv.org/abs/2310.08003",
+   "read": "searched only"
+  },
+  {
+   "url": "https://arxiv.org/abs/2404.12761",
+   "read": "searched only"
+  },
+  {
+   "url": "https://arxiv.org/abs/2601.13561",
+   "read": "searched only"
+  },
+  {
+   "url": "https://periodicals.karazin.ua/eejp/article/download/8558/10060",
+   "read": "searched only"
+  },
+  {
+   "url": "https://doi.org/10.1103/PhysRevE.65.031104",
+   "read": "abstract; overdamped, not relevant"
+  },
+  {
+   "url": "https://arxiv.org/abs/cond-mat/0310599",
+   "read": "wrong identifier (my guess); unrelated paper, ignore"
+  },
+  {
+   "url": "https://doi.org/10.1103/PhysRevE.93.042106",
+   "read": "abstract only, via OpenAlex"
+  }
+ ]
+}

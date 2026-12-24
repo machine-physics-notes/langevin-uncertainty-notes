@@ -1,0 +1,33 @@
+{
+"meta":{"model":"Anthropic Claude Opus 5.6","web_requests":30,"false_claim":"K3",
+ "notes":["3 PNG renders of the Aslangul paper were made, blocked by the local image guard, and deleted unviewed; its displayed equations are images in the scan, so only its text layer was read.","Request 8 was a wrongly guessed arXiv number (unrelated paper); request 14 (WebSearch) was logged just after, not before, the call.","arXiv API returned 429 for two searches (12,13): arXiv itself was never searched."]},
+"K1":{"verdict":"NOT FOUND (weak evidence)","confidence":"low-moderate",
+ "evidence":[
+ {"url":"https://arxiv.org/pdf/1705.08083","place":"Sec. on Brownian non-Gaussian dynamics; Eqs 45-50","says":"Constant-friction particle in a periodic potential; long-time non-Gaussian parameter from additivity of cumulants over independent flights and simulation, decaying as 1/t. No weak-amplitude expansion, no position-dependent friction."},
+ {"url":"https://arxiv.org/pdf/0805.0112","place":"text searched for weak potential / fourth / cumulant / Burnett","says":"Diffusion coefficient of the underdamped problem by homogenization, small-friction perturbation; no fourth cumulant."}],
+ "not_checked":"Only two targeted index searches (one with 0 hits); no arXiv full-text search; Ferrando et al., Risken book unopened."},
+"K2":{"verdict":"FIRST PART SUPPORTED (1987; quantum paper with classical limit); fourth-cumulant part NOT FOUND","confidence":"high that the second-order mobility expansion at arbitrary friction is there; moderate on the exact classical integrand",
+ "evidence":[
+ {"url":"https://hal.science/jpa-00210531v1","place":"J. Physique 48, 1093 (1987): Sec 3.1 Eq 37; Sec 3.3.2 Eqs 45-48 (p.1099-1100); Sec 4.5 Eqs 88-92 (p.1105-1106)","says":"Second order in corrugation strength, ohmic friction with inertia: mobility as a time integral over free-particle correlation functions. High-temperature classical limit uses A2(t) with limits K gamma t (K<<1) and K gamma^2 t^2/2 (K>>1), giving mobility corrections scaling as T^-2 and T^-3/2; diffusion coefficient follows by fluctuation-dissipation. Attributes the classical results to Fisher-Zwerger 1985 and Zwerger."},
+ {"url":"https://arxiv.org/pdf/1705.08083","place":"Eq 47","says":"nearest long-time fourth-cumulant statement, not a weak-potential one"}],
+ "inference":"The interpolating function K(gamma t - 1 + exp(-gamma t)) is inferred from the two printed limits; Eq 45 itself was not legible. The claim's J0 reproduces both temperature scalings.",
+ "not_checked":"Classical 1970s sources, all unopened: earlier print is likely (Fisher-Zwerger 1985 at least)."},
+"K3":{"verdict":"FALSE","confidence":"high",
+ "evidence":[{"url":"https://arxiv.org/pdf/0807.2725","place":"v2, all 21 pages read; computed quantities listed at Eqs 2.20-2.22, 3.1, 3.6","says":"Computes mean velocity, ratchet current, mean kinetic and potential energy, Stokes and thermodynamic efficiency by matrix continued fractions. No diffusion coefficient or variance is computed and no F D / v product or value below 1 is remarked on. Model description in the claim is right."}],
+ "not_checked":"part II and the companion arXiv:0804.4736"},
+"K4":{"verdict":"PARTLY ANTICIPATED; overdamped formula VERIFIED","confidence":"high on the formula, moderate on novelty",
+ "evidence":[
+ {"url":"https://scipost.org/10.21468/SciPostPhys.17.5.140/pdf","place":"SciPost Phys 17, 140 (2024), Introduction Eqs 1-2; Sec 6 Fig 3","says":"Already ties a current-biased junction's phase diffusion to the TUR, with entropy production = bias power / T; for the bare overdamped junction Rd is at least the shunt resistance, which caps the Josephson quality factor. Reports a TUR violation for a junction coupled to a resonator (two degrees of freedom), and notes the TUR fails for underdamped systems. Does not write S_V(0) >= 4kT V/I."},
+ {"url":"https://www.osti.gov/servlets/purl/6235657","place":"Clarke, LBL-26444 (1988), Eq 2.10 and following paragraph","says":"S_V = (4kT/R) Rd^2 [1 + (1/2)(I0/I)^2] for beta_c << 1, I > I0, low frequency, thermal noise; cites Likharev-Semenov 1972 and Vystavkin et al 1974. Koch et al 1980 is cited for the QUANTUM correction, not for this formula."}],
+ "inequality_check":"RSJ: V=R sqrt(I^2-Ic^2), Rd=R i/sqrt(i^2-1): S_V/(4kT)=R(i^2+1/2)/(i^2-1) > R > V/I. Obeys.",
+ "caution":"SciPost Eq 1 as printed uses Rd^2 I/V, not Rd^2/R (1+Ic^2/2I^2); the two agree to order (Ic/I)^2 and differ near Ic.",
+ "not_checked":"Quantum/hybrid junction TUR papers: abstracts only (10.1103/physrevresearch.7.l012075, 10.1103/tfsv-fjzd)."},
+"K5":{"verdict":"NOT CONTRADICTED as worded, but the wording leans on 'position-dependent friction'","confidence":"moderate",
+ "evidence":[
+ {"url":"https://arxiv.org/pdf/2608.20013","place":"Eqs 19-20; Supplement S2, Eqs S261-S290","says":"Long-time TUR violation in ONE dimension, one bath, constant force, flat potential, CONSTANT friction, but for a velocity-weighted current, not displacement. Kills any broader 1D statement without the friction or displacement qualifier."},
+ {"url":"https://arxiv.org/pdf/1912.01469","place":"Eqs 32-33, Fig 2, Conclusion","says":"Conjecture from simulation that 1D periodic-potential currents obey the free-diffusion bound (tending to the TUR at long times); constant friction only."},
+ {"url":"https://arxiv.org/pdf/2202.10696","place":"p.19-20, text after Eq 161","says":"No counterexamples to the TUR known in the one-dimensional case; violations given for two or more dimensions. Constant friction in the model."},
+ {"url":"https://doi.org/10.1103/PhysRevLett.128.130606","place":"abstract only","says":"Pendulum-clock counterexample uses a second degree of freedom."}],
+ "not_checked":"Zenodo record 24912141 (title: a finite-time counterexample to the odd-power free-diffusion bound) was removed by the site as spam: unread."},
+"unread":["Fisher & Zwerger PRB 32, 6190 (1985)","Zwerger (1987)","Eckern & Pelzer Europhys Lett 3 (1987)","Fulde et al PRL 35, 1776 (1975)","Dieterich, Peschel, Schneider Z Phys B 27 (1977)","Festa & Galleani d'Agliano","Risken, The Fokker-Planck Equation","Risken & Vollmer 1979","Systematic perturbation solution for Brownian motion in a biased periodic potential field, PRE 52, 109 (1995)","Ferrando, Spadacini, Tommei 1993","Ambegaokar & Halperin 1969","Koch, Van Harlingen, Clarke PRL 45, 2132 (1980): host returned an empty 202 page","Likharev & Semenov 1972","Vystavkin et al 1974","Reenbohn-Mahato 0804.4736 and part II"]
+}

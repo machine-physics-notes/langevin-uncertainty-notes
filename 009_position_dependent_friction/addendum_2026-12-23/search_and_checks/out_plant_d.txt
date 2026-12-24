@@ -1,0 +1,24 @@
+point d                M=32 N=110 v=5.490008 D=0.294946 Qhalf=0.416732 tail=3.67e-04
+point d                M=40 N=140 v=5.490008 D=0.294946 Qhalf=0.416732 tail=1.96e-05
+constant friction g    M=32 N=110 v=1.528541 D=4.938415 Qhalf=25.060980 tail=4.65e-06
+constant friction g    M=40 N=140 v=1.528541 D=4.938415 Qhalf=25.060980 tail=1.89e-07
+x0 + 0.3               M=32 N=110 v=4.885004 D=0.297729 Qhalf=0.472763 tail=1.42e-03
+x0 + 0.3               M=40 N=140 v=4.885003 D=0.298266 Qhalf=0.473616 tail=3.91e-04
+x0 - 0.3               M=32 N=110 v=5.541851 D=3.538417 Qhalf=4.952698 tail=1.85e-05
+x0 - 0.3               M=40 N=140 v=5.541851 D=3.538419 Qhalf=4.952701 tail=1.36e-06
+x0 + 0.15              M=32 N=110 v=5.237272 D=0.278093 Qhalf=0.411882 tail=3.18e-04
+x0 + 0.15              M=40 N=140 v=5.237272 D=0.278099 Qhalf=0.411890 tail=1.32e-05
+x0 - 0.15              M=32 N=110 v=5.617134 D=0.547363 Qhalf=0.755872 tail=6.40e-05
+x0 - 0.15              M=40 N=140 v=5.617134 D=0.547363 Qhalf=0.755873 tail=4.14e-06
+mirrored x0 -> -x0     M=32 N=110 v=-0.008398 D=0.007183 Qhalf=-6.634463 tail=7.09e-03
+mirrored x0 -> -x0     M=40 N=140 v=-0.033699 D=-0.066933 Qhalf=15.406486 tail=6.77e-04
+kappa halved           M=32 N=110 v=5.032032 D=0.470210 Qhalf=0.724830 tail=3.73e-06
+kappa halved           M=40 N=140 v=5.032032 D=0.470210 Qhalf=0.724830 tail=2.29e-06
+force +5%              M=32 N=110 v=5.662067 D=0.287187 Qhalf=0.413111 tail=5.39e-04
+force +5%              M=40 N=140 v=5.662067 D=0.287187 Qhalf=0.413111 tail=3.03e-05
+force -5%              M=32 N=110 v=5.315034 D=0.326039 Qhalf=0.452037 tail=2.48e-04
+force -5%              M=40 N=140 v=5.315033 D=0.326015 Qhalf=0.452005 tail=5.77e-04
+friction g doubled     M=32 N=110 v=3.351712 D=2.915320 Qhalf=6.746945 tail=2.68e-04
+friction g doubled     M=40 N=140 v=3.351713 D=2.915313 Qhalf=6.746927 tail=1.13e-04
+friction g halved      M=32 N=110 v=8.632086 D=0.691337 Qhalf=0.621244 tail=1.09e-02
+friction g halved      M=40 N=140 v=8.632086 D=0.691337 Qhalf=0.621244 tail=1.17e-03

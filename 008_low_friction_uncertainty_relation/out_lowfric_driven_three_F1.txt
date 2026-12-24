@@ -1,0 +1,5 @@
+three-harmonic F=1 reduced: <v>/F 0.156875 Q/2 2.16287 bound 1.7520
+three-harmonic F=1: smallest 3 points degree 1: Q/2 -> 2.17665 (reduced 2.16287)  <v>/F -> 0.15004 (reduced 0.156875)
+three-harmonic F=1: smallest 3 points degree 2: Q/2 -> 2.16341 (reduced 2.16287)  <v>/F -> 0.15837 (reduced 0.156875)
+three-harmonic F=1: smallest 4 points degree 2: Q/2 -> 2.16809 (reduced 2.16287)  <v>/F -> 0.16359 (reduced 0.156875)
+three-harmonic F=1: smallest 4 points degree 3: Q/2 -> 2.15829 (reduced 2.16287)  <v>/F -> 0.15266 (reduced 0.156875)

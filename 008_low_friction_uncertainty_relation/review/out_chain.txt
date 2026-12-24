@@ -1,0 +1,26 @@
+cos 150 400 U 1.0 Lam2 0.128858 Lam4 0.140100 Mtrap/Z 0.85501 t1.3
+    F 0.5 <v>/F 0.134226  Q/2 1.28227 dev from claimed reversible weight 7.5e-05
+    F 1 <v>/F 0.152029  Q/2 2.26122 dev from claimed reversible weight 5.9e-04
+    F 2.0 <v>/F 0.254883  Q/2 8.36410 dev from claimed reversible weight 4.7e-03
+cos 300 800 U 1.0 Lam2 0.128852 Lam4 0.140077 Mtrap/Z 0.85501 t2.3
+    F 0.5 <v>/F 0.134218  Q/2 1.28223 dev from claimed reversible weight 1.2e-05
+    F 1 <v>/F 0.152014  Q/2 2.26095 dev from claimed reversible weight 5.4e-05
+    F 2.0 <v>/F 0.254772  Q/2 8.35955 dev from claimed reversible weight 4.2e-04
+cos 600 1600 U 1.0 Lam2 0.128850 Lam4 0.140072 Mtrap/Z 0.85501 t5.5
+    F 0.5 <v>/F 0.134217  Q/2 1.28222 dev from claimed reversible weight 3.1e-06
+    F 1 <v>/F 0.152010  Q/2 2.26088 dev from claimed reversible weight 6.2e-06
+    F 2.0 <v>/F 0.254744  Q/2 8.35841 dev from claimed reversible weight 2.3e-05
+ eigenvalue route: Lam2 0.1275221883043015 Lam4 (2-point) 0.18017785336263484
+two-harm 150 400 U 1.034874 Lam2 0.133790 Lam4 0.134642 Mtrap/Z 0.85796 t1.5
+    F 0.5 <v>/F 0.139154  Q/2 1.26103 dev from claimed reversible weight 7.4e-05
+    F 1 <v>/F 0.156895  Q/2 2.16323 dev from claimed reversible weight 5.9e-04
+    F 2.0 <v>/F 0.258405  Q/2 7.73168 dev from claimed reversible weight 4.7e-03
+two-harm 300 800 U 1.034874 Lam2 0.133784 Lam4 0.134617 Mtrap/Z 0.85796 t2.8
+    F 0.5 <v>/F 0.139146  Q/2 1.26099 dev from claimed reversible weight 1.1e-05
+    F 1 <v>/F 0.156880  Q/2 2.16296 dev from claimed reversible weight 5.3e-05
+    F 2.0 <v>/F 0.258296  Q/2 7.72735 dev from claimed reversible weight 4.1e-04
+two-harm 600 1600 U 1.034874 Lam2 0.133783 Lam4 0.134611 Mtrap/Z 0.85796 t5.9
+    F 0.5 <v>/F 0.139145  Q/2 1.26098 dev from claimed reversible weight 2.9e-06
+    F 1 <v>/F 0.156876  Q/2 2.16289 dev from claimed reversible weight 5.8e-06
+    F 2.0 <v>/F 0.258269  Q/2 7.72624 dev from claimed reversible weight 2.2e-05
+ eigenvalue route: Lam2 0.13259493297015057 Lam4 (2-point) 0.17054448486692073

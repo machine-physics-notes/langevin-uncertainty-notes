@@ -1,0 +1,6 @@
+trap-free, u=20 A=640.0 w=0.032231 c=4.0 f=11.459155902616464 A_c=f/sin(w/2)=711.1 u=20.00 zone steps=150: law=0.2007 | <v>=33.4015 Q/2=0.2019+-0.0040 time~75 left exits=0 longest period block/mean=1.0 17s
+trap-free, u=20 A=640.0 w=0.032231 c=4.0 f=11.459155902616464 A_c=f/sin(w/2)=711.1 u=20.00 zone steps=300: law=0.2007 | <v>=33.4039 Q/2=0.2074+-0.0045 time~75 left exits=0 longest period block/mean=1.0 25s
+trap-free, u=20 A=16000.0 w=0.0012892 c=4.0 f=11.459155902616464 A_c=f/sin(w/2)=1.778e+04 u=20.00 zone steps=150: law=0.0652 | <v>=98.6158 Q/2=0.0656+-0.0013 time~25 left exits=0 longest period block/mean=1.0 14s
+trap-free, u=20 A=16000.0 w=0.0012892 c=4.0 f=11.459155902616464 A_c=f/sin(w/2)=1.778e+04 u=20.00 zone steps=300: law=0.0652 | <v>=98.6205 Q/2=0.0678+-0.0015 time~25 left exits=0 longest period block/mean=1.0 26s
+trap-free, u=20 A=1600000.0 w=1.2892e-05 c=4.0 f=11.459155902616464 A_c=f/sin(w/2)=1.778e+06 u=20.00 zone steps=150: law=0.0262 | <v>=627.1311 Q/2=0.0263+-0.0005 time~4 left exits=0 longest period block/mean=1.0 13s
+trap-free, u=20 A=1600000.0 w=1.2892e-05 c=4.0 f=11.459155902616464 A_c=f/sin(w/2)=1.778e+06 u=20.00 zone steps=300: law=0.0262 | <v>=627.1494 Q/2=0.0272+-0.0006 time~4 left exits=0 longest period block/mean=1.0 27s

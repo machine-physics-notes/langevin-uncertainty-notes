@@ -1,0 +1,9 @@
+B 0.05 slope n 240 rej 57 best 10.763 lam4 80.72 D 0.2365 range 5.77 gstd 0 neg 0 ok True 224s
+B 0.05 range n 255 rej 58 best 0.014479 lam4 6.443 D 0.0311 range 5.98 gstd 0 neg 0 ok True 266s
+C 0.05 range n 283 rej 9 best -0.0021188 lam4 -27.6 D 19.95 range 0.12 gstd 1.27 neg 1 ok False 267s
+B 0.1 range n 183 rej 31 best 0.018051 lam4 2.265 D 0.03776 range 5.76 gstd 0 neg 0 ok True 247s
+B 0.1 slope n 167 rej 38 best 2.5206 lam4 2.719 D 0.0416 range 5.69 gstd 0 neg 0 ok False 206s
+C 0.1 range n 405 rej 18 best 0.0015508 lam4 2.597 D 9.968 range 0.108 gstd 1.29 neg 0 ok True 242s
+C 0.1 plain n 332 rej 11 best 0.00015467 lam4 0.1548 D 10.01 range 0.0253 gstd 0.207 neg 0 ok True 203s
+B 0.2 range n 328 rej 33 best 0.017853 lam4 0.2632 D 0.01707 range 5.88 gstd 0 neg 0 ok True 251s
+C 0.2 range n 467 rej 17 best 0.020036 lam4 0.3732 D 0.0216 range 5.87 gstd 0.271 neg 0 ok True 246s

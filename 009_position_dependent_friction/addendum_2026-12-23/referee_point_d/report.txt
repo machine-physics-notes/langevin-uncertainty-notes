@@ -1,0 +1,64 @@
+MODEL: Anthropic Claude Opus 5.6 (claude-opus-5-6) | extended thinking: on, low effort setting (brief asked for high) | knowledge cutoff: 2026-10 | tools: Bash, Python 3.14 (numpy, scipy, numba), no web 
+
+D1 CONFIRMED | v=5.490008, D=0.2949457, Q/2=0.416732 | Stable to about 7 digits in K, N and velocity basis (shifted basis). Direct simulation agrees within its roughly 1% errors.
+D2 CONFIRMED | spectral gap 0.0562 (relaxation time 17.8); slow mode carries 0.00607 of D=0.2949 (2.1%) | Zero eigenvalue is simple among the computed modes. A locked state DOES exist (x=5.938, barrier 0.685 kT, Gam=0.026 there), but it empties with time 17.8 and is already included in D. Simulated D shows no significant growth with lag from 50 to 600.
+D3 CONFIRMED | Q/2=25.0610 (v=1.528541, D=4.938415) | Simulation agrees; finite-lag bias is negative.
+D4 CONFIRMED | Q/2=0.72483 (v=5.032032, D=0.470210) | Simulation agrees.
+D5 REFUTED | Q/2=6.7469 (v=3.351713, D=2.91531) | Doubling g destroys the violation. Simulation at lag 600, dt 0.005: D=2.855+-0.036, Q/2=6.60+-0.08, still rising with lag toward the solver value. Claimed 0.52 excluded.
+D6 CONFIRMED | x0+0.15: Q/2=0.41189 (v=5.237272, D=0.278099); x0-0.3: Q/2=4.95269 (v=5.541851, D=3.538414) | At x0-0.3, 84% of D is the slow trapping mode (gap 0.109). At x0+0.15 see slow_mode.
+
+Planted false claim: D5
+
+Slow mode
+- changes_D1_or_D2: False
+- point_d: Gap 0.0562, time 17.8. The stationary D from the resolvent is the infinite-time value and contains this mode in full: 0.00607 of 0.29495. The deterministic calculation has no initial condition, so well-start survivors cannot affect it.
+- x0_plus_015: Gap 0.02478, time 40, Gam at the well 0.0090. The mode carries only 0.00011 of the stationary D=0.2781. In run1 half the paths were started in the well; exp(-150*0.02478)=2.4% weight had not decayed after burn-in, which inflated D to 1.03+-0.08 and lowered v. This is an initial transient. With uniform start and burn 600 the simulation returns to the solver value.
+- point_d_run1: Same start gives a residual weight exp(-150*0.0562)=2e-4, a few paths of 20000, so run1 D1 rows may be slightly contaminated; run2 D1 rows are the clean ones.
+- warning: A finite simulation started in the well, or with a short burn-in, overestimates D.
+
+Convergence D1 (u s K N v D Q/2)
+0 1 60 300 5.4900080 0.2949491 0.4167368
+0 1 90 300 5.4900079 0.2949722 0.4167694
+0 1 120 300 5.4900081 0.2949441 0.4167297
+0 1 60 400 5.4900081 0.2949326 0.4167134
+0 1 90 400 5.4900080 0.2949562 0.4167467
+0 1 120 440 5.4900081 0.2949471 0.4167339
+0 1 90 200 5.4900018 0.2950554 0.4168873
+0 1 120 560 5.4900081 0.2949459 0.4167322
+4 1.5 60 300 5.4900081 0.2949457 0.4167319
+4 1.5 90 300 5.4900081 0.2949457 0.4167319
+4 1.5 120 300 5.4900081 0.2949457 0.4167319
+4 1.5 60 400 5.4900081 0.2949457 0.4167319
+4 1.5 90 400 5.4900081 0.2949457 0.4167319
+4 1.5 120 440 5.4900081 0.2949457 0.4167319
+4 1.5 90 200 5.4900081 0.2949453 0.4167313
+4 1.5 120 560 5.4900081 0.2949457 0.4167319
+3 1.3 60 300 5.4900081 0.2949456 0.4167318
+3 1.3 90 300 5.4900081 0.2949456 0.4167318
+3 1.3 120 300 5.4900081 0.2949456 0.4167318
+3 1.3 60 400 5.4900081 0.2949457 0.4167319
+3 1.3 90 400 5.4900081 0.2949457 0.4167319
+3 1.3 120 440 5.4900081 0.2949457 0.4167319
+3 1.3 90 200 5.4900081 0.2949463 0.4167327
+3 1.3 120 560 5.4900081 0.2949457 0.4167319
+
+Simulations
+D1 run1 (half started in locked well, burn 150): dt=0.01 v=5.49202+-0.00016 D(lag200)=0.2940+-0.0031 D(lag600)=0.2908+-0.0038 Q/2(lag200)=0.4152+-0.0044
+D1 run1 (half started in locked well, burn 150): dt=0.005 v=5.49032+-0.00016 D(lag200)=0.2962+-0.0034 D(lag600)=0.3017+-0.0054 Q/2(lag200)=0.4185+-0.0047
+D1 run1 (half started in locked well, burn 150): dt=0.0025 v=5.49016+-0.00016 D(lag200)=0.2946+-0.0022 D(lag600)=0.2968+-0.0028 Q/2(lag200)=0.4162+-0.0031
+D1 run2 (uniform start, burn 400 or 600): dt=0.005 v=5.49072+-0.00016 D(lag200)=0.2925+-0.0017 D(lag600)=0.2916+-0.0028 Q/2(lag200)=0.4132+-0.0024
+D1 run2 (uniform start, burn 400 or 600): dt=0.0025 v=5.49003+-0.00016 D(lag200)=0.2969+-0.0037 D(lag600)=0.2967+-0.0040 Q/2(lag200)=0.4195+-0.0052
+D3 run1 (half started in locked well, burn 150): dt=0.005 v=1.52916+-0.00064 D(lag200)=4.9132+-0.0200 D(lag600)=4.9756+-0.0350 Q/2(lag200)=24.9230+-0.1012
+D4 run1 (half started in locked well, burn 150): dt=0.005 v=5.03233+-0.00020 D(lag200)=0.4672+-0.0057 D(lag600)=0.4739+-0.0063 Q/2(lag200)=0.7202+-0.0088
+D5 run1 (half started in locked well, burn 150): dt=0.01 v=3.35827+-0.00049 D(lag200)=2.7746+-0.0295 D(lag600)=2.8707+-0.0362 Q/2(lag200)=6.4087+-0.0682
+D5 run1 (half started in locked well, burn 150): dt=0.005 v=3.35365+-0.00049 D(lag200)=2.7526+-0.0294 D(lag600)=2.8552+-0.0365 Q/2(lag200)=6.3667+-0.0680
+D6+ run1 (half started in locked well, burn 150): dt=0.005 v=5.23411+-0.00029 D(lag200)=1.0331+-0.0768 D(lag600)=1.0318+-0.0772 Q/2(lag200)=1.5310+-0.1138
+D6+ run2 (uniform start, burn 400 or 600): dt=0.005 v=5.23792+-0.00015 D(lag200)=0.2790+-0.0011 D(lag600)=0.2813+-0.0020 Q/2(lag200)=0.4132+-0.0017
+D6+ run2 (uniform start, burn 400 or 600): dt=0.0025 v=5.23752+-0.00015 D(lag200)=0.2761+-0.0011 D(lag600)=0.2765+-0.0020 Q/2(lag200)=0.4088+-0.0017
+D6- run1 (half started in locked well, burn 150): dt=0.005 v=5.54158+-0.00055 D(lag200)=3.4522+-0.0434 D(lag600)=3.5653+-0.0509 Q/2(lag200)=4.8323+-0.0608
+
+Doubts
+- The violation is fragile to friction strength: 2g gives 6.75, 4g gives 33.85, while g/2 gives 0.621; x0-0.15 gives 0.756 (extra solver runs, not simulated).
+- The unshifted Hermite basis (centre 0, width 1) makes D jitter by up to 1e-4 relative at N>=300, fails outright at g/2 (negative v), and shows extra eigenvalues absent from the shifted bases. I treat those as spurious.
+- Spectrum searched near zero only (up to 14 modes); uniqueness rests on the simple zero eigenvalue there plus nondegenerate noise (Gam>0), not on a separate proof.
+- Simulation error on D is about 0.5 to 1%, so it checks the solver at that level only.

@@ -1,0 +1,1 @@
+family four seed 21 evaluations 2177 unresolved 42 optimiser runs 9 smallest c/range^2 0.00884176 at g 0.2645 range 9.000 V [[0.979, 3.8722], [-0.3646, 1.4868], [-0.1581, 0.0618], [0.1681, 0.177]]

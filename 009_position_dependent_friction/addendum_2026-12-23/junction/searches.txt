@@ -1,0 +1,36 @@
+REQ 1 | 2026-12-23 10:27:40 | 200 | https://arxiv.org/pdf/1702.05070
+REQ 2 | 2026-12-23 10:27:53 | 200 | WebSearch: cos phi measured Pedersen Finnegan Langenberg eps
+REQ 3 | 2026-12-23 10:27:54 | 200 | WebSearch: Soerensen Mygind Pedersen plasma resonance temperature
+REQ 4 | 2026-12-23 10:27:56 | 200 | https://arxiv.org/pdf/1104.2800
+REQ 5 | 2026-12-23 10:28:10 | 200 | WebSearch: Pedersen 1972 plasma resonance paper
+REQ 6 | 2026-12-23 10:28:12 | 200 | WebSearch: Soerensen 1977 PRL pdf
+REQ 7 | 2026-12-23 10:28:13 | 403 | https://core.ac.uk/download/13719736.pdf
+REQ 8 | 2026-12-23 10:28:15 | 403 | https://core.ac.uk/download/13719701.pdf
+REQ 9 | 2026-12-23 10:28:15 | 403 | https://core.ac.uk/download/13719282.pdf
+REQ 10 | 2026-12-23 10:28:17 | 403 | https://orbit.dtu.dk/en/publications/magnetic-field-dependence-and-q-of-the-josephson-plasma-resonance/
+REQ 11 | 2026-12-23 10:28:21 | 403 | orbit 1972 page again (pdf link)
+core.ac.uk and orbit.dtu.dk return a bot check (403): not circumvented, other sources used
+REQ 12 | 2026-12-23 10:28:35 | 403 | https://jphyscol.journaldephysique.org/10.1051/jphyscol:19786544
+REQ 13 | 2026-12-23 10:28:37 | 200 | https://www.osti.gov/biblio/6002301
+REQ 14 | 2026-12-23 10:28:39 | 200 | https://www.osti.gov/biblio/5333291
+REQ 15 | 2026-12-23 10:28:40 | 200 | https://api.openalex.org/works/doi:10.1103/PhysRevB.18.3220
+REQ 16 | 2026-12-23 10:28:57 | 200 | WebSearch: 1978 PRB 18 3220 parameters
+REQ 17 | 2026-12-23 10:28:59 | 200 | https://api.archives-ouvertes.fr/search/?q=title_t:(Josephson+AND+plasma)+OR+title_t:(cos+AND+Josephson)&fq=producedDateY_i:1978&fl=title_s,fileMain_s,uri_s,doiId_s,authLastName_s&rows=40
+REQ 18 | 2026-12-23 10:29:12 | 200 | WebSearch (extended): 1978 sample table
+REQ 19 | 2026-12-23 10:29:13 | 200 | WebSearch: Rifkin Deaver 1976
+REQ 20 | 2026-12-23 10:29:15 | 200 | https://physics.umd.edu/courses/Phys798C/AnlageSpring24/Rifkin_and_Deaver_p3894_1.pdf
+REQ 21 | 2026-12-23 10:29:18 | 200 | https://api.archives-ouvertes.fr/search/?q=doiId_s:(%2210.1051/jphyscol:19786544%22+OR+%2210.1051/jphyscol:19786272%22)&fl=title_s,fileMain_s,uri_s,doiId_s
+REQ 22 | 2026-12-23 10:29:31 | 200 | https://hal.science/jpa-00218032/document
+REQ 23 | 2026-12-23 10:29:34 | 200 | https://hal.science/jpa-00217710/document
+REQ 24 | 2026-12-23 10:30:20 | 200 | WebSearch: Falco Parker Trullinger 1973
+REQ 25 | 2026-12-23 10:30:22 | 200 | WebSearch: voltage noise underdamped junction
+figures of the two HAL papers NOT viewed (machine rule blocks image rendering); only text-layer numbers used
+REQ 26 | 2026-12-23 10:30:23 | 403 | https://scilit.com/publications/84574bc40de2df1b567df461e0350bb1
+REQ 27 | 2026-12-23 10:30:35 | 200 | https://thesis.caltech.edu/17809/01/Franson_JD_1977.pdf
+REQ 28 | 2026-12-23 10:30:40 | 200 | https://www.osti.gov/servlets/purl/1136482
+REQ 29 | 2026-12-23 10:31:03 | 200 | WebSearch: Rudner Claeson Wahlsten parameters
+REQ 30 | 2026-12-23 10:31:04 | 200 | WebSearch: Pop 2014 quasiparticle suppression
+REQ 31 | 2026-12-23 10:31:06 | 200 | https://api.openalex.org/works?search=%22Basic%20Josephson%20tunnel%20parameters%22&select=title,doi,publication_year,abstract_inverted_index,open_access
+REQ 32 | 2026-12-23 10:31:08 | 200 | https://api.openalex.org/works?filter=doi:10.1103/PhysRevLett.39.1018|10.1103/PhysRevB.6.4151|10.1103/PhysRevLett.32.212|10.1103/PhysRevLett.31.933|10.1038/nature13017|10.1103/PhysRevB.12.1712&select=title,doi,publication_year,abstract_inverted_index,open_access
+REQ 33 | 2026-12-23 10:32:21 | 200 | WebSearch: Rudner Claeson 1980 reassessment
+REQ 34 | 2026-12-23 10:32:22 | 200 | WebSearch: Sn-O-Sn parameters

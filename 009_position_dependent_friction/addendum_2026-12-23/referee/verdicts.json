@@ -1,0 +1,142 @@
+{
+ "self_id": "MODEL: Anthropic Claude Opus 5.6 | extended thinking: on (low effort) | knowledge cutoff: October 2026 | tools: code (no web)",
+ "claims": {
+  "K1": {
+   "verdict": "confirmed",
+   "my_number": {
+    "v": 4.58833,
+    "D": 0.555684,
+    "Q/2": 0.590797,
+    "langevin": [
+     "0.5931+-0.0044 (dt .02)",
+     "0.5907+-0.0058 (dt .01)",
+     "0.5963+-0.0049 (dt .005)"
+    ]
+   },
+   "evidence": "k1234.out, k1trap.out, sim14.out",
+   "note": "5+ truncations, three velocity centres"
+  },
+  "K2": {
+   "verdict": "confirmed",
+   "my_number": 0.665742,
+   "evidence": "k1234.out",
+   "note": "claimed .6657"
+  },
+  "K3": {
+   "verdict": "confirmed",
+   "my_number": {
+    "a": 31.2271,
+    "b": 6.88558
+   },
+   "evidence": "k1234.out",
+   "note": ""
+  },
+  "K4": {
+   "verdict": "refuted",
+   "my_number": 70.6828,
+   "evidence": "k1234.out, sim14.out, eig.out",
+   "note": "Not a violation. Truncations (81,120),(101,180) agree; Langevin 69.6+-0.9, v=2.043 (spectral 2.0301; transient included). Slowest rate .130, so there is no long-lived running branch to rescue .83. K2 mirrored also does not violate: 11.83 (last.out)."
+  },
+  "K5": {
+   "verdict": "confirmed",
+   "my_number": {
+    "eps=-.771": [
+     0.972938,
+     0.913896,
+     0.887033
+    ],
+    "eps=0": [
+     1.001457,
+     1.024127,
+     1.061506
+    ]
+   },
+   "evidence": "k56.out",
+   "note": "running branch: basis centred near f/g, 4 truncations"
+  },
+  "K6": {
+   "verdict": "confirmed",
+   "my_number": "2 A eps + eps^2 g^2/2",
+   "evidence": "derivations.txt, k56.out",
+   "note": "own derivation; at F=80: -1.7356/-1.7352, -1.8729/-1.875, 1.0023/1, 4.7612/4.75125, 0.0025/0"
+  },
+  "K7": {
+   "verdict": "refuted",
+   "my_number": {
+    "law": 0.78817,
+    "full g=.1": 0.780468,
+    "full g=.02": 0.780193
+   },
+   "evidence": "derivations.txt, k7.out, k7b.out, last.out",
+   "note": "Formula derived and both quoted numbers right, but the statement as a g->0 limit under the stated assumption is false: (1) energy spread does not vanish as g->0, limit is .7802 not .7882; (2) dominance by probability is insufficient: V=2cos x, k=2, F=5 has trapped weight .6%, law .832, full Q/2=1.25,4.31,7.73 at g=.1,.03,.01. Valid as leading order for small spread relative to E*-Vmax, on the running branch."
+  },
+  "K8": {
+   "verdict": "confirmed",
+   "my_number": {
+    "A=0": [
+     "0.983+-0.026",
+     "0.946+-0.030"
+    ],
+    "A=5": [
+     "0.584+-0.016",
+     "0.554+-0.015",
+     "0.559+-0.014"
+    ],
+    "A=20": [
+     "0.321+-0.009",
+     "0.295+-0.010"
+    ],
+    "A=40": [
+     "0.236+-0.009",
+     "0.2235+-0.0055"
+    ],
+    "formula": [
+     1.0,
+     0.5394,
+     0.2805,
+     0.2007
+    ]
+   },
+   "evidence": "k8.out, k10.out, derivations.txt",
+   "note": "Agree within about 2 SE. Formula holds up to factor (2u-c)ln(u/(u-c))/(2c)=1.004 and finite-noise corrections of about 5-15% at u=5; T must be counted from ENTRY into the zone. A=20,40 numbers are finite-time values contaminated by a few stalls (order 1e-3 of paths)."
+  },
+  "K9": {
+   "verdict": "refuted",
+   "my_number": {
+    "A_c": 7.172,
+    "dwell exponent": -1.67
+   },
+   "evidence": "derivations.txt, k9.out, k9b.out, k1trap.out, eig.out",
+   "note": "Split. False for A=0 and 5: for A sin(w/2)<f the potential top lies outside the zone, traps are unreachable and the running state is the true limit. True for A=20,40, and stronger than claimed: dwell survival t^-5/3 implies D infinite (asymptotic derivation + simulation, not a rigorous proof). Second half (K1,K2 true steady states) confirmed; K1 has a shallow local well with relaxation time 33 that is fully included."
+  },
+  "K10": {
+   "verdict": "confirmed",
+   "my_number": {
+    "c=1,f=.716": {
+     "A=40": 0.2315,
+     "A=200": 0.131,
+     "A=1000": 0.092
+    },
+    "c=4,f=11.459": {
+     "A=640": 0.204,
+     "A=16000": 0.0665,
+     "A=1.6e6": 0.0267
+    }
+   },
+   "evidence": "k10.out, k10b.out, derivations.txt",
+   "note": "Supported, not rigorously proved. With w<2 asin(f/A) no trap is reachable, so these are true long-time values, not only a running branch; Q/2 ~ const/(ln A)^2 -> 0."
+  }
+ },
+ "errors_found": [
+  "K4 value .83 is wrong: 70.68",
+  "K7: small energy spread is needed, and probability dominance does not control D",
+  "K9 first half false for A<f/sin(w/2)=7.17"
+ ],
+ "caveats": [
+  "K8/K10 simulated only, no spectral solver for the thin zone",
+  "K10 zone simulations use exact conservative flights by quadrature table; cross-checked with full Langevin at A=5,40",
+  "Var-based SE from 50-block jackknife",
+  "K7 F=8 (V=8cos x) true-limit value 6e4 comes only from the averaged quadrature; the full solver failed there by rounding",
+  "K7 averaged quadrature vs full solver on the mild case approaches the limit slowly in g (7.7 at g=.01 vs 15.2)"
+ ]
+}

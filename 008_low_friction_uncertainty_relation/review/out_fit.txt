@@ -1,0 +1,16 @@
+gD local exponent of (y-claimed limit): [0.52  0.525 0.534 0.547 0.566]
+   free fit in sqrt g, 3 terms, limit 0.12875 slope 0.2508 claimed 0.12885
+   free fit in sqrt g, 4 terms, limit 0.12868 slope 0.2531 claimed 0.12885
+   free fit in sqrt g, 5 terms, limit 0.12865 slope 0.2546 claimed 0.12885
+g3lam4 local exponent of (y-claimed limit): [0.525 0.531 0.543 0.562 0.594]
+   free fit in sqrt g, 3 terms, limit 0.13999 slope 0.3216 claimed 0.14007
+   free fit in sqrt g, 4 terms, limit 0.13981 slope 0.3275 claimed 0.14007
+   free fit in sqrt g, 5 terms, limit 0.13983 slope 0.3266 claimed 0.14007
+v/F local exponent of (y-claimed limit): [0.523 0.529 0.542 0.564 0.599]
+   free fit in sqrt g, 3 terms, limit 0.15203 slope 0.3008 claimed 0.152009
+   free fit in sqrt g, 4 terms, limit 0.15177 slope 0.3094 claimed 0.152009
+   free fit in sqrt g, 5 terms, limit 0.15175 slope 0.3104 claimed 0.152009
+Q/2 local exponent of (y-claimed limit): [0.464 0.443 0.413 0.363 0.269]
+   free fit in sqrt g, 3 terms, limit 2.26055 slope 0.4143 claimed 2.2608
+   free fit in sqrt g, 4 terms, limit 2.26063 slope 0.4115 claimed 2.2608
+   free fit in sqrt g, 5 terms, limit 2.26059 slope 0.4131 claimed 2.2608

@@ -1,0 +1,4 @@
+det solver done for D1,D3-D6: D5 REFUTED (6.747), others match; spectrum gap 0.0562; simulations running
+D6 +0.15: first sim (half started in the well, burn 150) gives D=1.03 vs det 0.278: investigating slow mode
+explained: well-start survivors (slow rate 0.0248 at x0+.15). clean rerun sim2.txt (uniform start, long burn)
+report written

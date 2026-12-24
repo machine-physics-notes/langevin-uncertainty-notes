@@ -1,0 +1,10 @@
+g 0.05  a 211629.0308 c 16514.97829 d 254.0491282  max rel. diff from full solver 2.9e-09  window A/b -0.056963424 to -0.021073971  min lam4/b^2 -68.14734
+g 0.1   a 13978.29433 c 2132.323459 d 64.38609661  max rel. diff from full solver 8.9e-11  window A/b -0.111077415 to -0.041467910  min lam4/b^2 -16.9329
+g 0.2   a 980.0122046 c 285.0039114 d 16.55501719  max rel. diff from full solver 5.3e-10  window A/b -0.210607454 to -0.080209242  min lam4/b^2 -4.165957
+g 0.3   a 218.4887458 c 90.5721676 d 7.575219592  max rel. diff from full solver 1.1e-10  window A/b -0.298317545 to -0.116221736  min lam4/b^2 -1.811211
+g 0.5   a 36.77346685 c 22.72062837 d 2.899826566  max rel. diff from full solver 6.2e-11  window A/b -0.437687778 to -0.180166080  min lam4/b^2 -0.6096804
+g 1.0   a 4.845135109 c 4.330764431 d 0.8591409142  max rel. diff from full solver 2.5e-11  window A/b -0.596639050 to -0.297198652  min lam4/b^2 -0.1086092
+g 2.0   a 1.281510928 c 1.271661457 d 0.3060092909  max rel. diff from full solver 2.9e-12  window A/b -0.582087084 to -0.410227090  min lam4/b^2 -0.009462631
+g 4.0   a 0.5322404873 c 0.5321330697 d 0.1325803757  max rel. diff from full solver 2.2e-12  window A/b -0.528191676 to -0.471606503  min lam4/b^2 -0.0004260428
+g 8.0   a 0.2539369127 c 0.2539359899 d 0.06346903102  max rel. diff from full solver 1.0e-12  window A/b -0.507615871 to -0.492380495  min lam4/b^2 -1.473575e-05
+g 16.0  a 0.1254892361 c 0.1254892287 d 0.03137183267  max rel. diff from full solver 7.3e-13  window A/b -0.501940754 to -0.498059187  min lam4/b^2 -4.726728e-07

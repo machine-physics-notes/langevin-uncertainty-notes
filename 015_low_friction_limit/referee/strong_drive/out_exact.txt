@@ -1,0 +1,9 @@
+random V and c, three harmonics, no. 1, g = 1/5: orders 0, 1 vanish: True;  order 2 as in Theorem E (v, gD, Q/2): (True, True, True);  order 3 = (-1, 7, 8) g (<VC> + <C^2 V'>): (True, False, False)
+random V and c, three harmonics, no. 2, g = 21/10: orders 0, 1 vanish: True;  order 2 as in Theorem E (v, gD, Q/2): (True, True, True);  order 3 = (-1, 7, 8) g (<VC> + <C^2 V'>): (True, False, False)
+random V and c, three harmonics, no. 3, g = 1/2: orders 0, 1 vanish: True;  order 2 as in Theorem E (v, gD, Q/2): (True, True, True);  order 3 = (-1, 7, 8) g (<VC> + <C^2 V'>): (True, False, False)
+constant friction, random V, no. 1, g = 7/10: orders 0, 1 vanish: True;  order 2 as in Theorem E (v, gD, Q/2): (True, True, True);  order 3 = (-1, 7, 8) g (<VC> + <C^2 V'>): (True, True, True)
+      order 4: v -1.305000, gD +9.135000, Q/2 +10.440000;  in units of <V^2>: -1, 7, 8
+constant friction, random V, no. 2, g = 1/2: orders 0, 1 vanish: True;  order 2 as in Theorem E (v, gD, Q/2): (True, True, True);  order 3 = (-1, 7, 8) g (<VC> + <C^2 V'>): (True, True, True)
+      order 4: v -1.375000, gD +9.625000, Q/2 +11.000000;  in units of <V^2>: -1, 7, 8
+constant friction, random V, no. 3, g = 21/10: orders 0, 1 vanish: True;  order 2 as in Theorem E (v, gD, Q/2): (True, True, True);  order 3 = (-1, 7, 8) g (<VC> + <C^2 V'>): (True, True, True)
+      order 4: v -1.350000, gD +9.450000, Q/2 +10.800000;  in units of <V^2>: -1, 7, 8

@@ -1,0 +1,6 @@
+g = 1.0, r = 2.0, F =    20: meeting probability 0.1010 +- 0.0021;  difference of the two times at the meeting, r.m.s. 0.0294   3s
+g = 1.0, r = 2.0, F =    80: meeting probability 0.0890 +- 0.0020;  difference of the two times at the meeting, r.m.s. 0.0067   7s
+g = 1.0, r = 2.0, F =   320: meeting probability 0.0927 +- 0.0021;  difference of the two times at the meeting, r.m.s. 0.0017   19s
+g = 0.3, r = 2.0, F =    20: meeting probability 0.0000 +- 0.0000;  difference of the two times at the meeting, r.m.s. nan   23s
+g = 0.3, r = 2.0, F =    80: meeting probability 0.0000 +- 0.0000;  difference of the two times at the meeting, r.m.s. nan   27s
+g = 0.3, r = 2.0, F =   320: meeting probability 0.0000 +- 0.0000;  difference of the two times at the meeting, r.m.s. nan   39s

@@ -91,3 +91,9 @@ Closest earlier statements about the fourth cumulant: renewal (hopping) pictures
 Python 3 with numpy and scipy. `python k4.py test` (solver checks, about a minute), `python lowfric.py test`, `python lowfric_driven.py test`,
 `python lowg.py 0.05 1 0` (full solver, V = cos x, g = 0.05), `python lowg_driven.py 1 0.05 1 0` (same with F = 1), `python extrap.py`, `python extrap_driven.py`.
 Saved outputs: the `out_*.txt` files.
+
+## UPDATE 2026-12-24
+The step marked above as checked only by computer (that the variance under drive and the fourth cumulant of the full dynamics converge to those of the reduced process) is now proved, for every fixed F and every smooth
+potential with finitely many critical points: see `../015_low_friction_limit/`, Theorem A. It needs no spectral gap that is uniform in the friction, against what is said above. Consequence (Theorem B): for every such
+nonconstant potential and every F2 there is a friction g0 > 0, not explicit, below which the full dynamics obeys Q > 2 for all 0 < F <= F2, has a positive equilibrium fourth cumulant, and has a mean velocity that
+increases with the force up to g F2. The text above is unchanged.

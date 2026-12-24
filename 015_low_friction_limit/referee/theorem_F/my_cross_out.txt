@@ -1,0 +1,9 @@
+three-term roots f = g F: 2.511, 14.632;  two-term balance of the text: 17.143
+   g = 0.5: relation fails for F between 4.81 and 29.46, that is g F between 2.405 and 14.732
+   g = 0.3: relation fails for F between 8.23 and 48.90, that is g F between 2.470 and 14.669
+   g = 0.2: relation fails for F between 12.47 and 73.24, that is g F between 2.493 and 14.649
+   g = 0.1: relation fails for F between 25.06 and 146.36, that is g F between 2.506 and 14.636
+profile N: <C^2> = 0.09125, m = -0.045, 3<V^2>-<cV^2> = 0.800; three-term formula, minimum over f of (Q/2-1) F^2/g^2: 0.0811 at f = 17.8; text: change of sign at f = 3.95
+   g = 0.4: smallest (Q/2-1) F^2/g^2 on 28 forces F = 1.2 .. 250: +0.0816 at g F = 16.9; all positive: True
+   g = 0.2: smallest (Q/2-1) F^2/g^2 on 28 forces F = 1.2 .. 500: +0.0813 at g F = 16.7; all positive: True
+   g = 0.1: smallest (Q/2-1) F^2/g^2 on 28 forces F = 1.2 .. 1000: +0.0812 at g F = 17.5; all positive: True

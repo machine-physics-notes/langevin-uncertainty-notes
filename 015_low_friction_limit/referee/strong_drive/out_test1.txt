@@ -1,0 +1,15 @@
+V = exp(sin x) - I0(1), c = exp(0.8 sin(x+0.6))/I0(0.8): min c 0.385, <c> - 1 = -2.2e-16, <cV> = 0.353187, <C^2> = 0.278028, g_c = 2.254177, <VC> = 0.246117, <C^2 V'> = -0.054721
+g = 1.127088   rule: Q -1.059562   v +0.353187   gD -0.706375     my next term of <v>/F: -0.215720/F^3
+   F = 15: (Q/2-1)F^2 = -0.912362   (<v>/F-1)F^2 = +0.337278   (gD-1)F^2 = -0.576451   [v: minus rule, times F: -0.23864]   D forms agree 3e-16  tail 5e-09  0s
+   F = 20: (Q/2-1)F^2 = -0.957353   (<v>/F-1)F^2 = +0.341719   (gD-1)F^2 = -0.616452   [v: minus rule, times F: -0.22937]   D forms agree 8e-16  tail 9e-10  1s
+   F = 30: (Q/2-1)F^2 = -0.995773   (<v>/F-1)F^2 = +0.345761   (gD-1)F^2 = -0.650395   [v: minus rule, times F: -0.22279]   D forms agree 1e-15  tail 2e-11  1s
+   F = 40: (Q/2-1)F^2 = -1.013096   (<v>/F-1)F^2 = +0.347679   (gD-1)F^2 = -0.665638   [v: minus rule, times F: -0.22034]   D forms agree 6e-16  tail 6e-12  1s
+   F = 60: (Q/2-1)F^2 = -1.029405   (<v>/F-1)F^2 = +0.349548   (gD-1)F^2 = -0.679958   [v: minus rule, times F: -0.21838]   D forms agree 2e-15  tail 3e-13  1s
+   F = 80: (Q/2-1)F^2 = -1.037228   (<v>/F-1)F^2 = +0.350468   (gD-1)F^2 = -0.686817   [v: minus rule, times F: -0.21757]   D forms agree 6e-16  tail 3e-14  1s
+g = 3.381265   rule: Q +1.765936   v +0.353187   gD +2.119124     my next term of <v>/F: -0.647160/F^3
+   F = 15: (Q/2-1)F^2 = +2.236732   (<v>/F-1)F^2 = +0.291137   (gD-1)F^2 = +2.530764   [v: minus rule, times F: -0.93076]   D forms agree 4e-15  tail 2e-01  2s
+   F = 20: (Q/2-1)F^2 = +2.094240   (<v>/F-1)F^2 = +0.310651   (gD-1)F^2 = +2.406518   [v: minus rule, times F: -0.85072]   D forms agree 6e-15  tail 2e+01  2s
+   F = 30: (Q/2-1)F^2 = +1.968203   (<v>/F-1)F^2 = +0.327302   (gD-1)F^2 = +2.296220   [v: minus rule, times F: -0.77657]   D forms agree 1e-12  tail 1e+03  2s
+   F = 40: (Q/2-1)F^2 = +1.911635   (<v>/F-1)F^2 = +0.334638   (gD-1)F^2 = +2.246673   [v: minus rule, times F: -0.74195]   D forms agree 8e-11  tail 6e+03  2s
+   F = 60: (Q/2-1)F^2 = +1.859236   (<v>/F-1)F^2 = +0.341372   (gD-1)F^2 = +2.200784   [v: minus rule, times F: -0.70893]   D forms agree 2e-06  tail 2e+04  3s
+   F = 80: (Q/2-1)F^2 = +1.834531   (<v>/F-1)F^2 = +0.344525   (gD-1)F^2 = +2.179155   [v: minus rule, times F: -0.69299]   D forms agree 9e-09  tail 6e+03  3s

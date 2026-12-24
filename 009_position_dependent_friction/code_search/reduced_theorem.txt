@@ -1,4 +1,4 @@
-Low-friction reduced process with position-dependent friction g*gam(x), gam >= 0 (AI-generated, breaker agent, 2026-12-23; not refereed).
+Low-friction reduced process with position-dependent friction g*gam(x), gam >= 0 (AI-generated, model: Claude Opus 5.6 by Anthropic, as search agent, 2026-12-23; not refereed).
 
 Re-derivation agrees with THEORY.md with J -> J_gam(E) = int gam sqrt(2(E-V)) dx (trapped: loop integral), T unchanged:
  A h = (1/T) e^E d/dE( J_gam e^-E dh/dE ), dp = L dE/J_gam, c = L e^-E, m = T J_gam e^-E / L, r = c/m = L^2/(T J_gam),

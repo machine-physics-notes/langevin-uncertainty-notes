@@ -1,0 +1,2 @@
+kappa=0.15: Theta(kappa)=0.02924064-0.00000000j  Theta(-kappa-F)=0.02924063+0.00000000j   control Theta(-kappa)=-0.01383074-0.00000000j
+kappa=0.4: Theta(kappa)=0.18115077+0.00000000j  Theta(-kappa-F)=0.18115074+0.00000000j   control Theta(-kappa)=-0.01916941-0.00000000j

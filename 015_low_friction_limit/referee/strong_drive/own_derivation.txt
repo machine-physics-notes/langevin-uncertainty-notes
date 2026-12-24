@@ -1,0 +1,22 @@
+OWN DERIVATION (made before reading the proof of Theorem E)
+Notation: P = potential (V in the note), w = velocity, e = 1/F.
+Method: position as the clock, travel time instead of displacement.
+ w>0 up to exp. small events. Clock s = distance. t = T(s) = int ds/w.
+ dw = [(gF - P')/w - g c] ds + sqrt(2 g c/w) dB_s.      (position marginal in this clock is exactly uniform)
+ renewal, <w> = 1/<<1/w>>,  2D = sigma_T^2 <w>^3, sigma_T^2 = lim Var T(X)/X.
+ Integrate, gF T = gX + bdry + int P'/w ds - int sqrt(2gc/w) dB
+ Ito for P/w,  P'/w ds = d(P/w) + P/w^2 dw - 2 g c P/w^4 ds
+ => gF T = gX + bdry + int P [gF/w^3 - P'/w^3 - gc/w^2 - 2gc/w^4] ds + int (P/w^2 - 1) sqrt(2gc/w) dB.
+ w = F + u, u = z - g C, dz = [-e(P' + g u) + e^2 (P'+g u) u + ..] ds + sqrt(2 g c e)(1 - e u/2..) dB
+ mean of the bracket, g e^2 <P(1-c)> = -g e^2 <cP>  => F<<1/w>> = 1 - e^2<cP>  => <w>/F = 1 + <cP> e^2.
+ next order in <w>/F, -g[<PC> + <C^2 P'>] e^3.
+ fluctuations, e^2 g P(1-c) - mean depends on x only (bounded antiderivative, no variance);
+   e^3 g P(2c-3) z, Poisson solution (1/(e g)) 2 g <cP> e^3 z = 2<cP> e^2 z
+ martingale integrand, [-1 + e^2 P + 2 e^2 <cP> + O(e^3)] sqrt(2 g c/w)
+ var per length of gF T = 2g <<c/w>> - 4 g e^3 <c(P + 2<cP>)> = 2g<<c/w>> - 12 g e^3 <cP>
+ <<c/w>> = e - e^2 <<cu>> + e^3 <<cu^2>>;  <<z>> = e[<cP> + 1 + g^2<C^2>], E[z|x] = <<z>> + e(-P + g^2 Gam), Gam'=C
+   <<c u>> = e[<cP>+1+g^2<C^2> - <cP> - g^2<C^2>] = e;  <<c u^2>> = 1 + g^2<C^2>
+   => <<c/w>> = e(1 + e^2 g^2 <C^2>)
+ => sigma_T^2 = 2/(g F^3) [1 + e^2 (g^2<C^2> - 6<cP>)]
+ => g D = 1 + e^2 (g^2<C^2> - 3<cP>),   Q/2 = g D F/<w> = 1 + e^2 (g^2<C^2> - 4<cP>).
+AGREES with the statement.

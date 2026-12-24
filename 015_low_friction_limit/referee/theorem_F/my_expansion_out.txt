@@ -1,0 +1,7 @@
+case 0: g = 3, <V^2> = 117/49, <kV> = -33/49, <k^2> = 33445/149058: Theorem F (v, gD, Q/2) True; h = -4V' -> -8, +3, -5 True; h = +4V' -> +56 True; <kV> = 0 -> k^2 + 8 V^2 True; extension with eta/F^2 True; friction g(1 + 4V/F^2) -> -8 True
+case 1: g = 20/13, <V^2> = 305/98, <kV> = -18/49, <k^2> = 17470297/82048050: Theorem F (v, gD, Q/2) True; h = -4V' -> -8, +3, -5 True; h = +4V' -> +56 True; <kV> = 0 -> k^2 + 8 V^2 True; extension with eta/F^2 True; friction g(1 + 4V/F^2) -> -8 True
+case 2: g = 30/13, <V^2> = 213/98, <kV> = 95/294, <k^2> = 20134565/20007729: Theorem F (v, gD, Q/2) True; h = -4V' -> -8, +3, -5 True; h = +4V' -> +56 True; <kV> = 0 -> k^2 + 8 V^2 True; extension with eta/F^2 True; friction g(1 + 4V/F^2) -> -8 True
+case 3: g = 5/13, <V^2> = 67/49, <kV> = 134/147, <k^2> = 13884697/15837192: Theorem F (v, gD, Q/2) True; h = -4V' -> -8, +3, -5 True; h = +4V' -> +56 True; <kV> = 0 -> k^2 + 8 V^2 True; extension with eta/F^2 True; friction g(1 + 4V/F^2) -> -8 True
+case 4: g = 22/13, <V^2> = 281/98, <kV> = 8/49, <k^2> = 15089035/69643602: Theorem F (v, gD, Q/2) True; h = -4V' -> -8, +3, -5 True; h = +4V' -> +56 True; <kV> = 0 -> k^2 + 8 V^2 True; extension with eta/F^2 True; friction g(1 + 4V/F^2) -> -8 True
+case 5: g = 10/13, <V^2> = 159/98, <kV> = -163/196, <k^2> = 3868807/4955076: Theorem F (v, gD, Q/2) True; h = -4V' -> -8, +3, -5 True; h = +4V' -> +56 True; <kV> = 0 -> k^2 + 8 V^2 True; extension with eta/F^2 True; friction g(1 + 4V/F^2) -> -8 True
+ALL OK

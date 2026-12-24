@@ -1,0 +1,6 @@
+b, k from two cases: 0 2
+new random case: predicted gD order 3 exactly: True   v order 3: True   Q/2 order 3: True -0.023183421875 4.078125e-06
+new random case: predicted gD order 3 exactly: True   v order 3: True   Q/2 order 3: True 0.02374332421875 3.48046875e-06
+new random case: predicted gD order 3 exactly: True   v order 3: True   Q/2 order 3: True 2.1090155 0.059328
+new random case: predicted gD order 3 exactly: True   v order 3: True   Q/2 order 3: True 0.3616006041666667 -0.0010504375
+constant friction: coefficients of F^-5 in <v>/F, gD, Q/2: 0 0 0 ; of F^-6: -10.372911111111112 114.10202222222222 124.47493333333334

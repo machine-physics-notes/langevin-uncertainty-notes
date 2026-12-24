@@ -1,0 +1,9 @@
+exact, V = cos x, c = 1 + 0.9 sin x, g = 0.1: F^-2: +0.00405 (g^2 e^2/2 = +0.00405), F^-3: -0.36 (-4 g e = -0.36), F^-4: +4.040451 (g -> 0: 4)
+exact, V = cos x, c = 1 + 0.9 sin x, g = 0.01: F^-2: +4.05e-05 (g^2 e^2/2 = +4.05e-05), F^-3: -0.036 (-4 g e = -0.036), F^-4: +4.000405 (g -> 0: 4)
+exact, V = cos x, c = 1 + 0.9 sin x, g = 0.001: F^-2: +4.05e-07 (g^2 e^2/2 = +4.05e-07), F^-3: -0.0036 (-4 g e = -0.0036), F^-4: +4.000004 (g -> 0: 4)
+full dynamics, V = cos x, c = 1 + 0.9 sin x (<cV> = 0), g = 4/(0.9 F):
+   F =  40, g = 0.1111: Q/2 - 1 = -1.587130e-06, finer grid -1.587130e-06   times F^4 -4.0631   three terms -1.563e-06   constant friction would give about +1.6e-06   1s
+   F =  20, g = 0.2222: Q/2 - 1 = -2.661816e-05, finer grid -2.661816e-05   times F^4 -4.2589   three terms -2.500e-05   constant friction would give about +2.5e-05   2s
+   F =  14, g = 0.3175: Q/2 - 1 = -1.183773e-04, finer grid -1.183773e-04   times F^4 -4.5476   three terms -1.041e-04   constant friction would give about +1.0e-04   2s
+   F =  10, g = 0.4444: Q/2 - 1 = -5.142466e-04, finer grid -5.142466e-04   times F^4 -5.1425   three terms -4.000e-04   constant friction would give about +4.0e-04   3s
+   F =   8, g = 0.5556: Q/2 - 1 = -1.437190e-03, finer grid -1.437190e-03   times F^4 -5.8867   three terms -9.766e-04   constant friction would give about +9.8e-04   4s

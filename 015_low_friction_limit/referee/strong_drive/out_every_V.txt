@@ -1,0 +1,9 @@
+V = cos x, g = 0.5: (Q/2-1) F^4/<V^2> = -8.5053 -8.2201 -8.1230 -8.0544  at F = 20, 30, 40, 60 (expected -8); author's solver at F = 30: -8.2201; min c at F = 20: 0.600; <cV> 6e-17  0s
+V = cos x, g = 1.0: (Q/2-1) F^4/<V^2> = -8.4587 -8.2018 -8.1131 -8.0501  at F = 20, 30, 40, 60 (expected -8); author's solver at F = 30: -8.2018; min c at F = 20: 0.800; <cV> 8e-17  1s
+V = cos x, g = 3.0: (Q/2-1) F^4/<V^2> = -7.9888 -8.0097 -8.0085 -8.0048  at F = 20, 30, 40, 60 (expected -8); author's solver at F = 30: -8.0097; min c at F = 20: 0.933; <cV> 6e-17  1s
+V = cos x + 0.4 sin 2x, g = 0.5: (Q/2-1) F^4/<V^2> = -8.5130 -8.2224 -8.1239 -8.0547  at F = 20, 30, 40, 60 (expected -8); author's solver at F = 30: -8.2224; min c at F = 20: 0.618; <cV> -3e-17  2s
+V = cos x + 0.4 sin 2x, g = 1.0: (Q/2-1) F^4/<V^2> = -8.4762 -8.2073 -8.1156 -8.0511  at F = 20, 30, 40, 60 (expected -8); author's solver at F = 30: -8.2073; min c at F = 20: 0.809; <cV> -6e-17  2s
+V = cos x + 0.4 sin 2x, g = 3.0: (Q/2-1) F^4/<V^2> = -8.0717 -8.0403 -8.0241 -8.0111  at F = 20, 30, 40, 60 (expected -8); author's solver at F = 30: -8.0403; min c at F = 20: 0.936; <cV> -3e-17  3s
+V = exp(sin x) - I0(1), g = 0.5: (Q/2-1) F^4/<V^2> = -8.3711 -8.1630 -8.0913 -8.0405  at F = 20, 30, 40, 60 (expected -8); author's solver at F = 30: -8.1630; min c at F = 20: 0.417; <cV> 0e+00  3s
+V = exp(sin x) - I0(1), g = 1.0: (Q/2-1) F^4/<V^2> = -8.3275 -8.1456 -8.0819 -8.0364  at F = 20, 30, 40, 60 (expected -8); author's solver at F = 30: -8.1456; min c at F = 20: 0.708; <cV> -6e-17  4s
+V = exp(sin x) - I0(1), g = 3.0: (Q/2-1) F^4/<V^2> = -7.8873 -7.9635 -7.9823 -7.9931  at F = 20, 30, 40, 60 (expected -8); author's solver at F = 30: -7.9635; min c at F = 20: 0.903; <cV> -6e-17  4s

@@ -1,0 +1,7 @@
+case 0, g = 6/5: Theorem E True, next order True, constant friction -1, 7, 8 True, Theorem F True, the averages in its proof True, its examples -8 True and 8 - 4 b with b = 13/5 True
+case 1, g = 1/2: Theorem E True, next order True, constant friction -1, 7, 8 True, Theorem F True, the averages in its proof True, its examples -8 True and 8 - 4 b with b = 0 True
+case 2, g = 7/5: Theorem E True, next order True, constant friction -1, 7, 8 True, Theorem F True, the averages in its proof True, its examples -8 True and 8 - 4 b with b = 9/5 True
+case 3, g = 8/5: Theorem E True, next order True, constant friction -1, 7, 8 True, Theorem F True, the averages in its proof True, its examples -8 True and 8 - 4 b with b = 3 True
+case 4, g = 2/5: Theorem E True, next order True, constant friction -1, 7, 8 True, Theorem F True, the averages in its proof True, its examples -8 True and 8 - 4 b with b = -7/5 True
+case 5, g = 2: Theorem E True, next order True, constant friction -1, 7, 8 True, Theorem F True, the averages in its proof True, its examples -8 True and 8 - 4 b with b = -1/10 True
+all formulas confirmed

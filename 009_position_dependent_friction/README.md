@@ -149,3 +149,10 @@ Python 3 with numpy and scipy (numba for the simulations). Run each script from 
 `code_main_checks`: `python weak_coupling.py`, `weak_coupling2.py`, `weak_coupling3.py` (minutes), `python closed_form_check.py`,
 `python weak_coupling_driven.py`, `weak_coupling_driven_smallf.py`.
 Top folder: `python overdamped_control.py`. Saved outputs are the `.json` and `.txt` files next to each script.
+
+## UPDATE 2026-12-24
+The low-friction statements of item 3 now hold for the full dynamics, for smooth potentials with finitely many critical points and smooth friction that is positive everywhere (`../015_low_friction_limit/`, Theorems A and C):
+if the covariance of friction and potential over the ring is positive, then for every large enough F the full dynamics violates Q >= 2 at low enough friction. Theorem D of the same note gives the sign in this order of limits
+(first g -> 0 at fixed F, then F large) for every friction profile, also when the covariance is zero. At a fixed friction the rule is another one (Theorem E): with friction g c(x), C' = c - 1 and <C> = 0, strong drive gives
+Q < 2 if g^2 <C^2> < 4 Cov(c,V) and Q > 2 if it is larger. With zero covariance a fixed profile gives Q > 2 at strong enough drive. But if the profile
+may change with the drive while its average stays g, zero covariance is no protection either (Theorem F): for every potential that is not constant, the friction g - 4 V'(x)/F gives Q < 2 at strong drive. The text above is unchanged.

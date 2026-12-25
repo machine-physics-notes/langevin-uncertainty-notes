@@ -1,0 +1,1 @@
+cells 852  violations 0  certified/true ratio from 0.03286350984009367 to 0.9313987458540078  seconds 32  worst resolution defect of the comparison solver 6.9e-04

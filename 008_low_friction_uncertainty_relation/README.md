@@ -97,3 +97,8 @@ The step marked above as checked only by computer (that the variance under drive
 potential with finitely many critical points: see `../015_low_friction_limit/`, Theorem A. It needs no spectral gap that is uniform in the friction, against what is said above. Consequence (Theorem B): for every such
 nonconstant potential and every F2 there is a friction g0 > 0, not explicit, below which the full dynamics obeys Q > 2 for all 0 < F <= F2, has a positive equilibrium fourth cumulant, and has a mean velocity that
 increases with the force up to g F2. The text above is unchanged.
+
+## UPDATE 2026-12-25
+For the cosine potential V = A cos x with 0.1 <= A <= 3 the fourth cumulant is positive at every friction, not only at low friction: `../016_cosine_all_frictions/`, Theorems 1 and 2 (computer-assisted proof).
+The same note gives, for every potential covered by note 015, a friction that can be computed and below which the sign is positive (its Theorem 3), in place of the non-explicit one of the update above.
+For a general potential at moderate friction the sign stays open. The text above is unchanged.

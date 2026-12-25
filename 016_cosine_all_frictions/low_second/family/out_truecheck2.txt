@@ -1,0 +1,6 @@
+A 0.5 g 0.1 flux lemma for level 1 of phi2: dev 3.1e-07 of 2.8e-02 cost1 -1.389e-03 <= -2.385e-04 (bound), u^2 would be 1.261e-03 | final bound 0.07082  true g3l4 0.42836
+A 1.0 g 0.1 flux lemma for level 1 of phi2: dev 2.8e-07 of 3.2e-02 cost1 -1.876e-03 <= -3.391e-04 (bound), u^2 would be 3.629e-03 | final bound 0.03183  true g3l4 0.26555
+A 1.0 g 0.05 flux lemma for level 1 of phi2: dev 1.2e-07 of 1.4e-02 cost1 -4.391e-04 <= -2.336e-05 (bound), u^2 would be 1.072e-03 | final bound 0.05338  true g3l4 0.22321
+A 2.0 g 0.1 flux lemma for level 1 of phi2: dev 9.6e-08 of 2.6e-02 cost1 -6.826e-04 <= -2.444e-04 (bound), u^2 would be 4.904e-03 | final bound -0.00398  true g3l4 0.04485
+A 2.0 g 0.05 flux lemma for level 1 of phi2: dev 4.1e-08 of 1.1e-02 cost1 -1.507e-04 <= -4.171e-05 (bound), u^2 would be 1.288e-03 | final bound 0.00179  true g3l4 0.03563
+A 2.0 g 0.025 flux lemma for level 1 of phi2: dev 1.8e-08 of 4.9e-03 cost1 -3.457e-05 <= -7.108e-06 (bound), u^2 would be 3.334e-04 | final bound 0.00541  true g3l4 0.03028

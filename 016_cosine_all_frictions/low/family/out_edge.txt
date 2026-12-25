@@ -1,0 +1,3 @@
+s_a.jsonl cell [0.09999000000000001, 0.10001] contains 1/10  g1 0.05  bound [0.0159 +/- 3.57e-5]  positive True
+u_a.jsonl cell [0.19999, 0.20001000000000002] contains 1/5  g1 0.1  bound [0.0853 +/- 3.23e-5]  positive True
+tampered certificate (sign of e~ flipped): [-0.8 +/- 0.0731]

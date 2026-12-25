@@ -1,0 +1,4 @@
+g1 = 0.05  cells 192  failed 0  covered from 0.1 to 3.0  COMPLETE  smallest lower bound of g^3 l4: 0.000732498 on [0.10225, 0.10381]  files {'vcell.py': 'b9e1e16783c0', 's_a.jsonl': 'fd852bfd4d06', 's_b.jsonl': 'd34b115066cb', 's_e.jsonl': '6f91bc9da542', 's_c.jsonl': 'f97f1c2fc3bb', 's_d.jsonl': 'eb13edb95ba6'} 154 s
+g1 = 0.2  cells 56  failed 0  covered from 0.5 to 2.0  COMPLETE  smallest lower bound of g^3 l4: 0.00197403 on [1.69379, 1.76655]  files {'vcell.py': 'b9e1e16783c0', 'u_b.jsonl': 'f06ebbdc2b49', 'u_c.jsonl': '307302c324bf'} 37 s
+g1 = 0.1  cells 38  failed 0  covered from 2.0 to 3.0  COMPLETE  smallest lower bound of g^3 l4: 0.000108748 on [2.96484, 2.98572]  files {'vcell.py': 'b9e1e16783c0', 'u_d.jsonl': '90fb1399c0ae'} 27 s
+g1 = 0.1  cells 66  failed 0  covered from 0.2 to 0.5  COMPLETE  smallest lower bound of g^3 l4: 0.00274741 on [0.27728, 0.28190]  files {'vcell.py': 'b9e1e16783c0', 'u_a.jsonl': '442e22e81c00'} 39 s

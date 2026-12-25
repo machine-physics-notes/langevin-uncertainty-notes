@@ -1,0 +1,11 @@
+cells 183 cover without gaps 0.5 2.0 all lower > 0: True
+gD certified <= U in 183 of 183
+not ok: []
+g0 0.1 A in 0.5 1.3 133 cells; smallest certified g^3 l4 0.0019337674823529886 smallest ratio to Lam4 0.0201 at 0.9375
+g0 0.05 A in 1.3 1.7 33 cells; smallest certified g^3 l4 0.000858264057473868 smallest ratio to Lam4 0.022 at 1.675
+g0 0.025 A in 1.7 2.0 17 cells; smallest certified g^3 l4 0.0005400504339948529 smallest ratio to Lam4 0.0201 at 1.85
+DONE
+
+real	2m4.332s
+user	0m0.031s
+sys	0m0.000s

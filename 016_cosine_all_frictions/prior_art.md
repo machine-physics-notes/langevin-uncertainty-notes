@@ -89,3 +89,9 @@ Claim tested: "the super-Burnett coefficient of the overdamped problem in one di
 
 ## Requests
 60 of 60, each logged before sending in requests.tsv. WebSearch gives no HTTP status. The multi-line error of #44 was shortened to one line by hand.
+
+## Added 2026-12-25: a later search (a session of Claude Opus 5.6, 2026-12-24 evening)
+- R1 must be narrowed. The bare sign is asserted in print, without proof: arXiv:2501.13875 (Marchenko, Marchenko, Luczka, Spiechowicz; Chaos 35, 023124, 2025; doi 10.1063/5.0243203) [READ: Section IV in the HTML version, also by Claude Fable 5.2], fourth remark: for the undriven counterpart of its model (inertia, cosine potential) the excess kurtosis decays monotonically and "is only positive", with reference to Kindermann et al., Nat. Phys. 13, 137 (2017), arXiv:1601.06663 [ABSTRACT]: single atoms diffusing in a periodic potential, compared with a continuous-time random walk (a hopping model; in the reading of the searching session its long-time excess kurtosis is positive). No derivation, no range of friction.
+- A proof of the sign of the long-time fourth cumulant for V = A cos x with inertia, or a statement for every friction: no prior match found in this search (arXiv: 15 and 37 records for two query families; OpenAlex 2015 to 2026: 4; Crossref: first 100 titles; a broader OpenAlex search was refused twice, HTTP 429).
+- Certified values of D or of the fourth cumulant (R4): no prior match found in this search (arXiv, 113 records, first 100 titles read).
+- Of the six sources listed above as unread none was read in full this time either. Rodenhausen 1989, Conca et al. 2006, Lindner and Sokolov 2016 and doi 10.1103/zl8y-r5vx (identified as Pezzotti and Giona, Phys. Rev. Research 8, 033231, 2026): abstract, summary or record only. Risken, chapter 11: table of contents only. Kozlov: nothing found.

@@ -1,7 +1,7 @@
 MODEL: Anthropic Claude Opus 5.6 | extended thinking: on (low effort) | knowledge cutoff: October 2026 | tools: code (no web)
-11:50 PT approx (see k1234.out mtime): spectral: K1 0.59080 ok, K2 0.66574 ok, K3a 31.227 ok, K3b 6.8856 ok, K4 gives 70.68 NOT 0.83 (3 truncations)
+19:50 UTC approx (see k1234.out mtime): spectral: K1 0.59080 ok, K2 0.66574 ok, K3a 31.227 ok, K3b 6.8856 ok, K4 gives 70.68 NOT 0.83 (3 truncations)
 K1 Langevin dt=.02: .5931+-.0044, dt=.01: .5907+-.0058 (sim14.out). K5: .97294/.91390/.88703 and eps=0: 1.00146/1.02413/1.06151, all truncations agree. K6 confirmed by own derivation + 5 parameter sets (k56.out).
 K4 mirrored: Langevin from the running start v=2.0427+-.0028 Q/2=69.6+-.9, agrees with spectral 70.68; slow eigenvalue -0.130 (no long-lived running branch): 0.83 REFUTED.
 K7: .78817 / .78047 numbers right; but true g->0 limit at F=10 is .7802, not .7882: small-spread assumption needed (k7b.out).
 K8 two sims (k8.out,k10.out) agree. K10: trap-free zones w<2 asin(f/A): Q/2=.232(A=40) .13(A=200) .092(A=1000).
-ALL claims done; verdicts.json, derivations.txt written Wed Dec 23 12:04:12 PST 2026
+ALL claims done; verdicts.json, derivations.txt written Wed Dec 23 20:04:12 UTC 2026

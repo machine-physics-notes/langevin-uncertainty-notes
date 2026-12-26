@@ -2,7 +2,7 @@ MODEL: Anthropic Claude Opus 5.6 | extended thinking: on, effort level not visib
 
 # Referee review of note 008
 
-# PHASE 1. Written Wed Dec 23 02:05:16 PST 2026, before opening THEORY.md, NOTE.md or any .py / out_*.txt of the parent folder
+# PHASE 1. Written Wed Dec 23 10:05:16 UTC 2026, before opening THEORY.md, NOTE.md or any .py / out_*.txt of the parent folder
 
 Process note: the derivation and all numerics were finished before this text; the claims were therefore saved together here, not one by one.
 
@@ -39,7 +39,7 @@ Drive: A_F := <c/m>_F = <v>/F. Put phi = p + psi. For p > 0: c e^{Fp} psi' = F G
 - **K8 TRUE, with a wording caveat.** int w v dt = wbar Y + bounded periodic function of x: exact at every g, so every scaled cumulant is that of wbar Y. "The same limits" must read: D x wbar^2, lam4 x wbar^4, <v> x wbar.
   q is unchanged if it is defined as (entropy production)(variance)/(mean)^2; literally "2 f D/<J>" would pick up a factor wbar.
 - **K9 TRUE.** My solver: g = 0.1: 0.2214118, 0.2655515, Q/2 2.343752. g = 0.0125 (M 72, N 1300): 0.1584002, 0.1787070, 2.3010077. Local exponents of the distance to the limit tend to 1/2 down to g = 0.003125 (0.52, 0.525, 0.46). I cannot exclude slowly varying log factors.
-Wed Dec 23 02:05:16 PST 2026
+Wed Dec 23 10:05:16 UTC 2026
 
 Late Phase 1 output (out_search.txt, 150 random potentials, 1-5 harmonics, summed amplitude 0.02 to 5; the run finished after THEORY.md was opened, script unchanged):
 JT never increased, min(JT/L^2 - 1) = 3e-7, min Lam4 = 1.1e-4, min q = 1.0000002, and q(F) was non-monotone for 150 of 150 potentials.
@@ -111,4 +111,4 @@ COSMETIC
 - Is Theorem 2 proved for the reduced process? YES (R3 only for the equality case).
 - Is the reduced process the g -> 0 limit for the driven variance and the fourth cumulant? Strong numerical evidence, no proof. Free fits in sqrt(g) down to g = 0.003125 (cos x) give g^3 lam4 0.1398 to 0.1400 (formula 0.14007), Q/2 at F = 1 2.2606 to 2.2607 (2.26086), at F = 2 8.346 to 8.360 (8.358). For the second potential I saw only the trend down to g = 0.00625 and made no fit.
   A rigorous proof needs: (i) averaging with gluing at the separatrix for the driven process (Freidlin-Wentzell with an O(g) non-Hamiltonian drift); (ii) convergence of cumulants, not only in law, i.e. a spectral gap of order g for the generator and convergence of its principal tilted eigenvalue theta(g kappa)/g to that of A_F + kappa u, uniformly for complex kappa near 0 (Cauchy estimates then give all cumulants); (iii) uniform Gaussian moment bounds for the velocity; (iv) for the rate, a boundary-layer estimate of width sqrt(g).
-Wed Dec 23 02:15:45 PST 2026
+Wed Dec 23 10:15:45 UTC 2026

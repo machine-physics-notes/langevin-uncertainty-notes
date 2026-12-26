@@ -1,17 +1,17 @@
-Wed Dec 23 04:36:02 PST 2026 stage A solver1 built
-Wed Dec 23 04:37:04 PST 2026 stage A done: solver1.py validated (validation1/2.json); reduced.py quad+chain validated. Note: ref gD->0.21492 belongs to V=cos x+.4 sin x-1.2cos2x+.9sin2x, not cos x (cos x: 0.62386)
-Wed Dec 23 04:38:27 PST 2026 stage C reduced scan (c_red_scan.txt): Lam4>0 throughout.
+Wed Dec 23 12:36:02 UTC 2026 stage A solver1 built
+Wed Dec 23 12:37:04 UTC 2026 stage A done: solver1.py validated (validation1/2.json); reduced.py quad+chain validated. Note: ref gD->0.21492 belongs to V=cos x+.4 sin x-1.2cos2x+.9sin2x, not cos x (cos x: 0.62386)
+Wed Dec 23 12:38:27 UTC 2026 stage C reduced scan (c_red_scan.txt): Lam4>0 throughout.
 ANALYTIC (reduced process, gam(x)): G>=0 for EVERY gam(x)>=0, no monotone r needed. G(E)>=0 iff CDF of e^-E/J_gam on (U,inf) <= equilibrium weight fraction below E.
  J_gam(E)/sqrt(E-U)=int gam sqrt((E-V)/(E-U)) is nonincreasing, so CDF <= erf(sqrt(E-U)) <= <e^-V erf(sqrt(E-V))>/<e^-V>. Hence Lam4>=0 in reduced process for position-dependent friction.
  For K(p): same argument needs vel(E-U)/vel(E-V) nondecreasing in E, i.e. 1/K' convex.
  DRIVEN gam(x): r ~ (1+a/p^2)/gbar at large p, a=Cov_x(gam,V)/gbar; q ~ 1-4a/F^2 (gbar=1): predicted q(F)<1 at strong drive when friction sits on potential maxima.
-Wed Dec 23 04:40:49 PST 2026 reduced driven (c_red_driven.json): control matches 3 refs; q(F)<1 found with gam(x) at F>=4-8. Next full dynamics.
-Wed Dec 23 04:41:01 PST 2026 solver2.py (independent driven full solver) reproduces lam4 and Q/2 references
-Wed Dec 23 04:41:58 PST 2026 FULL DYNAMICS: Q/2<1 at strong drive with gam(x)=1+.9cos x, V=U cos x (c_full_driven.json; e.g. U=1 g=.4 F=4: 0.91579 vs const 1.06609). Needs confirmation by method 3/MC.
-Wed Dec 23 04:43:28 PST 2026 c_confirm.json: V=cos x, gam=.4(1+.9cos x), f=1.6: Q/2=0.915785058 by two codes, converged; const friction 1.06609. Search batch jobs1 launched (3 workers)
-Wed Dec 23 04:48:59 PST 2026 MC supports strong-drive Q/2<1. Search C g=.05: NEGATIVE equilibrium lam4 with gam(x) (converged -27.42, D 19.947); now simplest family.
-Wed Dec 23 04:50:00 PST 2026 c_simple2.json: NEGATIVE lam4 at equilibrium: V=-U cos x, gam=g(1+a cos x): e.g. a=.9,g=1,U=.431: lam4 g^2/D=-0.1226. overdamped marginal family gam*exp(2V)=const (flat in y'=sqrt(gam))
-Wed Dec 23 04:50:23 PST 2026 c_confirm2.json: V=-.43cos x, gam=1+.9cos x: lam4=-0.128216 (solver1), -0.12791 (finite force, solver2). controls positive/zero. MC running (mc4.py)
+Wed Dec 23 12:40:49 UTC 2026 reduced driven (c_red_driven.json): control matches 3 refs; q(F)<1 found with gam(x) at F>=4-8. Next full dynamics.
+Wed Dec 23 12:41:01 UTC 2026 solver2.py (independent driven full solver) reproduces lam4 and Q/2 references
+Wed Dec 23 12:41:58 UTC 2026 FULL DYNAMICS: Q/2<1 at strong drive with gam(x)=1+.9cos x, V=U cos x (c_full_driven.json; e.g. U=1 g=.4 F=4: 0.91579 vs const 1.06609). Needs confirmation by method 3/MC.
+Wed Dec 23 12:43:28 UTC 2026 c_confirm.json: V=cos x, gam=.4(1+.9cos x), f=1.6: Q/2=0.915785058 by two codes, converged; const friction 1.06609. Search batch jobs1 launched (3 workers)
+Wed Dec 23 12:48:59 UTC 2026 MC supports strong-drive Q/2<1. Search C g=.05: NEGATIVE equilibrium lam4 with gam(x) (converged -27.42, D 19.947); now simplest family.
+Wed Dec 23 12:50:00 UTC 2026 c_simple2.json: NEGATIVE lam4 at equilibrium: V=-U cos x, gam=g(1+a cos x): e.g. a=.9,g=1,U=.431: lam4 g^2/D=-0.1226. overdamped marginal family gam*exp(2V)=const (flat in y'=sqrt(gam))
+Wed Dec 23 12:50:23 UTC 2026 c_confirm2.json: V=-.43cos x, gam=1+.9cos x: lam4=-0.128216 (solver1), -0.12791 (finite force, solver2). controls positive/zero. MC running (mc4.py)
 12/23/2026 04:57:38 mc4: lam4<0 by direct simulation at 19-20 s.e.; finite_time.py explains magnitude (exact finite-T slope -0.1643). Batch1 stopped (slow); batch2 = faster search, constant friction priority
-Wed Dec 23 05:41:31 PST 2026 d_kin done: Lam4>0 in 8784 evals. c_local running
-Wed Dec 23 05:44:25 PST 2026 ALL DONE result.json
+Wed Dec 23 13:41:31 UTC 2026 d_kin done: Lam4>0 in 8784 evals. c_local running
+Wed Dec 23 13:44:25 UTC 2026 ALL DONE result.json

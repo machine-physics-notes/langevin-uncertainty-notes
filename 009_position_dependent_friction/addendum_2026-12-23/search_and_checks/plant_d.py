@@ -1,4 +1,4 @@
-"""Truth values for the controls and the planted false claim given to the fresh referee of point d (010 c, pre-reset run 16:17 PT).
+"""Truth values for the controls and the planted false claim given to the fresh referee of point d (010 c, pre-reset run 00:17 UTC).
 Main-session solver only (breaker's solver2.driven2). Variations of point d: friction-peak position x0, constant friction, kappa.
 Usage: python plant_d.py   (writes out_plant_d.txt)
 """

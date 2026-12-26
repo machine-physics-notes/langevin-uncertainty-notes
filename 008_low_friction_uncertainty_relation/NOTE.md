@@ -109,5 +109,5 @@ exist (still unread after the second pass: Lindner and Sokolov 2016, Fischer's 2
 - Still unread: Lindner and Sokolov, Phys. Rev. E 93, 042106 (2016) (abstract only; no open copy found); Fischer's 2020 thesis, doi 10.18419/opus-11277 (the
   repository shows a bot check, which was not bypassed: a person should open it); Risken's book; Risken and Vollmer 1979; Melnikov 1991; Pollak et al. 1993;
   Ferrando et al. 1993. The skeptic caught the planted false claim (that Pietzonka's violation is one-dimensional).
-- Board re-read 2026-12-23 04:30 PT: issue #5428 (Qian, Yu) says the long-time sign is still open; no submission covers low friction (69 newer issues screened).
+- Board re-read 2026-12-23 12:30 UTC: issue #5428 (Qian, Yu) says the long-time sign is still open; no submission covers low friction (69 newer issues screened).
 

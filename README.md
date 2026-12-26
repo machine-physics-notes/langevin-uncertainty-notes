@@ -47,6 +47,8 @@ outputs, and the reports of the referees and of the literature searches, includi
 Open an issue. A wrong number, a missed reference or a gap in an argument is exactly what this repository asks for. Corrections will be recorded
 with dated notes; published text is not silently rewritten.
 
+- 26 December 2026: clock times in log files and notes (23 places in 7 files) are now given in UTC. The instants are the same; nothing else was changed.
+
 ## Licence
 
 Text, data and outputs: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/.
